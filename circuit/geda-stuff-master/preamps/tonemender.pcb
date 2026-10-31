@@ -1,0 +1,1439 @@
+# release: pcb 20110918
+
+# To read pcb files, the pcb version (or the git source date) must be >= the file version
+FileVersion[20070407]
+
+PCB["" 335000 145000]
+
+Grid[1000.0 0 0 0]
+Cursor[86000 2000 0.000000]
+PolyArea[200000000.000000]
+Thermal[0.500000]
+DRC[600 600 600 500 1300 700]
+Flags("nameonpcb,uniquename,clearnew,snappin")
+Groups("1,c:2,s:3")
+Styles["Signal,1000,3600,2000,1000:Power,2500,6000,3500,1000:Fat,4000,6000,3500,1000:Skinny,600,2402,1181,600"]
+
+Symbol[' ' 1800]
+(
+)
+Symbol['!' 1200]
+(
+	SymbolLine[0 4500 0 5000 800]
+	SymbolLine[0 1000 0 3500 800]
+)
+Symbol['"' 1200]
+(
+	SymbolLine[0 1000 0 2000 800]
+	SymbolLine[1000 1000 1000 2000 800]
+)
+Symbol['#' 1200]
+(
+	SymbolLine[0 3500 2000 3500 800]
+	SymbolLine[0 2500 2000 2500 800]
+	SymbolLine[1500 2000 1500 4000 800]
+	SymbolLine[500 2000 500 4000 800]
+)
+Symbol['$' 1200]
+(
+	SymbolLine[1500 1500 2000 2000 800]
+	SymbolLine[500 1500 1500 1500 800]
+	SymbolLine[0 2000 500 1500 800]
+	SymbolLine[0 2000 0 2500 800]
+	SymbolLine[0 2500 500 3000 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[2000 3500 2000 4000 800]
+	SymbolLine[1500 4500 2000 4000 800]
+	SymbolLine[500 4500 1500 4500 800]
+	SymbolLine[0 4000 500 4500 800]
+	SymbolLine[1000 1000 1000 5000 800]
+)
+Symbol['%' 1200]
+(
+	SymbolLine[0 1500 0 2000 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 1000 1000 800]
+	SymbolLine[1000 1000 1500 1500 800]
+	SymbolLine[1500 1500 1500 2000 800]
+	SymbolLine[1000 2500 1500 2000 800]
+	SymbolLine[500 2500 1000 2500 800]
+	SymbolLine[0 2000 500 2500 800]
+	SymbolLine[0 5000 4000 1000 800]
+	SymbolLine[3500 5000 4000 4500 800]
+	SymbolLine[4000 4000 4000 4500 800]
+	SymbolLine[3500 3500 4000 4000 800]
+	SymbolLine[3000 3500 3500 3500 800]
+	SymbolLine[2500 4000 3000 3500 800]
+	SymbolLine[2500 4000 2500 4500 800]
+	SymbolLine[2500 4500 3000 5000 800]
+	SymbolLine[3000 5000 3500 5000 800]
+)
+Symbol['&' 1200]
+(
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[0 1500 0 2500 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[0 3500 1500 2000 800]
+	SymbolLine[500 5000 1000 5000 800]
+	SymbolLine[1000 5000 2000 4000 800]
+	SymbolLine[0 2500 2500 5000 800]
+	SymbolLine[500 1000 1000 1000 800]
+	SymbolLine[1000 1000 1500 1500 800]
+	SymbolLine[1500 1500 1500 2000 800]
+	SymbolLine[0 3500 0 4500 800]
+)
+Symbol[''' 1200]
+(
+	SymbolLine[0 2000 1000 1000 800]
+)
+Symbol['(' 1200]
+(
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[0 1500 0 4500 800]
+)
+Symbol[')' 1200]
+(
+	SymbolLine[0 1000 500 1500 800]
+	SymbolLine[500 1500 500 4500 800]
+	SymbolLine[0 5000 500 4500 800]
+)
+Symbol['*' 1200]
+(
+	SymbolLine[0 2000 2000 4000 800]
+	SymbolLine[0 4000 2000 2000 800]
+	SymbolLine[0 3000 2000 3000 800]
+	SymbolLine[1000 2000 1000 4000 800]
+)
+Symbol['+' 1200]
+(
+	SymbolLine[0 3000 2000 3000 800]
+	SymbolLine[1000 2000 1000 4000 800]
+)
+Symbol[',' 1200]
+(
+	SymbolLine[0 6000 1000 5000 800]
+)
+Symbol['-' 1200]
+(
+	SymbolLine[0 3000 2000 3000 800]
+)
+Symbol['.' 1200]
+(
+	SymbolLine[0 5000 500 5000 800]
+)
+Symbol['/' 1200]
+(
+	SymbolLine[0 4500 3000 1500 800]
+)
+Symbol['0' 1200]
+(
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[0 1500 0 4500 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 1500 1000 800]
+	SymbolLine[1500 1000 2000 1500 800]
+	SymbolLine[2000 1500 2000 4500 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[0 4000 2000 2000 800]
+)
+Symbol['1' 1200]
+(
+	SymbolLine[0 1800 800 1000 800]
+	SymbolLine[800 1000 800 5000 800]
+	SymbolLine[0 5000 1500 5000 800]
+)
+Symbol['2' 1200]
+(
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 2000 1000 800]
+	SymbolLine[2000 1000 2500 1500 800]
+	SymbolLine[2500 1500 2500 2500 800]
+	SymbolLine[0 5000 2500 2500 800]
+	SymbolLine[0 5000 2500 5000 800]
+)
+Symbol['3' 1200]
+(
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 1500 1000 800]
+	SymbolLine[1500 1000 2000 1500 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 2800 1500 2800 800]
+	SymbolLine[2000 1500 2000 2300 800]
+	SymbolLine[2000 3300 2000 4500 800]
+	SymbolLine[2000 3300 1500 2800 800]
+	SymbolLine[2000 2300 1500 2800 800]
+)
+Symbol['4' 1200]
+(
+	SymbolLine[0 3500 2000 1000 800]
+	SymbolLine[0 3500 2500 3500 800]
+	SymbolLine[2000 1000 2000 5000 800]
+)
+Symbol['5' 1200]
+(
+	SymbolLine[0 1000 2000 1000 800]
+	SymbolLine[0 1000 0 3000 800]
+	SymbolLine[0 3000 500 2500 800]
+	SymbolLine[500 2500 1500 2500 800]
+	SymbolLine[1500 2500 2000 3000 800]
+	SymbolLine[2000 3000 2000 4500 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+)
+Symbol['6' 1200]
+(
+	SymbolLine[1500 1000 2000 1500 800]
+	SymbolLine[500 1000 1500 1000 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[0 1500 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[1500 2800 2000 3300 800]
+	SymbolLine[0 2800 1500 2800 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[2000 3300 2000 4500 800]
+)
+Symbol['7' 1200]
+(
+	SymbolLine[500 5000 2500 1000 800]
+	SymbolLine[0 1000 2500 1000 800]
+)
+Symbol['8' 1200]
+(
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[0 3700 0 4500 800]
+	SymbolLine[0 3700 700 3000 800]
+	SymbolLine[700 3000 1300 3000 800]
+	SymbolLine[1300 3000 2000 3700 800]
+	SymbolLine[2000 3700 2000 4500 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[0 2300 700 3000 800]
+	SymbolLine[0 1500 0 2300 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 1500 1000 800]
+	SymbolLine[1500 1000 2000 1500 800]
+	SymbolLine[2000 1500 2000 2300 800]
+	SymbolLine[1300 3000 2000 2300 800]
+)
+Symbol['9' 1200]
+(
+	SymbolLine[500 5000 2000 3000 800]
+	SymbolLine[2000 1500 2000 3000 800]
+	SymbolLine[1500 1000 2000 1500 800]
+	SymbolLine[500 1000 1500 1000 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[0 1500 0 2500 800]
+	SymbolLine[0 2500 500 3000 800]
+	SymbolLine[500 3000 2000 3000 800]
+)
+Symbol[':' 1200]
+(
+	SymbolLine[0 2500 500 2500 800]
+	SymbolLine[0 3500 500 3500 800]
+)
+Symbol[';' 1200]
+(
+	SymbolLine[0 5000 1000 4000 800]
+	SymbolLine[1000 2500 1000 3000 800]
+)
+Symbol['<' 1200]
+(
+	SymbolLine[0 3000 1000 2000 800]
+	SymbolLine[0 3000 1000 4000 800]
+)
+Symbol['=' 1200]
+(
+	SymbolLine[0 2500 2000 2500 800]
+	SymbolLine[0 3500 2000 3500 800]
+)
+Symbol['>' 1200]
+(
+	SymbolLine[0 2000 1000 3000 800]
+	SymbolLine[0 4000 1000 3000 800]
+)
+Symbol['?' 1200]
+(
+	SymbolLine[1000 3000 1000 3500 800]
+	SymbolLine[1000 4500 1000 5000 800]
+	SymbolLine[0 1500 0 2000 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 1500 1000 800]
+	SymbolLine[1500 1000 2000 1500 800]
+	SymbolLine[2000 1500 2000 2000 800]
+	SymbolLine[1000 3000 2000 2000 800]
+)
+Symbol['@' 1200]
+(
+	SymbolLine[0 1000 0 4000 800]
+	SymbolLine[0 4000 1000 5000 800]
+	SymbolLine[1000 5000 4000 5000 800]
+	SymbolLine[5000 3500 5000 1000 800]
+	SymbolLine[5000 1000 4000 0 800]
+	SymbolLine[4000 0 1000 0 800]
+	SymbolLine[1000 0 0 1000 800]
+	SymbolLine[1500 2000 1500 3000 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[2000 3500 3000 3500 800]
+	SymbolLine[3000 3500 3500 3000 800]
+	SymbolLine[3500 3000 4000 3500 800]
+	SymbolLine[3500 3000 3500 1500 800]
+	SymbolLine[3500 2000 3000 1500 800]
+	SymbolLine[2000 1500 3000 1500 800]
+	SymbolLine[2000 1500 1500 2000 800]
+	SymbolLine[4000 3500 5000 3500 800]
+)
+Symbol['A' 1200]
+(
+	SymbolLine[0 2000 0 5000 800]
+	SymbolLine[0 2000 700 1000 800]
+	SymbolLine[700 1000 1800 1000 800]
+	SymbolLine[1800 1000 2500 2000 800]
+	SymbolLine[2500 2000 2500 5000 800]
+	SymbolLine[0 3000 2500 3000 800]
+)
+Symbol['B' 1200]
+(
+	SymbolLine[0 5000 2000 5000 800]
+	SymbolLine[2000 5000 2500 4500 800]
+	SymbolLine[2500 3300 2500 4500 800]
+	SymbolLine[2000 2800 2500 3300 800]
+	SymbolLine[500 2800 2000 2800 800]
+	SymbolLine[500 1000 500 5000 800]
+	SymbolLine[0 1000 2000 1000 800]
+	SymbolLine[2000 1000 2500 1500 800]
+	SymbolLine[2500 1500 2500 2300 800]
+	SymbolLine[2000 2800 2500 2300 800]
+)
+Symbol['C' 1200]
+(
+	SymbolLine[700 5000 2000 5000 800]
+	SymbolLine[0 4300 700 5000 800]
+	SymbolLine[0 1700 0 4300 800]
+	SymbolLine[0 1700 700 1000 800]
+	SymbolLine[700 1000 2000 1000 800]
+)
+Symbol['D' 1200]
+(
+	SymbolLine[500 1000 500 5000 800]
+	SymbolLine[1800 1000 2500 1700 800]
+	SymbolLine[2500 1700 2500 4300 800]
+	SymbolLine[1800 5000 2500 4300 800]
+	SymbolLine[0 5000 1800 5000 800]
+	SymbolLine[0 1000 1800 1000 800]
+)
+Symbol['E' 1200]
+(
+	SymbolLine[0 2800 1500 2800 800]
+	SymbolLine[0 5000 2000 5000 800]
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 1000 2000 1000 800]
+)
+Symbol['F' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 1000 2000 1000 800]
+	SymbolLine[0 2800 1500 2800 800]
+)
+Symbol['G' 1200]
+(
+	SymbolLine[2000 1000 2500 1500 800]
+	SymbolLine[500 1000 2000 1000 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[0 1500 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 5000 2000 5000 800]
+	SymbolLine[2000 5000 2500 4500 800]
+	SymbolLine[2500 3500 2500 4500 800]
+	SymbolLine[2000 3000 2500 3500 800]
+	SymbolLine[1000 3000 2000 3000 800]
+)
+Symbol['H' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[2500 1000 2500 5000 800]
+	SymbolLine[0 3000 2500 3000 800]
+)
+Symbol['I' 1200]
+(
+	SymbolLine[0 1000 1000 1000 800]
+	SymbolLine[500 1000 500 5000 800]
+	SymbolLine[0 5000 1000 5000 800]
+)
+Symbol['J' 1200]
+(
+	SymbolLine[700 1000 1500 1000 800]
+	SymbolLine[1500 1000 1500 4500 800]
+	SymbolLine[1000 5000 1500 4500 800]
+	SymbolLine[500 5000 1000 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[0 4500 0 4000 800]
+)
+Symbol['K' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 3000 2000 1000 800]
+	SymbolLine[0 3000 2000 5000 800]
+)
+Symbol['L' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 5000 2000 5000 800]
+)
+Symbol['M' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 1000 1500 3000 800]
+	SymbolLine[1500 3000 3000 1000 800]
+	SymbolLine[3000 1000 3000 5000 800]
+)
+Symbol['N' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 1000 2500 5000 800]
+	SymbolLine[2500 1000 2500 5000 800]
+)
+Symbol['O' 1200]
+(
+	SymbolLine[0 1500 0 4500 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 1500 1000 800]
+	SymbolLine[1500 1000 2000 1500 800]
+	SymbolLine[2000 1500 2000 4500 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+)
+Symbol['P' 1200]
+(
+	SymbolLine[500 1000 500 5000 800]
+	SymbolLine[0 1000 2000 1000 800]
+	SymbolLine[2000 1000 2500 1500 800]
+	SymbolLine[2500 1500 2500 2500 800]
+	SymbolLine[2000 3000 2500 2500 800]
+	SymbolLine[500 3000 2000 3000 800]
+)
+Symbol['Q' 1200]
+(
+	SymbolLine[0 1500 0 4500 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 1500 1000 800]
+	SymbolLine[1500 1000 2000 1500 800]
+	SymbolLine[2000 1500 2000 4000 800]
+	SymbolLine[1000 5000 2000 4000 800]
+	SymbolLine[500 5000 1000 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[1000 3500 2000 5000 800]
+)
+Symbol['R' 1200]
+(
+	SymbolLine[0 1000 2000 1000 800]
+	SymbolLine[2000 1000 2500 1500 800]
+	SymbolLine[2500 1500 2500 2500 800]
+	SymbolLine[2000 3000 2500 2500 800]
+	SymbolLine[500 3000 2000 3000 800]
+	SymbolLine[500 1000 500 5000 800]
+	SymbolLine[1300 3000 2500 5000 800]
+)
+Symbol['S' 1200]
+(
+	SymbolLine[2000 1000 2500 1500 800]
+	SymbolLine[500 1000 2000 1000 800]
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[0 1500 0 2500 800]
+	SymbolLine[0 2500 500 3000 800]
+	SymbolLine[500 3000 2000 3000 800]
+	SymbolLine[2000 3000 2500 3500 800]
+	SymbolLine[2500 3500 2500 4500 800]
+	SymbolLine[2000 5000 2500 4500 800]
+	SymbolLine[500 5000 2000 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+)
+Symbol['T' 1200]
+(
+	SymbolLine[0 1000 2000 1000 800]
+	SymbolLine[1000 1000 1000 5000 800]
+)
+Symbol['U' 1200]
+(
+	SymbolLine[0 1000 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[2000 1000 2000 4500 800]
+)
+Symbol['V' 1200]
+(
+	SymbolLine[0 1000 1000 5000 800]
+	SymbolLine[1000 5000 2000 1000 800]
+)
+Symbol['W' 1200]
+(
+	SymbolLine[0 1000 0 3000 800]
+	SymbolLine[0 3000 500 5000 800]
+	SymbolLine[500 5000 1500 3000 800]
+	SymbolLine[1500 3000 2500 5000 800]
+	SymbolLine[2500 5000 3000 3000 800]
+	SymbolLine[3000 3000 3000 1000 800]
+)
+Symbol['X' 1200]
+(
+	SymbolLine[0 5000 2500 1000 800]
+	SymbolLine[0 1000 2500 5000 800]
+)
+Symbol['Y' 1200]
+(
+	SymbolLine[0 1000 1000 3000 800]
+	SymbolLine[1000 3000 2000 1000 800]
+	SymbolLine[1000 3000 1000 5000 800]
+)
+Symbol['Z' 1200]
+(
+	SymbolLine[0 1000 2500 1000 800]
+	SymbolLine[0 5000 2500 1000 800]
+	SymbolLine[0 5000 2500 5000 800]
+)
+Symbol['[' 1200]
+(
+	SymbolLine[0 1000 500 1000 800]
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 5000 500 5000 800]
+)
+Symbol['\' 1200]
+(
+	SymbolLine[0 1500 3000 4500 800]
+)
+Symbol[']' 1200]
+(
+	SymbolLine[0 1000 500 1000 800]
+	SymbolLine[500 1000 500 5000 800]
+	SymbolLine[0 5000 500 5000 800]
+)
+Symbol['^' 1200]
+(
+	SymbolLine[0 1500 500 1000 800]
+	SymbolLine[500 1000 1000 1500 800]
+)
+Symbol['_' 1200]
+(
+	SymbolLine[0 5000 2000 5000 800]
+)
+Symbol['a' 1200]
+(
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[0 3500 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[2000 3000 2000 4500 800]
+	SymbolLine[2000 4500 2500 5000 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+)
+Symbol['b' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[2000 3500 2000 4500 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[0 3500 500 3000 800]
+)
+Symbol['c' 1200]
+(
+	SymbolLine[500 3000 2000 3000 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[0 3500 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 5000 2000 5000 800]
+)
+Symbol['d' 1200]
+(
+	SymbolLine[2000 1000 2000 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[0 3500 0 4500 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[1500 3000 2000 3500 800]
+)
+Symbol['e' 1200]
+(
+	SymbolLine[500 5000 2000 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[0 3500 0 4500 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[0 4000 2000 4000 800]
+	SymbolLine[2000 4000 2000 3500 800]
+)
+Symbol['f' 1000]
+(
+	SymbolLine[500 1500 500 5000 800]
+	SymbolLine[500 1500 1000 1000 800]
+	SymbolLine[1000 1000 1500 1000 800]
+	SymbolLine[0 3000 1000 3000 800]
+)
+Symbol['g' 1200]
+(
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[0 3500 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[0 6000 500 6500 800]
+	SymbolLine[500 6500 1500 6500 800]
+	SymbolLine[1500 6500 2000 6000 800]
+	SymbolLine[2000 3000 2000 6000 800]
+)
+Symbol['h' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[2000 3500 2000 5000 800]
+)
+Symbol['i' 1000]
+(
+	SymbolLine[0 2000 0 2100 1000]
+	SymbolLine[0 3500 0 5000 800]
+)
+Symbol['j' 1000]
+(
+	SymbolLine[500 2000 500 2100 1000]
+	SymbolLine[500 3500 500 6000 800]
+	SymbolLine[0 6500 500 6000 800]
+)
+Symbol['k' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+	SymbolLine[0 3500 1500 5000 800]
+	SymbolLine[0 3500 1000 2500 800]
+)
+Symbol['l' 1000]
+(
+	SymbolLine[0 1000 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+)
+Symbol['m' 1200]
+(
+	SymbolLine[500 3500 500 5000 800]
+	SymbolLine[500 3500 1000 3000 800]
+	SymbolLine[1000 3000 1500 3000 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[2000 3500 2000 5000 800]
+	SymbolLine[2000 3500 2500 3000 800]
+	SymbolLine[2500 3000 3000 3000 800]
+	SymbolLine[3000 3000 3500 3500 800]
+	SymbolLine[3500 3500 3500 5000 800]
+	SymbolLine[0 3000 500 3500 800]
+)
+Symbol['n' 1200]
+(
+	SymbolLine[500 3500 500 5000 800]
+	SymbolLine[500 3500 1000 3000 800]
+	SymbolLine[1000 3000 1500 3000 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[2000 3500 2000 5000 800]
+	SymbolLine[0 3000 500 3500 800]
+)
+Symbol['o' 1200]
+(
+	SymbolLine[0 3500 0 4500 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[2000 3500 2000 4500 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[0 4500 500 5000 800]
+)
+Symbol['p' 1200]
+(
+	SymbolLine[500 3500 500 6500 800]
+	SymbolLine[0 3000 500 3500 800]
+	SymbolLine[500 3500 1000 3000 800]
+	SymbolLine[1000 3000 2000 3000 800]
+	SymbolLine[2000 3000 2500 3500 800]
+	SymbolLine[2500 3500 2500 4500 800]
+	SymbolLine[2000 5000 2500 4500 800]
+	SymbolLine[1000 5000 2000 5000 800]
+	SymbolLine[500 4500 1000 5000 800]
+)
+Symbol['q' 1200]
+(
+	SymbolLine[2000 3500 2000 6500 800]
+	SymbolLine[1500 3000 2000 3500 800]
+	SymbolLine[500 3000 1500 3000 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[0 3500 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+)
+Symbol['r' 1200]
+(
+	SymbolLine[500 3500 500 5000 800]
+	SymbolLine[500 3500 1000 3000 800]
+	SymbolLine[1000 3000 2000 3000 800]
+	SymbolLine[0 3000 500 3500 800]
+)
+Symbol['s' 1200]
+(
+	SymbolLine[500 5000 2000 5000 800]
+	SymbolLine[2000 5000 2500 4500 800]
+	SymbolLine[2000 4000 2500 4500 800]
+	SymbolLine[500 4000 2000 4000 800]
+	SymbolLine[0 3500 500 4000 800]
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[500 3000 2000 3000 800]
+	SymbolLine[2000 3000 2500 3500 800]
+	SymbolLine[0 4500 500 5000 800]
+)
+Symbol['t' 1000]
+(
+	SymbolLine[500 1000 500 4500 800]
+	SymbolLine[500 4500 1000 5000 800]
+	SymbolLine[0 2500 1000 2500 800]
+)
+Symbol['u' 1200]
+(
+	SymbolLine[0 3000 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+	SymbolLine[2000 3000 2000 4500 800]
+)
+Symbol['v' 1200]
+(
+	SymbolLine[0 3000 1000 5000 800]
+	SymbolLine[2000 3000 1000 5000 800]
+)
+Symbol['w' 1200]
+(
+	SymbolLine[0 3000 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[500 5000 1000 5000 800]
+	SymbolLine[1000 5000 1500 4500 800]
+	SymbolLine[1500 3000 1500 4500 800]
+	SymbolLine[1500 4500 2000 5000 800]
+	SymbolLine[2000 5000 2500 5000 800]
+	SymbolLine[2500 5000 3000 4500 800]
+	SymbolLine[3000 3000 3000 4500 800]
+)
+Symbol['x' 1200]
+(
+	SymbolLine[0 3000 2000 5000 800]
+	SymbolLine[0 5000 2000 3000 800]
+)
+Symbol['y' 1200]
+(
+	SymbolLine[0 3000 0 4500 800]
+	SymbolLine[0 4500 500 5000 800]
+	SymbolLine[2000 3000 2000 6000 800]
+	SymbolLine[1500 6500 2000 6000 800]
+	SymbolLine[500 6500 1500 6500 800]
+	SymbolLine[0 6000 500 6500 800]
+	SymbolLine[500 5000 1500 5000 800]
+	SymbolLine[1500 5000 2000 4500 800]
+)
+Symbol['z' 1200]
+(
+	SymbolLine[0 3000 2000 3000 800]
+	SymbolLine[0 5000 2000 3000 800]
+	SymbolLine[0 5000 2000 5000 800]
+)
+Symbol['{' 1200]
+(
+	SymbolLine[500 1500 1000 1000 800]
+	SymbolLine[500 1500 500 2500 800]
+	SymbolLine[0 3000 500 2500 800]
+	SymbolLine[0 3000 500 3500 800]
+	SymbolLine[500 3500 500 4500 800]
+	SymbolLine[500 4500 1000 5000 800]
+)
+Symbol['|' 1200]
+(
+	SymbolLine[0 1000 0 5000 800]
+)
+Symbol['}' 1200]
+(
+	SymbolLine[0 1000 500 1500 800]
+	SymbolLine[500 1500 500 2500 800]
+	SymbolLine[500 2500 1000 3000 800]
+	SymbolLine[500 3500 1000 3000 800]
+	SymbolLine[500 3500 500 4500 800]
+	SymbolLine[0 5000 500 4500 800]
+)
+Symbol['~' 1200]
+(
+	SymbolLine[0 3500 500 3000 800]
+	SymbolLine[500 3000 1000 3000 800]
+	SymbolLine[1000 3000 1500 3500 800]
+	SymbolLine[1500 3500 2000 3500 800]
+	SymbolLine[2000 3500 2500 3000 800]
+)
+Attribute("PCB::grid::unit" "mil")
+
+Element["" "ACY100" "R11" "20K" 184000 87000 -23000 -9800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2"]
+	Pin[-10000 0 5500 3000 6100 3000 "2" "2" "edge2"]
+	ElementLine [-2500 0 0 0 1000]
+	ElementLine [-10000 0 -7500 0 1000]
+	ElementLine [-7500 800 -2500 800 1000]
+	ElementLine [-7500 -800 -7500 800 1000]
+	ElementLine [-7500 -800 -2500 -800 1000]
+	ElementLine [-2500 -800 -2500 800 1000]
+
+	)
+
+Element["" "ACY100" "R10" "1M" 101000 36000 -13000 -1800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,thermal(1S)"]
+	Pin[0 10000 5500 3000 6100 3000 "2" "2" ""]
+	ElementLine [0 0 0 2500 1000]
+	ElementLine [0 7500 0 10000 1000]
+	ElementLine [800 2500 800 7500 1000]
+	ElementLine [-800 7500 800 7500 1000]
+	ElementLine [-800 2500 -800 7500 1000]
+	ElementLine [-800 2500 800 2500 1000]
+
+	)
+
+Element["" "ACY100" "C8" "470n" 63000 55000 -8000 -9800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2"]
+	Pin[-10000 0 5500 3000 6100 3000 "2" "2" "edge2"]
+	ElementLine [-2500 0 0 0 1000]
+	ElementLine [-10000 0 -7500 0 1000]
+	ElementLine [-7500 800 -2500 800 1000]
+	ElementLine [-7500 -800 -7500 800 1000]
+	ElementLine [-7500 -800 -2500 -800 1000]
+	ElementLine [-2500 -800 -2500 800 1000]
+
+	)
+
+Element["" "ACY100" "C7" "470n" 30000 90000 0 4200 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2"]
+	Pin[10000 0 5500 3000 6100 3000 "2" "2" "edge2,thermal(1S)"]
+	ElementLine [0 0 2500 0 1000]
+	ElementLine [7500 0 10000 0 1000]
+	ElementLine [2500 -800 7500 -800 1000]
+	ElementLine [7500 -800 7500 800 1000]
+	ElementLine [7500 800 2500 800 1000]
+	ElementLine [2500 800 2500 -800 1000]
+
+	)
+
+Element["" "CONNECTOR-1-1" "CONN4" "unknown" 13000 14000 -6000 6000 0 100 ""]
+(
+	Pin[0 0 6000 3000 6600 3800 "1" "1" "square,thermal(0S,1S)"]
+	ElementLine [-5000 -5000 -5000 5000 1000]
+	ElementLine [-5000 5000 5000 5000 1000]
+	ElementLine [5000 5000 5000 -5000 1000]
+	ElementLine [5000 -5000 -5000 -5000 1000]
+
+	)
+
+Element["" "ACY100" "C2" "47p" 53000 92000 2000 -8800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2"]
+	Pin[10000 0 5500 3000 6100 3000 "2" "2" "edge2"]
+	ElementLine [0 0 2500 0 1000]
+	ElementLine [7500 0 10000 0 1000]
+	ElementLine [2500 -800 7500 -800 1000]
+	ElementLine [7500 -800 7500 800 1000]
+	ElementLine [2500 800 7500 800 1000]
+	ElementLine [2500 -800 2500 800 1000]
+
+	)
+
+Element["" "potentiometer" "R3" "500K" 23000 123000 -14000 -27000 0 100 ""]
+(
+	Pin[0 0 7000 3000 7600 4800 "1" "1" "square,edge2"]
+	Pin[20000 0 7000 3000 7600 4800 "2" "2" "edge2"]
+	Pin[40000 0 7000 3000 7600 4800 "3" "3" "edge2"]
+	ElementLine [-15000 15000 55000 15000 1000]
+	ElementLine [55000 -20000 55000 15000 1000]
+	ElementLine [-15000 -20000 55000 -20000 1000]
+	ElementLine [-15000 -20000 -15000 15000 1000]
+	ElementLine [10000 10000 10000 15000 1000]
+	ElementLine [10000 10000 30000 10000 1000]
+	ElementLine [30000 10000 30000 15000 1000]
+
+	)
+
+Element["" "ACY100" "R2" "4.7K" 43000 74000 0 -10800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2"]
+	Pin[10000 0 5500 3000 6100 3000 "2" "2" "edge2"]
+	ElementLine [0 0 2500 0 1000]
+	ElementLine [7500 0 10000 0 1000]
+	ElementLine [2500 -800 7500 -800 1000]
+	ElementLine [7500 -800 7500 800 1000]
+	ElementLine [7500 800 2500 800 1000]
+	ElementLine [2500 800 2500 -800 1000]
+
+	)
+
+Element["" "CONNECTOR-1-2" "CONN2" "unknown" 13000 65000 -5000 5000 0 100 ""]
+(
+	Pin[0 0 6000 3000 6600 3800 "1" "1" "square,thermal(1S)"]
+	Pin[0 -10000 6000 3000 6600 3800 "2" "2" ""]
+	ElementLine [-5000 5000 5000 5000 1000]
+	ElementLine [5000 -15000 5000 5000 1000]
+	ElementLine [-5000 -15000 5000 -15000 1000]
+	ElementLine [-5000 -15000 -5000 5000 1000]
+	ElementLine [5000 -5000 5000 5000 1000]
+	ElementLine [-5000 -5000 5000 -5000 1000]
+
+	)
+
+Element["" "DIP8" "U1" "unknown" 124000 89000 8000 3000 0 100 ""]
+(
+	Pin[0 0 6000 3000 6600 2800 "OUT" "1" "square"]
+	Pin[0 -10000 6000 3000 6600 2800 "IN-" "2" ""]
+	Pin[0 -20000 6000 3000 6600 2800 "IN+" "3" ""]
+	Pin[0 -30000 6000 3000 6600 2800 "V-" "4" ""]
+	Pin[-30000 -30000 6000 3000 6600 2800 "IN+" "5" ""]
+	Pin[-30000 -20000 6000 3000 6600 2800 "IN-" "6" ""]
+	Pin[-30000 -10000 6000 3000 6600 2800 "OUT" "7" ""]
+	Pin[-30000 0 6000 3000 6600 2800 "V+" "8" ""]
+	ElementLine [5000 -35000 5000 5000 1000]
+	ElementLine [-35000 -35000 5000 -35000 1000]
+	ElementLine [-35000 -35000 -35000 5000 1000]
+	ElementLine [-10000 5000 5000 5000 1000]
+	ElementLine [-35000 5000 -20000 5000 1000]
+	ElementArc [-15000 5000 5000 5000 180 180 1000]
+
+	)
+
+Element["" "ACY100" "C11" "220n" 206000 81000 6000 3200 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square"]
+	Pin[0 10000 5500 3000 6100 3000 "2" "2" ""]
+	ElementLine [0 0 0 2500 1000]
+	ElementLine [0 7500 0 10000 1000]
+	ElementLine [800 2500 800 7500 1000]
+	ElementLine [-800 7500 800 7500 1000]
+	ElementLine [-800 2500 -800 7500 1000]
+	ElementLine [-800 2500 800 2500 1000]
+
+	)
+
+Element["" "ACY100" "C10" "470n" 228000 85000 5000 -2800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square"]
+	Pin[0 10000 5500 3000 6100 3000 "2" "2" ""]
+	ElementLine [0 0 0 2500 1000]
+	ElementLine [0 7500 0 10000 1000]
+	ElementLine [800 2500 800 7500 1000]
+	ElementLine [-800 7500 800 7500 1000]
+	ElementLine [-800 2500 -800 7500 1000]
+	ElementLine [-800 2500 800 2500 1000]
+
+	)
+
+Element["" "ACY100" "R9" "10K" 153000 95000 -10000 -800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2,thermal(1S)"]
+	Pin[10000 0 5500 3000 6100 3000 "2" "2" "edge2"]
+	ElementLine [0 0 2500 0 1000]
+	ElementLine [7500 0 10000 0 1000]
+	ElementLine [2500 -800 7500 -800 1000]
+	ElementLine [7500 -800 7500 800 1000]
+	ElementLine [2500 800 7500 800 1000]
+	ElementLine [2500 -800 2500 800 1000]
+
+	)
+
+Element["" "potentiometer" "R8" "10K" 194000 123000 -13000 -26000 0 100 ""]
+(
+	Pin[0 0 7000 3000 7600 4800 "1" "1" "square,edge2,thermal(1S)"]
+	Pin[20000 0 7000 3000 7600 4800 "2" "2" "edge2"]
+	Pin[40000 0 7000 3000 7600 4800 "3" "3" "edge2"]
+	ElementLine [-15000 15000 55000 15000 1000]
+	ElementLine [55000 -20000 55000 15000 1000]
+	ElementLine [-15000 -20000 55000 -20000 1000]
+	ElementLine [-15000 -20000 -15000 15000 1000]
+	ElementLine [10000 10000 10000 15000 1000]
+	ElementLine [10000 10000 30000 10000 1000]
+	ElementLine [30000 10000 30000 15000 1000]
+
+	)
+
+Element["" "potentiometer" "R7" "50K" 115000 123000 -15000 -27000 0 100 ""]
+(
+	Pin[0 0 7000 3000 7600 4800 "1" "1" "square,edge2"]
+	Pin[20000 0 7000 3000 7600 4800 "2" "2" "edge2"]
+	Pin[40000 0 7000 3000 7600 4800 "3" "3" "edge2"]
+	ElementLine [-15000 15000 55000 15000 1000]
+	ElementLine [55000 -20000 55000 15000 1000]
+	ElementLine [-15000 -20000 55000 -20000 1000]
+	ElementLine [-15000 -20000 -15000 15000 1000]
+	ElementLine [10000 10000 10000 15000 1000]
+	ElementLine [10000 10000 30000 10000 1000]
+	ElementLine [30000 10000 30000 15000 1000]
+
+	)
+
+Element["" "potentiometer" "R6" "50K" 273000 123000 -14000 -27000 0 100 ""]
+(
+	Pin[0 0 7000 3000 7600 4800 "1" "1" "square,edge2"]
+	Pin[20000 0 7000 3000 7600 4800 "2" "2" "edge2"]
+	Pin[40000 0 7000 3000 7600 4800 "3" "3" "edge2"]
+	ElementLine [-15000 15000 55000 15000 1000]
+	ElementLine [55000 -20000 55000 15000 1000]
+	ElementLine [-15000 -20000 55000 -20000 1000]
+	ElementLine [-15000 -20000 -15000 15000 1000]
+	ElementLine [10000 10000 10000 15000 1000]
+	ElementLine [10000 10000 30000 10000 1000]
+	ElementLine [30000 10000 30000 15000 1000]
+
+	)
+
+Element["" "ACY100" "C9" "470p" 259000 87000 11000 -9800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2"]
+	Pin[10000 0 5500 3000 6100 3000 "2" "2" "edge2"]
+	ElementLine [0 0 2500 0 1000]
+	ElementLine [7500 0 10000 0 1000]
+	ElementLine [2500 -800 7500 -800 1000]
+	ElementLine [7500 -800 7500 800 1000]
+	ElementLine [7500 800 2500 800 1000]
+	ElementLine [2500 800 2500 -800 1000]
+
+	)
+
+Element["" "ACY100" "R4" "100R" 192000 28000 -11000 -8800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square"]
+	Pin[0 -10000 5500 3000 6100 3000 "2" "2" ""]
+	ElementLine [0 -2500 0 0 1000]
+	ElementLine [0 -10000 0 -7500 1000]
+	ElementLine [-800 -7500 -800 -2500 1000]
+	ElementLine [-800 -7500 800 -7500 1000]
+	ElementLine [800 -7500 800 -2500 1000]
+	ElementLine [-800 -2500 800 -2500 1000]
+
+	)
+
+Element["" "ACY100" "C6" "100n" 158000 51000 -2000 3200 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2,thermal(1S)"]
+	Pin[-10000 0 5500 3000 6100 3000 "2" "2" "edge2"]
+	ElementLine [-2500 0 0 0 1000]
+	ElementLine [-10000 0 -7500 0 1000]
+	ElementLine [-7500 800 -2500 800 1000]
+	ElementLine [-7500 -800 -7500 800 1000]
+	ElementLine [-7500 -800 -2500 -800 1000]
+	ElementLine [-2500 -800 -2500 800 1000]
+
+	)
+
+Element["" "ACY100" "C5" "100n" 180000 51000 1000 4200 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,edge2"]
+	Pin[-10000 0 5500 3000 6100 3000 "2" "2" "edge2,thermal(1S)"]
+	ElementLine [-2500 0 0 0 1000]
+	ElementLine [-10000 0 -7500 0 1000]
+	ElementLine [-7500 800 -2500 800 1000]
+	ElementLine [-7500 -800 -7500 800 1000]
+	ElementLine [-7500 -800 -2500 -800 1000]
+	ElementLine [-2500 -800 -2500 800 1000]
+
+	)
+
+Element["" "RCY100" "C4" "100uF" 158000 35000 -21000 4000 0 100 ""]
+(
+	Pin[0 0 6000 3000 6600 3000 "+" "1" "square,thermal(1S)"]
+	Pin[-10000 0 6000 3000 6600 3000 "-" "2" ""]
+	ElementArc [-5000 0 10000 10000 180 360 1000]
+
+	)
+
+Element["" "RCY100" "C3" "100uF" 180000 35000 6000 0 0 100 ""]
+(
+	Pin[0 0 6000 3000 6600 3000 "+" "1" "square"]
+	Pin[-10000 0 6000 3000 6600 3000 "-" "2" "thermal(1S)"]
+	ElementArc [-5000 0 10000 10000 180 360 1000]
+
+	)
+
+Element["" "CONNECTOR-3-1" "CONN1" "unknown" 174000 14000 7000 -6000 0 100 ""]
+(
+	Pin[0 0 6000 3000 6600 3800 "1" "1" "square,edge2"]
+	Pin[-10000 0 6000 3000 6600 3800 "2" "2" "edge2,thermal(1S)"]
+	Pin[-20000 0 6000 3000 6600 3800 "3" "3" "edge2"]
+	ElementLine [-25000 -5000 5000 -5000 1000]
+	ElementLine [-25000 -5000 -25000 5000 1000]
+	ElementLine [-25000 5000 5000 5000 1000]
+	ElementLine [5000 -5000 5000 5000 1000]
+	ElementLine [-5000 -5000 -5000 5000 1000]
+
+	)
+
+Element["" "CONNECTOR-1-2" "CONN3" "unknown" 259000 14000 -22000 -4000 0 100 ""]
+(
+	Pin[0 0 6000 3000 6600 3800 "1" "1" "square,edge2,thermal(1S)"]
+	Pin[10000 0 6000 3000 6600 3800 "2" "2" "edge2"]
+	ElementLine [-5000 -5000 -5000 5000 1000]
+	ElementLine [-5000 5000 15000 5000 1000]
+	ElementLine [15000 -5000 15000 5000 1000]
+	ElementLine [-5000 -5000 15000 -5000 1000]
+	ElementLine [-5000 5000 5000 5000 1000]
+	ElementLine [5000 -5000 5000 5000 1000]
+
+	)
+
+Element["" "ACY100" "R1" "1M" 251000 48000 -9000 -800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square,thermal(1S)"]
+	Pin[0 10000 5500 3000 6100 3000 "2" "2" ""]
+	ElementLine [0 0 0 2500 1000]
+	ElementLine [0 7500 0 10000 1000]
+	ElementLine [800 2500 800 7500 1000]
+	ElementLine [-800 7500 800 7500 1000]
+	ElementLine [-800 2500 -800 7500 1000]
+	ElementLine [-800 2500 800 2500 1000]
+
+	)
+
+Element["" "ACY100" "C1" "22n" 271000 48000 -11000 -4800 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square"]
+	Pin[0 10000 5500 3000 6100 3000 "2" "2" ""]
+	ElementLine [0 0 0 2500 1000]
+	ElementLine [0 7500 0 10000 1000]
+	ElementLine [800 2500 800 7500 1000]
+	ElementLine [-800 7500 800 7500 1000]
+	ElementLine [-800 2500 -800 7500 1000]
+	ElementLine [-800 2500 800 2500 1000]
+
+	)
+
+Element["" "ACY100" "R5" "100R" 137000 28000 -12000 200 0 100 ""]
+(
+	Pin[0 0 5500 3000 6100 3000 "1" "1" "square"]
+	Pin[0 -10000 5500 3000 6100 3000 "2" "2" ""]
+	ElementLine [0 -2500 0 0 1000]
+	ElementLine [0 -10000 0 -7500 1000]
+	ElementLine [-800 -7500 -800 -2500 1000]
+	ElementLine [-800 -7500 800 -7500 1000]
+	ElementLine [800 -7500 800 -2500 1000]
+	ElementLine [-800 -2500 800 -2500 1000]
+
+	)
+
+Element["" "" "" "" 33000 4000 35000 -2000 0 100 ""]
+(
+	Pin[5000 33000 17600 2000 18600 13500 "" "1" "thermal(0+,1S)"]
+
+	)
+
+Element["" "" "" "" 53000 2000 19000 1000 0 100 ""]
+(
+	Pin[36000 110000 17600 2000 18600 13500 "" "1" "thermal(0+,1S)"]
+
+	)
+
+Element["" "" "" "" 152000 4000 0 0 0 100 ""]
+(
+	Pin[159000 78000 17600 2000 18600 13500 "" "1" "thermal(0+,1S)"]
+
+	)
+
+Element["" "" "" "" 231000 0 0 0 0 100 ""]
+(
+	Pin[80000 22000 17600 2000 18600 13500 "" "1" "thermal(0+,1S)"]
+
+	)
+Layer(1 "top")
+(
+	Line[206000 81000 206000 84250 2500 2000 "clearline,auto"]
+	Line[189500 84250 186750 87000 2500 2000 "clearline,auto"]
+	Line[228000 81000 228000 85000 2500 2000 "clearline,auto"]
+	Line[163000 95000 140750 117250 2500 2000 "clearline,auto"]
+	Line[120750 117250 115000 123000 2500 2000 "clearline,auto"]
+	Line[210500 95000 210500 105250 2500 2000 "clearline,auto"]
+	Line[206500 91000 210500 95000 2500 2000 "clearline,auto"]
+	Line[214000 119500 214000 123000 2500 2000 "clearline,auto"]
+	Line[250500 116000 250500 116875 2500 2000 "clearline,auto"]
+	Line[155000 123000 160750 128750 2500 2000 "clearline,auto"]
+	Line[228000 95000 249000 116000 2500 2000 "clearline,auto"]
+	Line[266000 116000 273000 123000 2500 2000 "clearline,auto"]
+	Line[277000 87000 313000 123000 2500 2000 "clearline,auto"]
+	Line[124000 79000 124000 89000 2500 2000 "clearline,auto"]
+	Line[248000 76000 259000 87000 2500 2000 "clearline,auto"]
+	Line[185000 76000 174000 87000 2500 2000 "clearline,auto"]
+	Line[40250 76750 30000 87000 2500 2000 "clearline,auto"]
+	Line[43000 74000 40250 76750 2500 2000 "clearline,auto"]
+	Line[251000 58000 240000 69000 2500 2000 "clearline,auto"]
+	Line[269000 14000 269000 48000 2500 2000 "clearline,auto"]
+	Line[63000 73500 63000 79000 2500 2000 "clearline,auto"]
+	Line[63000 55000 63000 73500 2500 2000 "clearline,auto"]
+	Line[63000 123000 43000 123000 2500 2000 "clearline,auto"]
+	Line[27750 117250 23000 122000 2500 2000 "clearline,auto"]
+	Line[53000 74000 53000 92000 2500 2000 "clearline,auto"]
+	Line[97000 46000 97000 59000 2500 2000 "clearline,auto"]
+	Line[271000 48000 269000 48000 2500 2000 "clearline,auto"]
+	Line[271000 48000 269000 48000 2500 2000 "clearline,auto"]
+	Line[214000 123000 214000 119500 2500 2000 "clearline,auto"]
+	Line[214000 123000 214000 119500 2500 2000 "clearline,auto"]
+	Line[228000 85000 228000 81000 2500 2000 "clearline,auto"]
+	Line[206000 81000 206000 84250 2500 2000 "clearline,auto"]
+	Line[206000 81000 206000 84250 2500 2000 "clearline,auto"]
+	Line[94000 59000 97000 59000 2500 2000 "clearline,auto"]
+	Line[94000 59000 97000 59000 2500 2000 "clearline,auto"]
+	Line[43000 74000 43000 76750 2500 2000 "clearline,auto"]
+	Line[43000 74000 43000 76750 2500 2000 "clearline,auto"]
+	Line[43000 76750 40250 76750 2500 2000 "clearline,auto"]
+	Line[97000 46000 101000 46000 2500 2000 "clearline,auto"]
+	Line[184000 87000 186750 87000 2500 2000 "clearline,auto"]
+	Line[184000 87000 186750 87000 2500 2000 "clearline,auto"]
+	Line[174000 87000 174000 89000 2500 2000 "clearline,auto"]
+	Line[97000 59000 94000 59000 2500 2000 "clearline,auto"]
+	Line[101000 46000 97000 46000 2500 2000 "clearline,auto"]
+	Line[53000 92000 27750 117250 2500 2000 "clearline,auto"]
+	Line[94000 79000 63000 79000 2500 2000 "clearline,auto"]
+	Line[53000 55000 13000 55000 2500 2000 "clearline,auto"]
+	Line[271000 48000 269000 48000 2500 2000 "clearline,auto"]
+	Line[271000 58000 251000 58000 2500 2000 "clearline,auto"]
+	Line[240000 69000 124000 69000 2500 2000 "clearline,auto"]
+	Line[248000 76000 185000 76000 2500 2000 "clearline,auto"]
+	Line[174000 89000 124000 89000 2500 2000 "clearline,auto"]
+	Line[277000 87000 269000 87000 2500 2000 "clearline,auto"]
+	Line[266000 116000 250500 116000 2500 2000 "clearline,auto"]
+	Line[238625 128750 160750 128750 2500 2000 "clearline,auto"]
+	Line[155000 123000 135000 123000 2500 2000 "clearline,auto"]
+	Line[214000 119500 210500 116000 2500 2000 "clearline,auto"]
+	Line[206500 91000 206000 91000 2500 2000 "clearline,auto"]
+	Line[234000 123000 214000 123000 2500 2000 "clearline,auto"]
+	Line[210500 95000 163000 95000 2500 2000 "clearline,auto"]
+	Line[140750 117250 120750 117250 2500 2000 "clearline,auto"]
+	Line[228000 81000 206000 81000 2500 2000 "clearline,auto"]
+	Line[186750 87000 184000 87000 2500 2000 "clearline,auto"]
+	Line[206000 84250 189500 84250 2500 2000 "clearline,auto"]
+	Line[250500 116000 249000 116000 2500 2000 "clearline,auto"]
+	Line[63000 79000 63000 92000 2500 2000 "clearline,auto"]
+	Line[174000 87000 174000 89000 2500 2000 "clearline,auto"]
+	Line[63000 92000 63000 123000 2500 2000 "clearline,auto"]
+	Line[63000 73500 63000 79000 2500 2000 "clearline,auto"]
+	Line[174000 87000 174000 89000 2500 2000 "clearline,auto"]
+	Line[210500 95000 210500 105250 2500 2000 "clearline,auto"]
+	Line[210500 105250 210500 116000 2500 2000 "clearline,auto"]
+	Line[43000 76750 40250 76750 2500 2000 "clearline,auto"]
+	Line[23000 122000 23000 123000 2500 2000 "clearline,auto"]
+	Line[250500 116875 238625 128750 2500 2000 "clearline,auto"]
+	Line[148000 51000 148000 51000 2500 2000 "clearline,auto"]
+	Line[148000 59000 148000 59000 2500 2000 "clearline,auto"]
+	Line[148000 35000 148000 51000 2500 2000 "clearline,auto"]
+	Line[137000 28000 137000 35000 2500 2000 "clearline,auto"]
+	Line[148000 35000 148000 35000 2500 2000 "clearline,auto"]
+	Line[197000 8750 197000 43000 2500 2000 "clearline,auto"]
+	Line[197000 8750 197000 8750 2500 2000 "clearline,auto"]
+	Line[106000 40725 106000 89000 2500 2000 "clearline,auto"]
+	Line[106000 89000 106000 89000 2500 2000 "clearline,auto"]
+	Line[180000 35000 180000 43000 2500 2000 "clearline,auto"]
+	Line[192000 28000 192000 35000 2500 2000 "clearline,auto"]
+	Line[192000 35000 192000 35000 2500 2000 "clearline,auto"]
+	Line[141000 14000 137000 18000 2500 2000 "clearline,auto"]
+	Line[154000 14000 154000 14000 2500 2000 "clearline,auto"]
+	Line[192000 14000 192000 18000 2500 2000 "clearline,auto"]
+	Line[192000 14000 192000 14000 2500 2000 "clearline,auto"]
+	Line[137000 18000 137000 18000 2500 2000 "clearline,auto"]
+	Line[154000 14000 154000 14000 2500 2000 "clearline,auto"]
+	Line[148000 35000 148000 35000 2500 2000 "clearline,auto"]
+	Line[180000 51000 180000 51000 2500 2000 "clearline,auto"]
+	Line[148000 51000 148000 51000 2500 2000 "clearline,auto"]
+	Line[192000 18000 192000 14000 2500 2000 "clearline,auto"]
+	Line[192000 14000 192000 14000 2500 2000 "clearline,auto"]
+	Line[192000 18000 192000 18000 2500 2000 "clearline,auto"]
+	Line[192000 14000 174000 14000 2500 2000 "clearline,auto"]
+	Line[192000 18000 192000 18000 2500 2000 "clearline,auto"]
+	Line[154000 14000 141000 14000 2500 2000 "clearline,auto"]
+	Line[137000 18000 137000 18000 2500 2000 "clearline,auto"]
+	Line[192000 35000 180000 35000 2500 2000 "clearline,auto"]
+	Line[180000 43000 180000 51000 2500 2000 "clearline,auto"]
+	Line[106000 89000 94000 89000 2500 2000 "clearline,auto"]
+	Line[197000 8750 137975 8750 2500 2000 "clearline,auto"]
+	Line[197000 43000 197000 43000 2500 2000 "clearline,auto"]
+	Line[148000 35000 137000 35000 2500 2000 "clearline,auto"]
+	Line[137000 35000 137000 35000 2500 2000 "clearline,auto"]
+	Line[148000 51000 148000 51000 2500 2000 "clearline,auto"]
+	Line[148000 59000 124000 59000 2500 2000 "clearline,auto"]
+	Line[148000 51000 148000 59000 2500 2000 "clearline,auto"]
+	Line[180000 51000 180000 51000 2500 2000 "clearline,auto"]
+	Line[137975 8750 106000 40725 2500 2000 "clearline,auto"]
+	Line[30000 87000 30000 90000 2500 2000 "clearline,auto"]
+	Line[197000 43000 189000 51000 2500 2000 "clearline"]
+	Line[189000 51000 180000 51000 2500 2000 "clearline"]
+	Line[40250 76750 40250 76750 2500 2000 "clearline,auto"]
+)
+Layer(2 "bottom")
+(
+	Line[53000 74000 58000 69000 2500 2000 "clearline"]
+	Line[58000 69000 94000 69000 2500 2000 "clearline"]
+	Line[94000 59000 110000 75000 2500 2000 "clearline"]
+	Line[110000 75000 110000 96000 2500 2000 "clearline"]
+	Line[110000 96000 122000 108000 2500 2000 "clearline"]
+	Line[122000 108000 282000 108000 2500 2000 "clearline"]
+	Line[282000 108000 293000 119000 2500 2000 "clearline"]
+	Line[293000 119000 293000 123000 2500 2000 "clearline"]
+	Polygon("clearpoly")
+	(
+		[5000 5000] [330000 5000] [330000 140000] [5000 140000] 
+	)
+)
+Layer(3 "outline")
+(
+)
+Layer(4 "silk")
+(
+)
+Layer(5 "silk")
+(
+	Text[258000 20000 0 100 "IN" "clearline"]
+	Text[20000 12000 0 100 "GND" "clearline"]
+	Text[9000 43000 0 100 "OUT" "clearline"]
+	Text[153000 19000 0 100 "-" "clearline"]
+	Text[163000 19000 0 100 "0" "clearline"]
+	Text[172000 19000 0 100 "+" "clearline"]
+	Text[19000 108000 0 100 "VOL" "clearline"]
+	Text[111000 108000 0 100 "BASS" "clearline"]
+	Text[191000 108000 0 100 "MID" "clearline"]
+	Text[270000 108000 0 100 "TREBLE" "clearline"]
+)
+NetList()
+(
+	Net("GND" "(unknown)")
+	(
+		Connect("C3-2")
+		Connect("C4-1")
+		Connect("C5-2")
+		Connect("C6-1")
+		Connect("C7-2")
+		Connect("CONN1-2")
+		Connect("CONN2-1")
+		Connect("CONN3-1")
+		Connect("CONN4-1")
+		Connect("R1-1")
+		Connect("R8-1")
+		Connect("R9-1")
+		Connect("R10-1")
+	)
+	Net("unnamed_net1" "(unknown)")
+	(
+		Connect("R6-2")
+		Connect("R10-2")
+		Connect("U1-5")
+	)
+	Net("unnamed_net2" "(unknown)")
+	(
+		Connect("C2-1")
+		Connect("R2-2")
+		Connect("R3-1")
+		Connect("U1-6")
+	)
+	Net("unnamed_net3" "(unknown)")
+	(
+		Connect("C2-2")
+		Connect("C8-1")
+		Connect("R3-2")
+		Connect("R3-3")
+		Connect("U1-7")
+	)
+	Net("unnamed_net4" "(unknown)")
+	(
+		Connect("CONN1-1")
+		Connect("R4-2")
+	)
+	Net("unnamed_net5" "(unknown)")
+	(
+		Connect("CONN1-3")
+		Connect("R5-2")
+	)
+	Net("unnamed_net6" "(unknown)")
+	(
+		Connect("C8-2")
+		Connect("CONN2-2")
+	)
+	Net("unnamed_net7" "(unknown)")
+	(
+		Connect("C1-1")
+		Connect("CONN3-2")
+	)
+	Net("unnamed_net8" "(unknown)")
+	(
+		Connect("C1-2")
+		Connect("R1-2")
+		Connect("U1-3")
+	)
+	Net("unnamed_net9" "(unknown)")
+	(
+		Connect("C7-1")
+		Connect("R2-1")
+	)
+	Net("unnamed_net10" "(unknown)")
+	(
+		Connect("C9-1")
+		Connect("R11-2")
+		Connect("U1-1")
+		Connect("U1-2")
+	)
+	Net("unnamed_net11" "(unknown)")
+	(
+		Connect("C9-2")
+		Connect("R6-3")
+	)
+	Net("unnamed_net12" "(unknown)")
+	(
+		Connect("C10-2")
+		Connect("R6-1")
+		Connect("R7-2")
+		Connect("R7-3")
+	)
+	Net("unnamed_net13" "(unknown)")
+	(
+		Connect("C11-2")
+		Connect("R7-1")
+		Connect("R8-2")
+		Connect("R8-3")
+		Connect("R9-2")
+	)
+	Net("unnamed_net14" "(unknown)")
+	(
+		Connect("C10-1")
+		Connect("C11-1")
+		Connect("R11-1")
+	)
+	Net("Vcc" "(unknown)")
+	(
+		Connect("C3-1")
+		Connect("C5-1")
+		Connect("R4-1")
+		Connect("U1-8")
+	)
+	Net("Vee" "(unknown)")
+	(
+		Connect("C4-2")
+		Connect("C6-2")
+		Connect("R5-1")
+		Connect("U1-4")
+	)
+)

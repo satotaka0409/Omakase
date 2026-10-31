@@ -1,0 +1,11 @@
+# KiCad autosave and backup files
+_autosave-*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# Local project settings (user-specific UI states etc.)
+*.kicad_prl
+
+# Plot / Gerber / Manufacturing outputs (if you prefer to generate them on build)
+gerber/
+outputs/
