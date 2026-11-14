@@ -1,234 +1,243 @@
 .title KiCad schematic
 .include "C:/proj/Omakase/circuit/Omakase/spice/headcircuit.lib"
-.model __D2 D
 .model __D1 D
-.model __D3 D
-.model __D4 D
-.model __D16 D
-.model __D17 D
-.model __D15 D
-.model __D18 D
+.model __D2 D
+.model __D12 D
 .model __D6 D
 .model __D5 D
+.model __D7 D
+.model __D15 D
+.model __D16 D
+.model __D17 D
+.model __D18 D
+.model __D13 D
+.model __D9 D
+.model __D10 D
 .model __D8 D
 .model __D11 D
-.model __D12 D
-.model __D10 D
-.model __D9 D
-.model __D7 D
-.ac dec 20 20 100k
-.options rshunt=1e12
-R25 Net-_U3-ADJ_ Net-_D1-A_ 240
-R21 Net-_U3-ADJ_ GND 3.3k
-XU3 Net-_U3-ADJ_ Net-_D1-A_ +18V LM317L
-XU4 Net-_U4-ADJ_ -18V Net-_D2-K_ LM337
-C11 GND -18V 4.7u
-D2 -18V Net-_D2-K_ __D2
-R26 Net-_U4-ADJ_ Net-_D2-K_ 240
-R23 GND Net-_U4-ADJ_ 3.3k
-L4 Net-_U1C-V-_ Net-_D2-K_ 1u
-C18 Net-_C18-Pad1_ Net-_U5A--_ 10u
-C22 GND Net-_U5C-V-_ 1u
-R24 Net-_C18-Pad1_ GND 1k
-R20 Net-_C9-Pad2_ Net-_C18-Pad1_ 1k
-L5 Net-_U5C-V-_ Net-_D2-K_ 1u
-C19 GND Net-_D2-K_ 4.7u
-C12 +18V GND 4.7u
-R19 Net-_C8-Pad2_ Net-_C17-Pad1_ 1k
-C17 Net-_C17-Pad1_ Net-_U5B--_ 10u
-L3 Net-_D1-A_ Net-_U1C-V+_ 1u
-R22 Net-_C17-Pad1_ GND 1k
-C21 Net-_U5C-V+_ GND 1u
-C20 Net-_D1-A_ GND 4.7u
-V1 +18V GND DC 18 
-C13 Net-_U1C-V+_ GND 1u
-C9 Net-_C9-Pad1_ Net-_C9-Pad2_ 0.022u
+.model __D4 D
+.model __D3 D
+.include spice/headcircuit.lib
+.ac dec 20 10 200k
+.tran 1u 2m
+R6 Net-_J1-Pin_2_ Net-_J1-Pin_1_ 100k
+C2 Net-_J1-Pin_2_ Net-_J1-Pin_1_ 270p
 R14 Net-_U1B--_ Net-_C9-Pad1_ 5.36k
 R16 Net-_U1B--_ Net-_C9-Pad2_ 140k
 R7 Net-_J1-Pin_1_ Net-_U1B--_ 150
-R6 Net-_J1-Pin_2_ Net-_J1-Pin_1_ 100k
-C2 Net-_J1-Pin_2_ Net-_J1-Pin_1_ 270p
+R25 Net-_U3-ADJ_ Net-_D1-A_ 240
+D1 Net-_D1-A_ +18V __D1
+XU3 Net-_U3-ADJ_ Net-_D1-A_ +18V LM317L
+R22 Net-_C17-Pad1_ GND 1k
 XU1 Net-_C8-Pad2_ Net-_U1A--_ Net-_J1-Pin_3_ Net-_U1C-V-_ Net-_J1-Pin_2_ Net-_U1B--_ Net-_C9-Pad2_ Net-_U1C-V+_ hc_opa1656
-C14 GND Net-_U1C-V-_ 1u
+R19 Net-_C8-Pad2_ Net-_C17-Pad1_ 1k
+C12 +18V GND 4.7u
+C8 Net-_C8-Pad1_ Net-_C8-Pad2_ 0.022u
+R13 Net-_U1A--_ Net-_C8-Pad1_ 5.36k
+R15 Net-_U1A--_ Net-_C8-Pad2_ 140k
+C20 Net-_D1-A_ GND 4.7u
+R21 Net-_U3-ADJ_ GND 3.3k
+C17 Net-_C17-Pad1_ Net-_U5B--_ 10u
 XJ1 Net-_J1-Pin_1_ Net-_J1-Pin_2_ Net-_J1-Pin_3_ Net-_J1-Pin_4_ PLAY_HEAD
 R8 Net-_J1-Pin_4_ Net-_U1A--_ 150
 C1 Net-_J1-Pin_3_ Net-_J1-Pin_4_ 270p
 R5 Net-_J1-Pin_3_ Net-_J1-Pin_4_ 100k
-D1 Net-_D1-A_ +18V __D1
-R15 Net-_U1A--_ Net-_C8-Pad2_ 140k
-C8 Net-_C8-Pad1_ Net-_C8-Pad2_ 0.022u
-R13 Net-_U1A--_ Net-_C8-Pad1_ 5.36k
-C43 Net-_D5-A_ GND 4.7u
-J4 __J4
-L7 +18V Net-_D3-K_ 1u
-C33 Net-_J2-Pin_1_ GND 1u
-XU8 GND Net-_J2-Pin_1_ GND Net-_D4-K_ GND Net-_U11B-+_ GND Net-_U8-H0_ GND Net-_U8-H1_ Net-_U11A-+_ GND Net-_J3-Pin_11_ Net-_J3-Pin_12_ Net-_D3-A_ Net-_J2-Pin_1_ DS1882E
-R34 Net-_U8-H1_ Net-_R18-Pad2_ 100
-C30 GND Net-_D3-A_ 1u
-R33 Net-_R17-Pad2_ Net-_U8-H0_ 100
-C37 Net-_J2-Pin_1_ GND 4.7u
-XJ2 Net-_J2-Pin_1_ GND Net-_J2-Pin_3_ PWR3
-XU6 Net-_D3-A_ GND Net-_D3-K_ L78L05
-D3 Net-_D3-A_ Net-_D3-K_ __D3
-R44 Net-_J4-Pin_4_ Net-_U14A--_ 3.3k
-C42 GND -18V 4.7u
+D2 -18V Net-_D2-K_ __D2
+R26 Net-_U4-ADJ_ Net-_D2-K_ 240
+R23 GND Net-_U4-ADJ_ 3.3k
+C11 GND -18V 4.7u
+C19 GND Net-_D2-K_ 4.7u
+XU4 Net-_U4-ADJ_ -18V Net-_D2-K_ LM337
+C22 GND Net-_D2-K_ 4.7u
+L4 Net-_U1C-V-_ Net-_D2-K_ 1u
+C9 Net-_C9-Pad1_ Net-_C9-Pad2_ 0.022u
+L3 Net-_D1-A_ Net-_U1C-V+_ 1u
+C18 Net-_C18-Pad1_ Net-_U5A--_ 10u
+C21 Net-_D1-A_ GND 4.7u
+C13 Net-_U1C-V+_ GND 1u
+C14 GND Net-_U1C-V-_ 1u
+R20 Net-_C9-Pad2_ Net-_C18-Pad1_ 1k
+R24 Net-_C18-Pad1_ GND 1k
+L18 Net-_D6-A_ Net-_Q3-C_ 1u
+R65 Net-_D12-A_ Net-_Q3-B_ 10
+D12 Net-_D12-A_ Net-_D12-K_ __D12
+R59 Net-_Q3-C_ Net-_D12-A_ 2.2k
+Q3 Net-_Q3-C_ Net-_Q3-B_ Net-_Q3-E_ BD139
+L12 Net-_D6-A_ Net-_U15C-V+_ 1u
+XJ3 GND Net-_J3-Pin_2_ GND Net-_J3-Pin_4_ GND Net-_J3-Pin_6_ GND Net-_J3-Pin_8_ GND Net-_J3-Pin_10_ Net-_J3-Pin_11_ Net-_J3-Pin_12_ GND SOC13
+R47 Net-_J4-Pin_1_ Net-_U15B--_ 3.3k
+C50 GND Net-_U15C-V-_ 1u
+D6 Net-_D6-A_ +18V __D6
+C49 Net-_U15C-V+_ GND 1u
+C58 Net-_D6-A_ GND 47u
+C62 Net-_Q3-C_ GND 1u
+XU5 Net-_C28-Pad2_ Net-_U5A--_ Net-_U10-VCOM_ Net-_U5C-V-_ Net-_U10-VCOM_ Net-_U5B--_ Net-_C27-Pad2_ Net-_U5C-V+_ hc_ne5532
+R32 Net-_U10-VINR_ Net-_C28-Pad2_ 100
+XU10 Net-_J3-Pin_12_ Net-_J3-Pin_11_ Net-_J3-Pin_4_ Net-_J3-Pin_8_ Net-_J3-Pin_6_ Net-_J3-Pin_8_ Net-_J2-Pin_1_ GND Net-_J3-Pin_8_ Net-_J3-Pin_6_ Net-_J3-Pin_8_ Net-_J3-Pin_2_ unconnected-_U10-ZEROR-Pad13_ unconnected-_U10-ZEROL-Pad14_ Net-_J3-Pin_10_ GND Net-_U10-VOUTR-_ Net-_U10-VOUTR+_ Net-_U10-VOUTL-_ Net-_U10-VOUTL+_ Net-_U10-VCOM_ GND GND Net-_D5-A_ Net-_U10-VINL_ Net-_U10-VINR_ GND GND PCM3060
+R31 Net-_C27-Pad2_ Net-_U10-VINL_ 100
+C38 Net-_D5-A_ GND 4.7u
+C40 Net-_J2-Pin_1_ GND 0.1u
+C33 Net-_U10-VCOM_ GND 1u
+C36 Net-_U10-VCOM_ GND 4.7u
+L5 Net-_U5C-V-_ Net-_D2-K_ 1u
+C25 Net-_U5C-V+_ GND 1u
+C26 GND Net-_U5C-V-_ 1u
+C28 Net-_U5A--_ Net-_C28-Pad2_ 330p
+R30 Net-_U5A--_ Net-_C28-Pad2_ 10k
+C27 Net-_U5B--_ Net-_C27-Pad2_ 330p
+L6 Net-_D1-A_ Net-_U5C-V+_ 1u
+R28 Net-_U5B--_ Net-_C27-Pad2_ 10k
+C39 GND Net-_D5-K_ 4.7u
+C45 +18V GND 4.7u
+R41 Net-_U12-ADJ_ GND 3.3k
+XU12 Net-_U12-ADJ_ Net-_D6-A_ +18V LM317L
+R42 Net-_U12-ADJ_ Net-_D6-A_ 240
+XU9 Net-_D5-A_ GND Net-_D5-K_ L78L05
+C42 Net-_D5-A_ GND 1u
+L9 Net-_D5-K_ Net-_J2-Pin_3_ 1u
+D5 Net-_D5-A_ Net-_D5-K_ __D5
+D7 -18V Net-_D7-K_ __D7
 R43 GND Net-_U13-ADJ_ 3.3k
-R45 Net-_U13-ADJ_ Net-_D6-K_ 240
-XU13 Net-_U13-ADJ_ -18V Net-_D6-K_ LM337
-R39 Net-_R38-Pad2_ Net-_U14B--_ 4.7k
-R40 Net-_R36-Pad2_ Net-_U14A--_ 4.7k
-C39 Net-_U11C-V+_ GND 1u
-XU11 Net-_R36-Pad2_ Net-_U11A--_ Net-_U11A-+_ Net-_U11C-V-_ Net-_U11B-+_ Net-_U11B--_ Net-_R38-Pad2_ Net-_U11C-V+_ hc_ne5532
-R38 Net-_U11B--_ Net-_R38-Pad2_ 10k
-L10 Net-_D1-A_ Net-_U11C-V+_ 1u
-R37 Net-_U11B--_ GND 10k
+R45 Net-_U13-ADJ_ Net-_D7-K_ 240
+XU13 Net-_U13-ADJ_ -18V Net-_D7-K_ LM337
+C46 GND -18V 4.7u
+R72 Net-_D18-K_ Net-_Q6-D_ 4.7k
+L20 Net-_Q6-D_ Net-_D7-K_ 1u
+R50 Net-_U14A--_ Net-_C55-Pad2_ 10k
+C72 Net-_C55-Pad2_ Net-_C72-Pad2_ 10u
+C74 Net-_C55-Pad2_ Net-_J6-Pin_4_ 68p
+R78 Net-_C72-Pad2_ Net-_J6-Pin_4_ 1k
+XD20 Net-_Q5-D_ Net-_Q6-D_ Net-_C55-Pad2_ BAT54A
+C73 Net-_C55-Pad2_ Net-_J6-Pin_4_ 50p
+XU14 Net-_R52-Pad1_ Net-_U14A--_ GND Net-_U14C-V-_ GND Net-_U14B--_ Net-_R51-Pad1_ Net-_U14C-V+_ hc_opa1612
+R46 Net-_J4-Pin_2_ Net-_U14B--_ 3.3k
+C47 Net-_D6-A_ GND 4.7u
+XJ4 Net-_J4-Pin_1_ Net-_J4-Pin_2_ GND Net-_J4-Pin_4_ SIG4
+C51 Net-_U14C-V+_ GND 1u
+R44 Net-_J4-Pin_4_ Net-_U14A--_ 3.3k
+C48 GND Net-_D7-K_ 4.7u
+R52 Net-_R52-Pad1_ Net-_R52-Pad2_ 470
+L16 Net-_Q2-D_ Net-_D7-K_ 1u
+C57 GND Net-_D7-K_ 4.7u
+R76 Net-_Q5-S_ Net-_C55-Pad2_ 4.7
+R77 Net-_C55-Pad2_ Net-_Q6-S_ 4.7
+XQ6 Net-_Q6-D_ Net-_Q6-G_ Net-_Q6-S_ BSS84
+D15 Net-_D15-A_ Net-_D15-K_ __D15
+R73 Net-_D15-A_ Net-_Q5-G_ 100
+XQ5 Net-_Q5-D_ Net-_Q5-G_ Net-_Q5-S_ BSS138
+R69 Net-_Q5-D_ Net-_D15-A_ 4.7k
+D16 Net-_D15-K_ Net-_D16-K_ __D16
+R70 Net-_D16-K_ Net-_R52-Pad2_ 10
+D17 Net-_D17-A_ Net-_D17-K_ __D17
+R71 Net-_R52-Pad2_ Net-_D17-A_ 10
+C64 Net-_Q5-D_ GND 1u
+C65 GND Net-_Q6-D_ 1u
+R74 Net-_D18-K_ Net-_Q6-G_ 100
+D18 Net-_D17-K_ Net-_D18-K_ __D18
+C52 GND Net-_U14C-V-_ 1u
+L15 Net-_U14C-V-_ Net-_D7-K_ 1u
+C55 Net-_U14A--_ Net-_C55-Pad2_ 47p
+L21 Net-_D6-A_ Net-_Q5-D_ 1u
+C66 Net-_C53-Pad2_ Net-_C66-Pad2_ 10u
+XJ6 Net-_J6-Pin_1_ GND GND Net-_J6-Pin_4_ REC_HEAD
+C67 Net-_C53-Pad2_ Net-_J6-Pin_1_ 50p
+C68 Net-_C53-Pad2_ Net-_J6-Pin_1_ 68p
+R75 Net-_C66-Pad2_ Net-_J6-Pin_1_ 1k
+C69 Net-_C54-Pad2_ Net-_J5-Pin_1_ 3.3n
+XD19 Net-_Q3-C_ Net-_Q4-C_ Net-_C54-Pad2_ BAT54A
+R67 Net-_Q3-E_ Net-_C54-Pad2_ 2.2
+C70 Net-_C54-Pad2_ Net-_J5-Pin_1_ 220p
+R68 Net-_C54-Pad2_ Net-_Q4-E_ 2.2
+Q4 Net-_Q4-C_ Net-_Q4-B_ Net-_Q4-E_ BD140
+L19 Net-_Q4-C_ Net-_D7-K_ 1u
+R62 Net-_D13-K_ Net-_Q4-C_ 2.2k
+C71 Net-_C54-Pad2_ Net-_J5-Pin_1_ 50p
+XJ5 Net-_J5-Pin_1_ GND ERASE_HEAD
+R66 Net-_D13-K_ Net-_Q4-B_ 10
+R60 Net-_D12-K_ Net-_R60-Pad2_ 22
+R61 Net-_R60-Pad2_ Net-_D13-A_ 22
+D13 Net-_D13-A_ Net-_D13-K_ __D13
+R64 Net-_C53-Pad2_ Net-_Q2-S_ 4.7
+XQ2 Net-_Q2-D_ Net-_Q2-G_ Net-_Q2-S_ BSS84
+XD14 Net-_Q1-D_ Net-_Q2-D_ Net-_C53-Pad2_ BAT54A
+R63 Net-_Q1-S_ Net-_C53-Pad2_ 4.7
+R54 Net-_D9-K_ Net-_R51-Pad2_ 10
+D9 Net-_D8-K_ Net-_D9-K_ __D9
+D10 Net-_D10-A_ Net-_D10-K_ __D10
+R55 Net-_R51-Pad2_ Net-_D10-A_ 10
+C61 GND Net-_Q2-D_ 1u
+XQ1 Net-_Q1-D_ Net-_Q1-G_ Net-_Q1-S_ BSS138
+R57 Net-_D8-A_ Net-_Q1-G_ 100
+R53 Net-_Q1-D_ Net-_D8-A_ 4.7k
+C60 Net-_Q1-D_ GND 1u
+D8 Net-_D8-A_ Net-_D8-K_ __D8
+R48 Net-_U14B--_ Net-_C53-Pad2_ 10k
+C53 Net-_U14B--_ Net-_C53-Pad2_ 47p
+C56 Net-_D6-A_ GND 4.7u
+R51 Net-_R51-Pad1_ Net-_R51-Pad2_ 470
+R58 Net-_D11-K_ Net-_Q2-G_ 100
+D11 Net-_D10-K_ Net-_D11-K_ __D11
+R56 Net-_D11-K_ Net-_Q2-D_ 4.7k
+C54 Net-_U15B--_ Net-_C54-Pad2_ 47p
+L13 Net-_U15C-V-_ Net-_D7-K_ 1u
+L14 Net-_D6-A_ Net-_U14C-V+_ 1u
+L17 Net-_D6-A_ Net-_Q1-D_ 1u
+C59 GND Net-_D7-K_ 47u
+C63 GND Net-_Q4-C_ 1u
+R49 Net-_U15B--_ Net-_C54-Pad2_ 10k
+XU15 NC-U15-0 NC-U15-1 NC-U15-2 Net-_U15C-V-_ GND Net-_U15B--_ Net-_R60-Pad2_ Net-_U15C-V+_ hc_opa1612
+C32 GND Net-_D4-A_ 4.7u
 XU7 GND Net-_D4-A_ Net-_D4-K_ L79L05
+L8 Net-_D4-A_ Net-_D2-K_ 1u
+C31 GND Net-_D4-K_ 1u
 D4 Net-_D4-A_ Net-_D4-K_ __D4
 R36 Net-_U11A--_ Net-_R36-Pad2_ 10k
 R35 Net-_U11A--_ GND 10k
-C31 GND Net-_D4-K_ 4.7u
-L8 Net-_D4-A_ -18V 1u
-C40 GND Net-_U11C-V-_ 1u
-L11 Net-_U11C-V-_ Net-_D2-K_ 1u
-V18N1 GND -18V DC 18 
-L2 Net-_U2C-V-_ Net-_D2-K_ 1u
-C5 Net-_U2A-+_ Net-_U2A--_ 470p
-C15 Net-_U2C-V+_ GND 1u
-XU2 Net-_R18-Pad2_ Net-_U2A--_ Net-_U2A-+_ Net-_U2C-V-_ Net-_U2B-+_ Net-_U2B--_ Net-_R17-Pad2_ Net-_U2C-V+_ hc_ne5532
-R18 Net-_U2A--_ Net-_R18-Pad2_ 7.5k
-C16 GND Net-_U2C-V-_ 1u
-C25 Net-_D3-K_ GND 4.7u
-C26 Net-_D3-A_ GND 4.7u
-R29 Net-_J2-Pin_1_ Net-_J3-Pin_12_ 4.7k
-R27 Net-_J2-Pin_1_ Net-_J3-Pin_11_ 4.7k
-R9 Net-_C3-Pad1_ Net-_U2A-+_ 820
-R10 Net-_C3-Pad2_ Net-_U2A--_ 820
+C35 GND Net-_D4-K_ 4.7u
 C3 Net-_C3-Pad1_ Net-_C3-Pad2_ 1500p
+R10 Net-_C3-Pad2_ Net-_U2A--_ 820
+R9 Net-_C3-Pad1_ Net-_U2A-+_ 820
+L1 Net-_D1-A_ Net-_U2C-V+_ 1u
+C15 Net-_U2C-V+_ GND 1u
+C10 Net-_U2A-+_ GND 470p
+XU2 Net-_R18-Pad2_ Net-_U2A--_ Net-_U2A-+_ Net-_U2C-V-_ Net-_U2B-+_ Net-_U2B--_ Net-_R17-Pad2_ Net-_U2C-V+_ hc_ne5532
+C5 Net-_U2A-+_ Net-_U2A--_ 470p
+R11 Net-_C4-Pad1_ Net-_U2B-+_ 820
 R12 Net-_C4-Pad2_ Net-_U2B--_ 820
 C4 Net-_C4-Pad1_ Net-_C4-Pad2_ 1500p
-R11 Net-_C4-Pad1_ Net-_U2B-+_ 820
-R4 Net-_U10-VOUTL+_ Net-_C4-Pad2_ 10k
-R3 Net-_U10-VOUTL-_ Net-_C4-Pad1_ 10k
+C7 Net-_U2B-+_ GND 470p
 R2 Net-_U10-VOUTR+_ Net-_C3-Pad2_ 10k
 R1 Net-_U10-VOUTR-_ Net-_C3-Pad1_ 10k
 R17 Net-_U2B--_ Net-_R17-Pad2_ 7.5k
-L1 Net-_D1-A_ Net-_U2C-V+_ 1u
-C10 Net-_U2A-+_ GND 470p
-C7 Net-_U2B-+_ GND 470p
 C6 Net-_U2B-+_ Net-_U2B--_ 470p
-C28 GND Net-_D4-A_ 4.7u
-C27 GND Net-_D4-K_ 1u
-XJ6 Net-_J6-Pin_1_ GND GND Net-_J6-Pin_4_ REC_HEAD
-C66 Net-_C51-Pad2_ Net-_J6-Pin_4_ 68p
-XD19 Net-_Q5-D_ Net-_Q6-D_ Net-_C51-Pad2_ BAT54A
-C65 Net-_C51-Pad2_ Net-_J6-Pin_4_ 50p
-R76 Net-_C64-Pad2_ Net-_J6-Pin_4_ 1k
-C64 Net-_C51-Pad2_ Net-_C64-Pad2_ 10u
-C59 Net-_Q5-D_ GND 1u
-R74 Net-_Q5-S_ Net-_C51-Pad2_ 4.7
-R70 Net-_D18-K_ Net-_Q6-D_ 4.7k
-C60 GND Net-_Q6-D_ 1u
-D16 Net-_D15-K_ Net-_D16-K_ __D16
-R68 Net-_D16-K_ Net-_R52-Pad2_ 10
-R69 Net-_R52-Pad2_ Net-_D17-A_ 10
-D17 Net-_D17-A_ Net-_D17-K_ __D17
-R75 Net-_C51-Pad2_ Net-_Q6-S_ 4.7
-XQ6 Net-_Q6-D_ Net-_Q6-G_ Net-_Q6-S_ BSS84
-R67 Net-_Q5-D_ Net-_D15-A_ 4.7k
-XQ5 Net-_Q5-D_ Net-_Q5-G_ Net-_Q5-S_ BSS138
-R71 Net-_D15-A_ Net-_Q5-G_ 100
-D15 Net-_D15-A_ Net-_D15-K_ __D15
-R72 Net-_D18-K_ Net-_Q6-G_ 100
-D18 Net-_D17-K_ Net-_D18-K_ __D18
-XQ4 Net-_Q4-D_ Net-_Q4-G_ Net-_Q4-S_ BSS84
-L21 Net-_D5-A_ Net-_Q5-D_ 1u
-R60 Net-_D12-K_ Net-_Q4-D_ 4.7k
-R64 Net-_D12-K_ Net-_Q4-G_ 100
-C51 Net-_U14A--_ Net-_C51-Pad2_ 47p
-L15 Net-_U14C-V-_ Net-_D6-K_ 1u
-L20 Net-_Q6-D_ Net-_D6-K_ 1u
-C47 Net-_U14C-V+_ GND 1u
-L18 Net-_Q4-D_ Net-_D6-K_ 1u
-D6 -18V Net-_D6-K_ __D6
-C44 GND Net-_D6-K_ 4.7u
-C48 GND Net-_U14C-V-_ 1u
-R52 Net-_R52-Pad1_ Net-_R52-Pad2_ 470
-XU14 Net-_R52-Pad1_ Net-_U14A--_ GND Net-_U14C-V-_ GND Net-_U14B--_ Net-_R51-Pad1_ Net-_U14C-V+_ hc_opa1612
-R50 Net-_U14A--_ Net-_C51-Pad2_ 10k
-L6 Net-_D1-A_ Net-_U5C-V+_ 1u
-C23 Net-_U5B--_ Net-_C23-Pad2_ 330p
-R28 Net-_U5B--_ Net-_C23-Pad2_ 10k
-XU5 Net-_C24-Pad2_ Net-_U5A--_ Net-_U10-VCOM_ Net-_U5C-V-_ Net-_U10-VCOM_ Net-_U5B--_ Net-_C23-Pad2_ Net-_U5C-V+_ hc_ne5532
-C24 Net-_U5A--_ Net-_C24-Pad2_ 330p
-R30 Net-_U5A--_ Net-_C24-Pad2_ 10k
-C32 Net-_U10-VCOM_ GND 4.7u
-C36 Net-_J2-Pin_1_ GND 1u
-L9 Net-_U9-IN_ Net-_J2-Pin_3_ 1u
-C35 GND Net-_U9-IN_ 4.7u
-XU9 Net-_U10-VCC_ GND Net-_U9-IN_ L78L05
-C41 +18V GND 4.7u
-R41 Net-_U12-ADJ_ GND 3.3k
-C34 Net-_U10-VCC_ GND 4.7u
-C38 Net-_U10-VCC_ GND 1u
-C29 Net-_U10-VCOM_ GND 1u
-D5 Net-_D5-A_ +18V __D5
-XU12 Net-_U12-ADJ_ Net-_D5-A_ +18V LM317L
-R42 Net-_U12-ADJ_ Net-_D5-A_ 240
-XJ3 GND Net-_J3-Pin_2_ GND Net-_J3-Pin_4_ GND Net-_J3-Pin_6_ GND Net-_J3-Pin_8_ GND Net-_J3-Pin_10_ Net-_J3-Pin_11_ Net-_J3-Pin_12_ GND SOC13
-R32 Net-_U10-VINR_ Net-_C24-Pad2_ 100
-XU10 Net-_J3-Pin_12_ Net-_J3-Pin_11_ Net-_J3-Pin_4_ Net-_J3-Pin_8_ Net-_J3-Pin_6_ Net-_J3-Pin_8_ Net-_J2-Pin_1_ GND Net-_J3-Pin_8_ Net-_J3-Pin_6_ Net-_J3-Pin_8_ Net-_J3-Pin_2_ unconnected-_U10-ZEROR-Pad13_ unconnected-_U10-ZEROL-Pad14_ Net-_J3-Pin_10_ GND Net-_U10-VOUTR-_ Net-_U10-VOUTR+_ Net-_U10-VOUTL-_ Net-_U10-VOUTL+_ Net-_U10-VCOM_ GND GND Net-_U10-VCC_ Net-_U10-VINL_ Net-_U10-VINR_ GND GND PCM3060
-R31 Net-_C23-Pad2_ Net-_U10-VINL_ 100
-XJ5 Net-_J5-Pin_1_ GND ERASE_HEAD
-C58 Net-_C50-Pad2_ Net-_J5-Pin_1_ 50p
-D8 Net-_D8-A_ Net-_D8-K_ __D8
-R78 Net-_D8-K_ Net-_Q2-B_ 10
-Q2 Net-_Q2-C_ Net-_Q2-B_ Net-_Q2-E_ BD140
-R56 Net-_D8-K_ Net-_Q2-C_ 2.2k
-C57 Net-_C50-Pad2_ Net-_J5-Pin_1_ 220p
-C56 Net-_C50-Pad2_ Net-_J5-Pin_1_ 3.3n
-L17 Net-_Q2-C_ Net-_D6-K_ 1u
-L19 Net-_D5-A_ Net-_Q3-D_ 1u
-XD14 Net-_Q3-D_ Net-_Q4-D_ Net-_C49-Pad2_ BAT54A
-XQ3 Net-_Q3-D_ Net-_Q3-G_ Net-_Q3-S_ BSS138
-R65 Net-_Q3-S_ Net-_C49-Pad2_ 4.7
-D11 Net-_D11-A_ Net-_D11-K_ __D11
-D12 Net-_D11-K_ Net-_D12-K_ __D12
-R59 Net-_R51-Pad2_ Net-_D11-A_ 10
-R66 Net-_C49-Pad2_ Net-_Q4-S_ 4.7
-C55 GND Net-_Q4-D_ 1u
-C61 Net-_C49-Pad2_ Net-_C61-Pad2_ 10u
-C63 Net-_C49-Pad2_ Net-_J6-Pin_1_ 68p
-R73 Net-_C61-Pad2_ Net-_J6-Pin_1_ 1k
-C62 Net-_C49-Pad2_ Net-_J6-Pin_1_ 50p
-R57 Net-_Q3-D_ Net-_D9-A_ 4.7k
-R63 Net-_D9-A_ Net-_Q3-G_ 100
-C54 Net-_Q3-D_ GND 1u
-R58 Net-_D10-K_ Net-_R51-Pad2_ 10
-D10 Net-_D10-A_ Net-_D10-K_ __D10
-D9 Net-_D9-A_ Net-_D10-A_ __D9
-L12 Net-_D5-A_ Net-_U15C-V+_ 1u
-XU15 NC-U15-0 NC-U15-1 NC-U15-2 Net-_U15C-V-_ GND Net-_U15B--_ Net-_R54-Pad2_ Net-_U15C-V+_ hc_opa1612
-R47 Net-_J4-Pin_1_ Net-_U15B--_ 3.3k
-C45 Net-_U15C-V+_ GND 1u
-C46 GND Net-_U15C-V-_ 1u
-L16 Net-_D5-A_ Net-_Q1-C_ 1u
-C53 GND Net-_Q2-C_ 2.2u
-R49 Net-_U15B--_ Net-_C50-Pad2_ 10k
-C50 Net-_U15B--_ Net-_C50-Pad2_ 47p
-L13 Net-_U15C-V-_ Net-_D6-K_ 1u
-R62 Net-_C50-Pad2_ Net-_Q2-E_ 2.2
-R61 Net-_Q1-E_ Net-_C50-Pad2_ 2.2
-R54 Net-_D7-K_ Net-_R54-Pad2_ 22
-R55 Net-_R54-Pad2_ Net-_D8-A_ 22
-XD13 Net-_Q1-C_ Net-_Q2-C_ Net-_C50-Pad2_ BAT54A
-Q1 Net-_Q1-C_ Net-_Q1-B_ Net-_Q1-E_ BD139
-C52 Net-_Q1-C_ GND 2.2u
-R77 Net-_D7-A_ Net-_Q1-B_ 10
-D7 Net-_D7-A_ Net-_D7-K_ __D7
-R53 Net-_Q1-C_ Net-_D7-A_ 2.2k
-L14 Net-_D5-A_ Net-_U14C-V+_ 1u
-R48 Net-_U14B--_ Net-_C49-Pad2_ 10k
-C49 Net-_U14B--_ Net-_C49-Pad2_ 47p
-R46 Net-_J4-Pin_2_ Net-_U14B--_ 3.3k
-R51 Net-_R51-Pad1_ Net-_R51-Pad2_ 470
+R3 Net-_U10-VOUTL-_ Net-_C4-Pad1_ 10k
+R4 Net-_U10-VOUTL+_ Net-_C4-Pad2_ 10k
+R29 Net-_J2-Pin_1_ Net-_J3-Pin_12_ 4.7k
+R27 Net-_J2-Pin_1_ Net-_J3-Pin_11_ 4.7k
+C30 Net-_D3-A_ GND 4.7u
+C34 GND Net-_D3-A_ 1u
+D3 Net-_D3-A_ Net-_D3-K_ __D3
+XU6 Net-_D3-A_ GND Net-_D3-K_ L78L05
+C29 Net-_D3-K_ GND 4.7u
+XU8 GND Net-_J2-Pin_1_ GND Net-_D4-K_ GND Net-_U11B-+_ GND Net-_U8-H0_ GND Net-_U8-H1_ Net-_U11A-+_ GND Net-_J3-Pin_11_ Net-_J3-Pin_12_ Net-_D3-A_ Net-_J2-Pin_1_ DS1882E
+C37 Net-_J2-Pin_1_ GND 1u
+R33 Net-_R17-Pad2_ Net-_U8-H0_ 100
+R34 Net-_U8-H1_ Net-_R18-Pad2_ 100
+R18 Net-_U2A--_ Net-_R18-Pad2_ 7.5k
+L2 Net-_U2C-V-_ Net-_D2-K_ 1u
+C23 Net-_D1-A_ GND 4.7u
+C16 GND Net-_U2C-V-_ 1u
+C24 GND Net-_D2-K_ 4.7u
+XU11 Net-_R36-Pad2_ Net-_U11A--_ Net-_U11A-+_ Net-_U11C-V-_ Net-_U11B-+_ Net-_U11B--_ Net-_R38-Pad2_ Net-_U11C-V+_ hc_ne5532
+C43 Net-_U11C-V+_ GND 1u
+R40 Net-_R36-Pad2_ Net-_U14A--_ 4.7k
+C44 GND Net-_U11C-V-_ 1u
+L11 Net-_U11C-V-_ Net-_D2-K_ 1u
+C41 Net-_J2-Pin_1_ GND 4.7u
+XJ2 Net-_J2-Pin_1_ GND Net-_J2-Pin_3_ PWR3
+L7 Net-_D1-A_ Net-_D3-K_ 1u
+R39 Net-_R38-Pad2_ Net-_U14B--_ 4.7k
+R38 Net-_U11B--_ Net-_R38-Pad2_ 10k
+R37 Net-_U11B--_ GND 10k
+L10 Net-_D1-A_ Net-_U11C-V+_ 1u
 .end

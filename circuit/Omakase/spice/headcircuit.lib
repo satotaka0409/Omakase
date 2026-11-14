@@ -1,61 +1,42 @@
-* HeadCircuit SPICE models for the KiCad ngspice simulator.
-* Op-amp cores follow the KiCad built-in single-pole model (Holger Vogt, public domain).
-* GBW = GAIN * POLE. Device values are baked into each dual-op-amp subckt.
+* HeadCircuit SPICE models (ngspice / KiCad).
+* Vendor sources under spice/vendor/. Paths are relative to the project directory.
 
-* Single-pole op-amp. Clamp is on the low-impedance output so the
-* operating point stays in the linear region.
-.subckt hc_opamp inp inm vcc vee yout params: POLE=100 GAIN=100k VOFF=0 ROUT=10
-Rbiasp inp 0 100Meg
-Rbiasm inm 0 100Meg
-Voff inp inoff dc {VOFF}
-G10 0 vint inoff inm 100u
-R1 vint 0 {GAIN/100u}
-C1 vint 0 {1/(6.28*(GAIN/100u)*POLE)}
-Eout mid 0 vint 0 1
-Rout mid yout {ROUT}
-Dhi yout vcc DCL
-Dlo vee yout DCL
-.model DCL D IS=1e-15 N=1
-.ends
+.include spice/vendor/ti_opa161x/OPA161x.LIB
+.include spice/vendor/ti_opa1656_real/OPA1656.LIB
+.include spice/vendor/ne5532_ti_macromodel.lib
+.include spice/vendor/diodes_BSS138W.spice.txt
+.include spice/vendor/diodes_BSS84V.spice.txt
+.include spice/vendor/st_BD139_pspice.lib
+.include spice/vendor/st_BD140_pspice.lib
 
-* Dual op-amps. No instance parameters, so KiCad can load the header.
-* GBW = GAIN * POLE.
+* Dual wrappers: KiCad pin order OUTA INA- INA+ VEE INB+ INB- OUTB VCC
 .subckt hc_ne5532 out1 inm1 inp1 vee inp2 inm2 out2 vcc
-X1 inp1 inm1 vcc vee out1 hc_opamp POLE=100 GAIN=100k VOFF=0 ROUT=20
-X2 inp2 inm2 vcc vee out2 hc_opamp POLE=100 GAIN=100k VOFF=0 ROUT=20
-.ends
-
-.subckt hc_opa1656 out1 inm1 inp1 vee inp2 inm2 out2 vcc
-X1 inp1 inm1 vcc vee out1 hc_opamp POLE=530 GAIN=100k VOFF=0 ROUT=10
-X2 inp2 inm2 vcc vee out2 hc_opamp POLE=530 GAIN=100k VOFF=0 ROUT=10
+X1 inp1 inm1 vcc vee out1 NE5532_1
+X2 inp2 inm2 vcc vee out2 NE5532_1
 .ends
 
 .subckt hc_opa1612 out1 inm1 inp1 vee inp2 inm2 out2 vcc
-X1 inp1 inm1 vcc vee out1 hc_opamp POLE=400 GAIN=100k VOFF=0 ROUT=10
-X2 inp2 inm2 vcc vee out2 hc_opamp POLE=400 GAIN=100k VOFF=0 ROUT=10
+X1 inp1 inm1 vcc vee out1 OPA161x
+X2 inp2 inm2 vcc vee out2 OPA161x
 .ends
 
-* BD139/BD140: STMicroelectronics official PSpice (verbatim; spice/vendor/st_BD139_pspice.lib)
-.MODEL BD139 NPN (IS=2.3985E-13 BF=244.9 NF=1.0 BR=78.11 NR=1.007 ISE=1.0471E-14 NE=1.2 ISC=1.9314E-11
-+ NC=1.45 VAF=98.5 VAR=7.46 IKF=1.1863 IKR=0.1445 RB=2.14 RBM=0.001 IRB=0.031 RE=0.0832 RC=0.01
-+ CJE=2.92702E-10 VJE=0.67412 MJE=0.3300 FC=0.5 CJC=4.8831E-11 VJC=0.5258 MJC=0.3928 XCJC=0.5287
-+ XTB=1.1398 EG=1.2105 XTI=3.0)
-.MODEL BD140 PNP (IS=2.9537E-13 BF=201.4 NF=1.0 BR=23.765 NR=1.021 ISE=1.8002E-13 NE=1.5
-+ ISC=7.0433E-12 NC=1.38 VAF=137.0 VAR=8.41 IKF=1.0993 IKR=0.10 RB=1.98 RBM=0.01 IRB=0.011
-+ RE=0.1109 RC=0.01 CJE=2.1982E-10 VJE=0.7211 MJE=0.3685 FC=0.5 CJC=6.8291E-11 VJC=0.5499
-+ MJC=0.3668 XCJC=0.5287 XTB=1.4883 EG=1.2343 XTI=3.0)
+.subckt hc_opa1656 out1 inm1 inp1 vee inp2 inm2 out2 vcc
+X1 inp1 inm1 vcc vee out1 OPA1656
+X2 inp2 inm2 vcc vee out2 OPA1656
+.ends
 
+* Diodes Inc MOSFET models are D-G-S; wrap to keep name BSS138/BSS84.
 .subckt BSS138 D G S
-M1 D G S S BSS138M
-.model BSS138M NMOS(LEVEL=1 VTO=1.3 KP=0.45 LAMBDA=0.02 RD=1.5 RS=1.5)
+X1 D G S BSS138W
 .ends
 
 .subckt BSS84 D G S
-M1 D G S S BSS84M
-.model BSS84M PMOS(LEVEL=1 VTO=-1.5 KP=0.22 LAMBDA=0.02 RD=3 RS=3)
+X1 D G S BSS84V
 .ends
 
 .model BAT54 D(IS=1e-7 N=1.05 RS=4 CJO=10p VJ=0.35 M=0.4 BV=30)
+.model 1N4148W D(IS=2.5n RS=0.6 N=1.7 CJO=4p M=0.33 TT=5n BV=100)
+.model 1N4002 D(IS=7n RS=0.04 N=1.5 CJO=25p M=0.33 TT=5u BV=100 IBV=5u)
 
 * Common-anode dual Schottky. Pins: K1 K2 A
 .subckt BAT54A K1 K2 A
@@ -63,7 +44,7 @@ D1 A K1 BAT54
 D2 A K2 BAT54
 .ends
 
-* Fixed 5 V. Pins follow the schematic symbol.
+* Regulators: behavioral stand-ins (no public unencrypted vendor SPICE found).
 .subckt L78L05 OUT GND IN
 Vreg OUT GND DC 5
 Rin IN GND 100k
@@ -74,19 +55,17 @@ Vreg VO GND DC -5
 Rin VI GND 100k
 .ends
 
-* V(VO,ADJ) = 1.25 V. External divider sets the output.
 .subckt LM317L ADJ VO VI
 Eref VO ADJ VALUE = {1.25}
 Rpass VI VO 0.3
 .ends
 
-* V(ADJ,VO) = 1.25 V.
 .subckt LM337 ADJ VI VO
 Eref ADJ VO VALUE = {1.25}
 Rpass VO VI 0.3
 .ends
 
-* Quiescent model: VCOM = 2.5 V, differential DAC outputs at VCOM, ADC inputs terminated.
+* Quiescent stand-in (full PCM3060 SPICE not published).
 .subckt PCM3060 MC MD DOUT LRCK1 BCK1 SCKI1 VDD DGND SCKI2 BCK2 LRCK2 DIN ZEROR ZEROL RST SGND VOUTRM VOUTRP VOUTLM VOUTLP VCOM AGND2 AGND1 VCC VINL VINR MS MODE
 Vcom VCOM AGND1 DC 2.5
 Eorp VOUTRP AGND1 VCOM AGND1 1
@@ -116,7 +95,7 @@ Rvdd VDD DGND 100k
 Rvcc VCC AGND1 100k
 .ends
 
-* Mid-scale linear stand-in for the log pot (45 kohm end to end).
+* Mid-scale linear stand-in for DS1882 (no public SPICE).
 .subckt DS1882E GND A2 A1 VM A0 W0 L0 H0 L1 H1 W1 CE SDA SCL VCC VDD
 Rh0a H0 W0 22.5k
 Rh0b W0 L0 22.5k
@@ -131,13 +110,11 @@ Rscl SCL VDD 10Meg
 Rvm VM GND 10Meg
 .ends
 
-* External supply on J2: pin1 +3.3 V, pin2 GND, pin3 +12 V.
 .subckt PWR3 1 2 3
 V33 1 2 DC 3.3
 V12 3 2 DC 12
 .ends
 
-* Playback head. 1 mV AC across each channel so .ac has a stimulus.
 .subckt PLAY_HEAD 1 2 3 4
 VacR 1 2 DC 0 AC 1m
 VacL 4 3 DC 0 AC 1m
@@ -152,16 +129,13 @@ Rh4 4 3 300
 Lh4 4 3 80m
 .ends
 
-* SONY TC-K222ESA erase head equivalent (P/N 1-543-836-11, S&F)
-* Service manual: Ierase=110±10mA, fosc=160±6kHz.
-* L≈300uH resonates with onboard C56=3.3nF near 160kHz (1/(2π√LC)).
-* Rs≈4Ω is a typical DC/coil loss estimate (L not published; tuned to SM).
+* SONY TC-K222ESA erase head equivalent (P/N 1-543-836-11)
+* Service: Ierase=110±10mA, fosc=160±6kHz; L≈300uH with C56=3.3nF, Rs≈4Ω
 .subckt ERASE_HEAD 1 2
 Rs 1 mid 4
 Ls mid 2 300u
 .ends
 
-* Bias / erase inputs held at 0 V. Edit these sources to inject a test signal.
 .subckt SIG2 1 2
 Vin 1 0 DC 0
 Rfloat 2 0 1G
@@ -186,4 +160,10 @@ R10 10 0 10Meg
 R11 11 0 10Meg
 R12 12 0 10Meg
 R13 13 0 10Meg
+.ends
+
+.subckt SIG4 1 2 3 4
+Va 1 2 DC 0
+Vb 3 2 DC 0
+Rfloat 4 2 1G
 .ends
