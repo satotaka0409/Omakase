@@ -1,0 +1,32 @@
+.title KiCad schematic
+.include "C:/proj/Omakase/circuit/Omakase/spice/spicestudy_2.lib"
+.model D1.1N4148W D
+.model D2.1N4148W D
+.model D3.1N4148W D
+.model D4.1N4148W D
+.options rshunt=1e12
+.ac dec 20 10 10meg
+.include spice/spicestudy_2.lib
+I1 /INPUT GND DC 0 SIN( 0 1m 1k 0 0 0 ) AC 1  
+V2 -15V GND DC -15 
+L1 +15V Net-_Q1-D_ 1u
+V1 +15V GND DC 15 
+C1 +15V GND 1u
+R1 Net-_Q1-D_ Net-_D1-A_ 4.7k
+R5 Net-_D1-A_ Net-_Q1-G_ 100
+D1 Net-_D1-A_ Net-_D1-K_ D1.1N4148W
+D2 Net-_D1-K_ Net-_D2-K_ D2.1N4148W
+R7 Net-_Q1-S_ /OUTPUT 4.7
+XQ1 Net-_Q1-D_ Net-_Q1-G_ Net-_Q1-S_ BSS138
+R2 Net-_D2-K_ /INPUT 10
+D3 Net-_D3-A_ Net-_D3-K_ D3.1N4148W
+R6 Net-_D4-K_ Net-_Q2-G_ 100
+D4 Net-_D3-K_ Net-_D4-K_ D4.1N4148W
+R3 /INPUT Net-_D3-A_ 10
+R8 /OUTPUT Net-_Q2-S_ 4.7
+XQ2 Net-_Q2-D_ Net-_Q2-G_ Net-_Q2-S_ BSS84
+R4 Net-_D4-K_ Net-_Q2-D_ 4.7k
+R9 /OUTPUT GND 1k
+L2 Net-_Q2-D_ -15V 1u
+C2 GND -15V 1u
+.end

@@ -10,6 +10,8 @@
 		}
 	],
 	"settings": {
+		"kicadstudio.viewer.theme": "kicad",
+		"kicadstudio.viewer.syncThemeWithVscode": false,
 		"workbench.settings.useSplitJSON": true,
 		"dotnetAcquisitionExtension.sharedExistingDotnetPath": "C:\\Program Files\\dotnet\\dotnet.exe",
 		"dotnet.defaultSolution": "C:\\proj\\Onta\\Onta.slnx",

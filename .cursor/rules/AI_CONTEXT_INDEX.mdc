@@ -11,7 +11,7 @@ alwaysApply: true
 - 全体仕様
   - `.cursor/rules/Omakase.mdc`
 - アナログ部（電源、再生/録音ヘッドアンプ、DS1882 デジボ、MOSFET 録音出力、消去、定数）
-  - `.cursor/rules/AnalogCircuit.mdc`（正本は `circuit/Omakase/Omakase.kicad_sch`）
+  - `.cursor/rules/AnalogCircuit.mdc`（正本は `circuit/Omakase/HeadCircuit.kicad_sch`）
 
 ## AIへの依頼テンプレート
 

@@ -1,0 +1,76 @@
+* SpiceStudy_2 — manufacturer SPICE models (ngspice)
+*
+* BSS138: Diodes BSS138W topology/C, renamed BSS138
+*   Source: https://www.diodes.com/spice/download/1840/BSS138W.spice.txt
+*   Pins: D G S
+*   Cgd network referenced to SOURCE (not global 0).
+*   VTO: Diodes fit was 1.422 (near datasheet MAX 1.5V). With 2x1N4148
+*   gate bias (~1.34V) that leaves the FET OFF → AC looks like a differentiator
+*   through Cgd. Set VTO=1.0 (datasheet TYP / Zetex BSS138 official) so
+*   Class-AB idle conducts. Capacitance network unchanged.
+*
+* BSS84: Diodes BSS84V topology/C, renamed BSS84
+*   Source: https://www.diodes.com/spice/download/2327/BSS84V.spice.txt
+*   Pins: D G S
+*   VTO: Diodes fit -1.513 → OFF with |Vgs|~1.34V. Set VTO=-1.0 (within
+*   datasheet -0.8..-2.0, typical for 2-diode bias). C network unchanged.
+*
+* Fairchild/onsemi BSS138.lib kept in spice/vendor/ (E2/E3 breaks TRAN).
+*
+* 1N4148W (+ KiCad instance aliases)
+
+*---------- BSS138 (Diodes BSS138W + TYP VTO) ----------
+.SUBCKT BSS138 10 20 30
+* TERMINALS: D G S
+M1 1 2 3 3 BSS138_NMOS L = 1E-006 W = 1E-006
+RD 10 1 0.9338
+RS 30 3 0.001
+RG 20 2 47
+CGS 2 3 1.906E-011
+EGD 12 30 2 1 1
+VFB 14 30 0
+FFB 2 1 VFB 1
+CGD 13 14 4.9E-011
+R1 13 30 1
+D1 12 13 BSS138_DLIM
+DDG 15 14 BSS138_DCGD
+R2 12 15 1
+D2 15 30 BSS138_DLIM
+DSD 3 10 BSS138_DSUB
+.MODEL BSS138_NMOS NMOS LEVEL = 3 VMAX = 8E+005 ETA = 1E-012 VTO = 1.0
++ TOX = 6E-008 NSUB = 1E+016 KP = 0.5025 U0 = 400 KAPPA = 7.117
+.MODEL BSS138_DCGD D CJO = 9.463E-012 VJ = 6.446 M = 0.9816
+.MODEL BSS138_DSUB D IS = 7.582E-010 N = 1.586 RS = 0.1976
++ BV = 65 CJO = 1.173E-011 VJ = 0.03727 M = 0.2868
+.MODEL BSS138_DLIM D IS = 0.0001
+.ENDS BSS138
+
+*---------- BSS84 (Diodes BSS84V + TYP VTO) ----------
+.SUBCKT BSS84 10 20 30
+* TERMINALS: D G S
+M1 1 2 3 3 BSS84_PMOS L = 1E-006 W = 1E-006
+RD 10 1 2.072
+RS 30 3 0.001
+RG 20 2 1
+CGS 2 3 2.301E-011
+EGD 12 30 2 1 1
+VFB 14 30 0
+FFB 2 1 VFB 1
+CGD 13 14 4.1E-011
+R1 13 30 1
+D1 13 12 BSS84_DLIM
+DDG 14 15 BSS84_DCGD
+R2 12 15 1
+D2 30 15 BSS84_DLIM
+DSD 10 3 BSS84_DSUB
+.MODEL BSS84_PMOS PMOS LEVEL = 3 U0 = 400 VMAX = 1E+006 ETA = 0.001 TOX = 6E-008 NSUB = 1E+016 KP = 0.3083 KAPPA = 32.1 VTO = -1.0
+.MODEL BSS84_DCGD D CJO = 7.698E-012 VJ = 0.2 M = 0.2205
+.MODEL BSS84_DSUB D IS = 9.579E-010 N = 1.677 RS = 0.1623 BV = 50 CJO = 9.694E-012 VJ = 0.4761 M = 0.3849
+.MODEL BSS84_DLIM D IS = 0.0001
+.ENDS BSS84
+
+.model 1N4148W D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100 IBV=100u)
+.model D1.1N4148W D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100 IBV=100u)
+.model D2.1N4148W D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100 IBV=100u)
+.model D3.1N4148W D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100 IBV=100u)
+.model D4.1N4148W D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100 IBV=100u)
