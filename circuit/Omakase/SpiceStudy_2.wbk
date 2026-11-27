@@ -30,16 +30,6 @@
           "color": "rgb(55, 126, 184)",
           "signal": "V(/INPUT) (利得)",
           "trace_type": 521
-        },
-        {
-          "color": "rgb(228, 26, 28)",
-          "signal": "V(/OUTPUT) (phase)",
-          "trace_type": 517
-        },
-        {
-          "color": "rgb(228, 26, 28)",
-          "signal": "V(/OUTPUT) (gain)",
-          "trace_type": 521
         }
       ]
     },

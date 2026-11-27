@@ -1,0 +1,44 @@
+* SpiceStudy_3 — models so the sheet runs in KiCad ngspice.
+*
+* hc_lt3045 / hc_lt3094 are behavioral, not the Analog Devices transistor models.
+*   SET current is the datasheet 100 uA.
+*   OUT tracks SET (positive: Vout = Iset*Rset, negative: Vout = -Iset*Rset).
+*   No current limit, dropout, noise, or PSRR. Enough to bias the opamp chain at ±12 V.
+*
+* MPZ1608 is the DC resistance of a power bead (about 0.1 ohm).
+*   Audio-band impedance of the real part is this resistance; the 100 MHz peak is not modeled.
+
+.subckt hc_lt3045 INA INB EN PG ILIM PGFB SET GNDA OUTS OUT GNDB
+* Pin order: 1 IN, 2 IN, 3 EN/UV, 4 PG, 5 ILIM, 6 PGFB, 7 SET, 8 GND, 9 OUTS, 10 OUT, 11 GND
+Rina INA INB 0.01
+Rgnd GNDA GNDB 0.01
+Iset INA SET 100u
+Eout NBUF GNDA SET GNDA 1
+Rout NBUF OUT 0.2
+Routs OUT OUTS 0.01
+Ren EN INA 100Meg
+Rpg PG GNDA 100Meg
+Rilim ILIM GNDA 100Meg
+Rpgfb PGFB GNDA 100Meg
+.ends hc_lt3045
+
+.subckt hc_lt3094 INA INB EN PG PGFB ILIM VIOC SET GNDA OUTS OUTA OUTB INC
+* Pin order: 1 IN, 2 IN, 3 EN/UV, 4 PG, 5 PGFB, 6 ILIM, 7 VIOC, 8 SET, 9 GND,
+*            10 OUTS, 11 OUT, 12 OUT, 13 IN
+Rina INA INB 0.01
+Rinc INA INC 0.01
+Iset SET INA 100u
+Eout NBUF GNDA SET GNDA 1
+Rout NBUF OUTA 0.2
+Routb OUTA OUTB 0.01
+Routs OUTA OUTS 0.01
+Ren EN INA 100Meg
+Rpg PG INA 100Meg
+Rpgfb PGFB INA 100Meg
+Rilim ILIM GNDA 100Meg
+Rvioc VIOC INA 100Meg
+.ends hc_lt3094
+
+.subckt MPZ1608 A B
+RDCR A B 0.1
+.ends MPZ1608

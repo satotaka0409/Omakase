@@ -3,6 +3,7 @@
 
 .include spice/vendor/ti_opa161x/OPA161x.LIB
 .include spice/vendor/ti_opa1656_real/OPA1656.LIB
+.include spice/vendor/ti_opa164x/OPA164x.LIB
 .include spice/vendor/ne5532_ti_macromodel.lib
 .include spice/vendor/diodes_BSS138W.spice.txt
 .include spice/vendor/diodes_BSS84V.spice.txt
@@ -23,6 +24,21 @@ X2 inp2 inm2 vcc vee out2 OPA161x
 .subckt hc_opa1656 out1 inm1 inp1 vee inp2 inm2 out2 vcc
 X1 inp1 inm1 vcc vee out1 OPA1656
 X2 inp2 inm2 vcc vee out2 OPA1656
+.ends
+
+.subckt hc_opa1642 out1 inm1 inp1 vee inp2 inm2 out2 vcc
+X1 inp1 inm1 vcc vee out1 OPA164x
+X2 inp2 inm2 vcc vee out2 OPA164x
+.ends
+
+* Quad wrapper: KiCad pin order matches SOIC-14.
+* 1 OUTA  2 INA-  3 INA+  4 V+  5 INB+  6 INB-  7 OUTB
+* 8 OUTC  9 INC-  10 INC+  11 V-  12 IND+  13 IND-  14 OUTD
+.subckt hc_opa1644 outa inma inpa vcc inpb inmb outb outc inmc inpc vee inpd inmd outd
+X1 inpa inma vcc vee outa OPA164x
+X2 inpb inmb vcc vee outb OPA164x
+X3 inpc inmc vcc vee outc OPA164x
+X4 inpd inmd vcc vee outd OPA164x
 .ends
 
 * Diodes Inc MOSFET models are D-G-S; wrap to keep name BSS138/BSS84.

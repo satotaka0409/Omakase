@@ -1,0 +1,169 @@
+* HeadCircuit SPICE models (ngspice / KiCad).
+* Vendor sources under spice/vendor/. Paths are relative to the project directory.
+
+.include spice/vendor/ti_opa161x/OPA161x.LIB
+.include spice/vendor/ti_opa1656_real/OPA1656.LIB
+.include spice/vendor/ne5532_ti_macromodel.lib
+.include spice/vendor/diodes_BSS138W.spice.txt
+.include spice/vendor/diodes_BSS84V.spice.txt
+.include spice/vendor/st_BD139_pspice.lib
+.include spice/vendor/st_BD140_pspice.lib
+
+* Dual wrappers: KiCad pin order OUTA INA- INA+ VEE INB+ INB- OUTB VCC
+.subckt hc_ne5532 out1 inm1 inp1 vee inp2 inm2 out2 vcc
+X1 inp1 inm1 vcc vee out1 NE5532_1
+X2 inp2 inm2 vcc vee out2 NE5532_1
+.ends
+
+.subckt hc_opa1612 out1 inm1 inp1 vee inp2 inm2 out2 vcc
+X1 inp1 inm1 vcc vee out1 OPA161x
+X2 inp2 inm2 vcc vee out2 OPA161x
+.ends
+
+.subckt hc_opa1656 out1 inm1 inp1 vee inp2 inm2 out2 vcc
+X1 inp1 inm1 vcc vee out1 OPA1656
+X2 inp2 inm2 vcc vee out2 OPA1656
+.ends
+
+* Diodes Inc MOSFET models are D-G-S; wrap to keep name BSS138/BSS84.
+.subckt BSS138 D G S
+X1 D G S BSS138W
+.ends
+
+.subckt BSS84 D G S
+X1 D G S BSS84V
+.ends
+
+.model BAT54 D(IS=1e-7 N=1.05 RS=4 CJO=10p VJ=0.35 M=0.4 BV=30)
+.model 1N4148W D(IS=2.5n RS=0.6 N=1.7 CJO=4p M=0.33 TT=5n BV=100)
+.model 1N4002 D(IS=7n RS=0.04 N=1.5 CJO=25p M=0.33 TT=5u BV=100 IBV=5u)
+
+* Common-anode dual Schottky. Pins: K1 K2 A
+.subckt BAT54A K1 K2 A
+D1 A K1 BAT54
+D2 A K2 BAT54
+.ends
+
+* Regulators: behavioral stand-ins (no public unencrypted vendor SPICE found).
+.subckt L78L05 OUT GND IN
+Vreg OUT GND DC 5
+Rin IN GND 100k
+.ends
+
+.subckt L79L05 GND VI VO
+Vreg VO GND DC -5
+Rin VI GND 100k
+.ends
+
+.subckt LM317L ADJ VO VI
+Eref VO ADJ VALUE = {1.25}
+Rpass VI VO 0.3
+.ends
+
+.subckt LM337 ADJ VI VO
+Eref ADJ VO VALUE = {1.25}
+Rpass VO VI 0.3
+.ends
+
+* Quiescent stand-in (full PCM3060 SPICE not published).
+.subckt PCM3060 MC MD DOUT LRCK1 BCK1 SCKI1 VDD DGND SCKI2 BCK2 LRCK2 DIN ZEROR ZEROL RST SGND VOUTRM VOUTRP VOUTLM VOUTLP VCOM AGND2 AGND1 VCC VINL VINR MS MODE
+Vcom VCOM AGND1 DC 2.5
+Eorp VOUTRP AGND1 VCOM AGND1 1
+Eorm VOUTRM AGND1 VCOM AGND1 1
+Eolp VOUTLP AGND1 VCOM AGND1 1
+Eolm VOUTLM AGND1 VCOM AGND1 1
+RinL VINL AGND1 20k
+RinR VINR AGND1 20k
+Rag AGND2 AGND1 0.01
+Rsg SGND DGND 0.01
+R1 MC DGND 10Meg
+R2 MD DGND 10Meg
+R3 DOUT DGND 10Meg
+R4 LRCK1 DGND 10Meg
+R5 BCK1 DGND 10Meg
+R6 SCKI1 DGND 10Meg
+R7 SCKI2 DGND 10Meg
+R8 BCK2 DGND 10Meg
+R9 LRCK2 DGND 10Meg
+R10 DIN DGND 10Meg
+R11 ZEROR DGND 10Meg
+R12 ZEROL DGND 10Meg
+R13 RST DGND 10Meg
+R14 MS DGND 10Meg
+R15 MODE DGND 10Meg
+Rvdd VDD DGND 100k
+Rvcc VCC AGND1 100k
+.ends
+
+* Mid-scale linear stand-in for DS1882 (no public SPICE).
+.subckt DS1882E GND A2 A1 VM A0 W0 L0 H0 L1 H1 W1 CE SDA SCL VCC VDD
+Rh0a H0 W0 22.5k
+Rh0b W0 L0 22.5k
+Rh1a H1 W1 22.5k
+Rh1b W1 L1 22.5k
+Ra2 A2 GND 10Meg
+Ra1 A1 GND 10Meg
+Ra0 A0 GND 10Meg
+Rce CE VDD 10Meg
+Rsda SDA VDD 10Meg
+Rscl SCL VDD 10Meg
+Rvm VM GND 10Meg
+.ends
+
+.subckt PWR3 1 2 3
+V33 1 2 DC 3.3
+V12 3 2 DC 12
+.ends
+
+.subckt PLAY_HEAD 1 2 3 4
+VacR 1 2 DC 0 AC 1m
+VacL 4 3 DC 0 AC 1m
+Rb2 2 0 10Meg
+Rb3 3 0 10Meg
+.ends
+
+.subckt REC_HEAD 1 2 3 4
+Rh1 1 2 300
+Lh1 1 2 80m
+Rh4 4 3 300
+Lh4 4 3 80m
+.ends
+
+* SONY TC-K222ESA erase head equivalent (P/N 1-543-836-11)
+* Service: Ierase=110±10mA, fosc=160±6kHz; L≈300uH with C56=3.3nF, Rs≈4Ω
+.subckt ERASE_HEAD 1 2
+Rs 1 mid 4
+Ls mid 2 300u
+.ends
+
+.subckt SIG2 1 2
+Vin 1 0 DC 0
+Rfloat 2 0 1G
+.ends
+
+.subckt SIG3 1 2 3
+Va 1 2 DC 0
+Vb 3 2 DC 0
+.ends
+
+.subckt SOC13 1 2 3 4 5 6 7 8 9 10 11 12 13
+R1 1 0 10Meg
+R2 2 0 10Meg
+R3 3 0 10Meg
+R4 4 0 10Meg
+R5 5 0 10Meg
+R6 6 0 10Meg
+R7 7 0 10Meg
+R8 8 0 10Meg
+R9 9 0 10Meg
+R10 10 0 10Meg
+R11 11 0 10Meg
+R12 12 0 10Meg
+R13 13 0 10Meg
+.ends
+
+.subckt SIG4 1 2 3 4
+Va 1 2 DC 0
+Vb 3 2 DC 0
+Rfloat 4 2 1G
+.ends

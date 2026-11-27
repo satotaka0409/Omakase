@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Omakase")(type "KiCad")(uri "C:/proj/Omakase/circuit/Omakase/Omakase.pretty")(options "")(descr "Omakase project footprints"))
+)

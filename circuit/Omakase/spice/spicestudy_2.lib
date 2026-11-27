@@ -74,3 +74,8 @@ DSD 10 3 BSS84_DSUB
 .model D2.1N4148W D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100 IBV=100u)
 .model D3.1N4148W D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100 IBV=100u)
 .model D4.1N4148W D(IS=2.52n RS=0.568 N=1.752 CJO=4p M=0.4 TT=20n BV=100 IBV=100u)
+
+* TC-K222ESA LA record head 1ch on SpiceStudy_2 OUTPUT: L3=5mH, R10=50 (Sony amorphous REC ballpark; SM does not publish L).
+
+* Bias resonance: C4=350p parallel with L3=5mH -> f0=120.3kHz. Audio via C3=10u + R9=1k (pass 20-25kHz).
+
