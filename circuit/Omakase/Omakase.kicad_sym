@@ -4996,4 +4996,397 @@
       )
     )
   )
+  (symbol "OPA1632"
+    (pin_names
+      (offset 0.508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U" (at 0 16.51 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+    )
+    (property "Value" "OPA1632" (at 0 -16.51 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+    )
+    (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa1632.pdf"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+      (hide yes)
+    )
+    (property "Description" "Fully differential high-performance audio operational amplifier, SOIC-8 / HVSSOP-8"
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "fully differential opamp OPA1632 audio TI FDA"
+      (at 0 0 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+      (hide yes)
+    )
+    (property "MPN" "OPA1632DR" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.016 1.016)))
+    )
+    (property "Manufacturer" "Texas Instruments" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.016 1.016)))
+    )
+    (property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* HTSSOP*3x3mm*P0.65mm* MSOP*3x3mm*P0.65mm*" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.016 1.016)))
+    )
+    (symbol "OPA1632_0_1"
+      (rectangle
+        (start -7.62 -10.16)
+        (end 7.62 10.16)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "OPA1632_1_1"
+      (pin input line
+        (at -10.16 6.35 0)
+        (length 2.54)
+        (name "VIN+"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line
+        (at -10.16 2.54 0)
+        (length 2.54)
+        (name "VIN-"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line
+        (at -10.16 -2.54 0)
+        (length 2.54)
+        (name "VOCM"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line
+        (at -10.16 -6.35 0)
+        (length 2.54)
+        (name "Enable"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin output line
+        (at 10.16 3.81 180)
+        (length 2.54)
+        (name "VOUT+"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin output line
+        (at 10.16 -3.81 180)
+        (length 2.54)
+        (name "VOUT-"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line
+        (at 0 12.7 270)
+        (length 2.54)
+        (name "V+"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line
+        (at 0 -12.7 90)
+        (length 2.54)
+        (name "V-"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+(symbol "OPA1637"
+    (pin_names
+      (offset 0.508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U" (at 0 16.51 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+    )
+    (property "Value" "OPA1637" (at 0 -16.51 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+    )
+    (property "Footprint" "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa1637.pdf"
+      (at 0 -7.62 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+      (hide yes)
+    )
+    (property "Description" "Fully differential high-fidelity audio operational amplifier, VSSOP-8. Orderable OPA1637DGKR. Pin 7 PD floats or ties to V+ to run."
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "fully differential opamp OPA1637 audio TI FDA Burr-Brown"
+      (at 0 0 0)
+      (effects
+        (font (size 1.016 1.016))
+      )
+      (hide yes)
+    )
+    (property "MPN" "OPA1637DGKR" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.016 1.016)))
+    )
+    (property "Manufacturer" "Texas Instruments" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.016 1.016)))
+    )
+    (property "ki_fp_filters" "VSSOP*3x3mm*P0.65mm* MSOP*3x3mm*P0.65mm*" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.016 1.016)))
+    )
+    (symbol "OPA1637_0_1"
+      (rectangle
+        (start -7.62 -10.16)
+        (end 7.62 10.16)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "OPA1637_1_1"
+      (pin input line
+        (at -10.16 6.35 0)
+        (length 2.54)
+        (name "VIN+"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line
+        (at -10.16 2.54 0)
+        (length 2.54)
+        (name "VIN-"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line
+        (at -10.16 -2.54 0)
+        (length 2.54)
+        (name "VOCM"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line
+        (at -10.16 -6.35 0)
+        (length 2.54)
+        (name "Enable"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin output line
+        (at 10.16 3.81 180)
+        (length 2.54)
+        (name "VOUT+"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin output line
+        (at 10.16 -3.81 180)
+        (length 2.54)
+        (name "VOUT-"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line
+        (at 0 12.7 270)
+        (length 2.54)
+        (name "V+"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line
+        (at 0 -12.7 90)
+        (length 2.54)
+        (name "V-"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+  (symbol "PESD5V0U2BT"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "D"
+      (at 0 3.81 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Value" "PESD5V0U2BT"
+      (at 0 -3.81 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 0 -5.08 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0U2BT.pdf"
+      (at 0 -3.81 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Description" "Nexperia bidirectional dual ESD protection, VRWM 5 V, Cd 2.9 pF, SOT-23. K1 and K2 to the lines, CC to ground."
+      (at 0 -10.16 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "ki_keywords" "PESD5V0U2BT ESD TVS bidirectional SOT-23 Nexperia"
+      (at 0 0 0)
+      (effects
+        (font (size 1.27 1.27))
+      )
+      (hide yes)
+    )
+    (property "Manufacturer" "Nexperia" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "MPN" "PESD5V0U2BT,215" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "ki_fp_filters" "SOT-23*" (at 0 0 0)
+      (hide yes)
+      (effects (font (size 1.27 1.27)))
+    )
+    (symbol "PESD5V0U2BT_0_1"
+      (rectangle
+        (start -2.54 -2.54)
+        (end 2.54 2.54)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "PESD5V0U2BT_1_1"
+      (pin passive line
+        (at -3.81 1.27 0)
+        (length 1.27)
+        (name "K1"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "1"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at -3.81 -1.27 0)
+        (length 1.27)
+        (name "K2"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "2"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+      (pin passive line
+        (at 3.81 0 180)
+        (length 1.27)
+        (name "CC"
+          (effects (font (size 1.27 1.27)))
+        )
+        (number "3"
+          (effects (font (size 1.27 1.27)))
+        )
+      )
+    )
+  )
 )

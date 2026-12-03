@@ -11,7 +11,9 @@ alwaysApply: true
 - 全体仕様
   - `.cursor/rules/Omakase.mdc`
 - アナログ部（電源、再生計装アンプ、TAC5112、録音 MOSFET 出力、消去。IEC イコライザはデジタル）
-  - `.cursor/rules/AnalogCircuit.mdc`（正本は `circuit/Omakase/HeadCircuit.kicad_sch`）
+  - `.cursor/rules/HeadCircuit.mdc`（正本は `circuit/Omakase/HeadCircuit.kicad_sch`）
+- SoC 基板（STM32H743 / H745、USB、消去・録音バイアス）
+  - `.cursor/rules/SocBoard.mdc`（正本は `circuit/Omakase/SocBoard.kicad_sch`）
 
 ## AIへの依頼テンプレート
 

@@ -1,0 +1,246 @@
+---
+alwaysApply: true
+---
+
+# 回路
+
+- ../../circuit/Omakase/SocBoard.kicad_sch
+
+# SoC 基板概要
+
+- 回路図の正本: `circuit/Omakase/SocBoard.kicad_sch`
+- デジタル部は STM32 が 2 個。U1 が STM32H743VITx（LQFP-100）、U2 が STM32H745ZITx（LQFP-144、デュアルコア）。
+- USB-C（J8）はデバイス側。CC は 5.1kΩ で UFP。TS3USB3031（U6）の先に、H745 の USB FS、H743 の USB FS、USB3300（U5、H745 の ULPI）がぶら下がる。
+- 消去・録音バイアスは、MCU の DAC を MCP6022（U8 / U9）で受け、約 159kHz の LC を通して J9 へ出す。J9 はヘッド基板 J4（消去・録音バイアス）の相手側。
+- ヘッド基板 J3 の相手は、このシートの J2（2 列 23 ピン、SoC SAI I2C CLK）。信号は H743 へ。
+
+# 電源
+
+レールは `+D3.3V`、`+A3.3V`、`+12V`。`+D3.3V` の発生源は無い。
+
+- U3（AZ1117CH2-3.3）: IN（pin 1）が `+12V`、GND が AGND、OUT が 3.3V。出力は C48 22µF で AGND に落とし、フェライト L2（MPZ1608S601ATA00）を通して `+A3.3V` にする。入力の C44 100µF も `+12V` で AGND。
+- `+A3.3V`: L2 の負荷側。C51 10µF、C12 4.7µF、C2 / C14 / C54 1µF、C11 / C42 / C70 / C73 0.1µF で AGND。H743 / H745 の VDDA と VREF+、MCP6022 の V+。
+- `+D3.3V`: 両 MCU の VDD、USB3300、CDCLVC1102、TS3USB3031、SWD と UART の VCC、J1 の pin 5 / 7 / 9 / 11 / 13、J2 の IOVDD（pin 19 / 21 / 23）。VDD の 0.1µF は DGND 側。
+- `+12V`: J1 の pin 1 / 3、J2 の pin 1 / 3、U3 の IN。発生源は無い。
+- グラウンドの電源シンボルは AGND と DGND。別ネットのまま。USB-C のグラウンドピンと CC の 5.1kΩ は AGND。
+
+VBAT:
+
+- H743 の VBAT（pin 6）は `+D3.3V` に直結。
+- H745 の VBAT（pin 8）は、`+D3.3V` から BAT54J（D1、アノードが `+D3.3V`）と R13 100Ω を通す。VBAT に C19 と C20 0.1µF。C19 の値は 3.3F、フットプリントは PLCC-44。
+
+H745 の内蔵 SMPS ピン:
+
+- VDDSMPS（pin 16）は `+D3.3V`。VSSSMPS（pin 14）は DGND。
+- VLXSMPS（pin 15）と VFBSMPS（pin 17）は未接続で、互いの短絡も無い。
+- PDR_ON（pin 142）は R11 10kΩ で `+D3.3V`。
+- VDD33_USB（pin 91）と VDD50_USB（pin 90）はどちらも `+D3.3V`。内蔵 USB レギュレータは使わず、外部 3.3V でトランシーバを動かす。VDDLDO も `+D3.3V`。
+
+VCAP は各ピン 2.2µF で、戻りは VSS と同じ AGND。H743 は C3 / C4（pin 48 と pin 73）。H745 は C16 / C17 / C18（pin 68、pin 103、pin 140）。
+
+VSS:
+
+- H743 の VSS（pin 10、26、49、74、99）と VSSA（pin 19）は AGND。
+- H745 の VSS（pin 6、12、18、33、41、55、69、80、89、104、118、128、141）と VSSA（pin 34）は AGND。VSSSMPS だけが DGND。
+- VDD の 0.1µF は DGND なので、チップの VDD と VSS の間には入っていない。AGND と DGND の接続は無い。
+
+# STM32 の配線
+
+水晶はどちらにも無い。H745 の PH0 / PH1 は未接続。H743 と H745 の PA9 は、どちらも USB の VBUS 検知（ラベル `VBUS`）。
+
+## デバッグとブート
+
+SWD は 6 ピン。J4 が H743、J6 が H745。フットプリントは空。
+
+| Pin | H743（J4） | H745（J6） |
+| --- | --- | --- |
+| 1 | `+D3.3V` | `+D3.3V` |
+| 2 | PA14 SWCLK、R4 22Ω | PA14 SWCLK、R15 22Ω |
+| 3 | DGND | DGND |
+| 4 | PA13 SWDIO、R3 22Ω | PA13 SWDIO、R14 22Ω |
+| 5 | NRST、R2 22Ω | NRST、R12 22Ω |
+| 6 | PB3 SWO、R5 22Ω | PB3 SWO、R16 22Ω |
+
+NRST は H743 が C1 47nF、H745 が C13 47nF で DGND。SW1 / SW3（Reset）は NRST を DGND へつなぐ。外部プルアップは無く、押していない間は内蔵プルアップで H。
+
+BOOT0 は R6（H743 pin 94）と R7（H745 pin 135）の 10kΩ で DGND。SW2（DFU Switch、GW12LJP）が両方の BOOT0 を `+D3.3V` へつなぐ。
+
+## UART
+
+2.54mm ピッチの 4 ピン（`Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical`）。J3 が H743、J5 が H745。直列抵抗は無い。どちらも USART2、AF7。
+
+| Pin | J3 H743 | J5 H745 |
+| --- | --- | --- |
+| 1 | `+D3.3V` | `+D3.3V` |
+| 2 | PD5 USART2_TX | PD5 USART2_TX |
+| 3 | PD6 USART2_RX | PD6 USART2_RX |
+| 4 | DGND | DGND |
+
+TX は MCU 出力、RX は MCU 入力。
+
+## SAI / I2C（J2）
+
+ヘッド基板 J3 と同じピン並び。奇数ピンが信号と電源、偶数ピンが DGND。信号はラベルで H743 へ。フットプリントは空。
+
+| J2 | 信号 | H743 | 機能 |
+| --- | --- | --- | --- |
+| 5 | GPO1 | PB4 | GPIO |
+| 7 | FSYNC | PE4 | SAI1_FS_A |
+| 9 | BCLK | PE5 | SAI1_SCK_A |
+| 11 | DOUT | PE3 | SAI1_SD_B。コーデックから MCU |
+| 13 | DIN | PE6 | SAI1_SD_A。MCU からコーデック |
+| 15 | SDA | PB11 | I2C2_SDA |
+| 17 | SCL | PB10 | I2C2_SCL |
+| 1, 3 | `+12V` | | 発生源は無い |
+| 19, 21, 23 | `+D3.3V` | | IOVDD |
+| 偶数 | DGND | | |
+
+## MCU 間の 5 本
+
+| H743 | 途中 | H745 |
+| --- | --- | --- |
+| PB12 | R8 10kΩ で `+D3.3V` | PE11 |
+| PB13 | R10 22Ω | PE12 |
+| PB14 | 直結 | PE13 |
+| PB15 | 直結 | PE14 |
+| PB6 | R9 10kΩ で DGND | PE15 |
+
+# USB
+
+## コネクタと ESD
+
+J8 は USB-C レセプタクル（USB 2.0、14 ピン）。フットプリントプロパティは WDFN-10。
+
+| ピン | 接続 |
+| --- | --- |
+| A1 / A12 / B1 / B12 | AGND |
+| A4 / A9 / B4 / B9 | VBUS。USBLC6 の VBUS と C75 1µF（AGND）。R49 820Ω の先がラベル `VBUS`（H743 PA9、H745 PA9、USB3300 の VBUS） |
+| A5 CC1 | R28 5.1kΩ → AGND |
+| B5 CC2 | R29 5.1kΩ → AGND |
+| A6 / B6 D+、A7 / B7 D- | USBLC6-2SC6（U7）→ TS3USB3031 の D+ / D- |
+| SHIELD | 未接続 |
+
+CC の 5.1kΩ は UFP（デバイス）。CC コントローラは無い。
+
+## TS3USB3031（U6）
+
+VCC は `+D3.3V`、GND は DGND。共通側 D+ / D- がコネクタ側。
+
+| ポート | 接続 |
+| --- | --- |
+| USB1+ / USB1-（pin 3 / 4） | H745 PA11 / PA12（USB FS） |
+| USB2+ / USB2-（pin 5 / 6） | H743 PA11 / PA12（USB FS） |
+| MHL+ / MHL-（pin 7 / 8） | USB3300 DP / DM |
+
+データシートの選択（SEL1, SEL0）:
+
+| SEL1 | SEL0 | つながる先 |
+| --- | --- | --- |
+| L | L | USB1（H745 FS） |
+| L | H | USB2（H743 FS） |
+| H | L | MHL（USB3300） |
+| H | H | High-Z |
+
+SW5（USB Selector）は SEL0 と SEL1 を同時に動かす。R31 / R30 の 10kΩ で両方 DGND に落ち、スイッチオンで両方 `+D3.3V`。取れる状態は 00（H745 の FS）と 11（High-Z）。H743 の FS と USB3300 は、このスイッチでは選ばれない。
+
+## USB3300-EZK（U5）と H745 の ULPI
+
+24.000MHz の Y1。負荷容量 C57 / C58 は 12pF で DGND。RBIAS は R21 12kΩ 1% で DGND。VDD3.3（pin 6 / 16 / 25 / 30）と REG_EN（pin 31）は `+D3.3V`。バイパスは C49 / C50 / C52 / C53 の 0.1µF。内部 1.8V レギュレータは有効。
+
+1.8V は内蔵レギュレータの別出力。VDD1.8（pin 15 / 26）は互いに接続し、C46 0.1µF と C45 4.7µF。VDDA1.8（pin 29）は C43 0.1µF と C76 4.7µF。どちらも AGND。VDD1.8 と VDDA1.8 はつないでない。
+
+ULPI:
+
+| USB3300 | H745 |
+| --- | --- |
+| DATA0（pin 24） | PA3 |
+| DATA1（pin 23） | PB0 |
+| DATA2（pin 22） | PB1 |
+| DATA3（pin 21） | PB10 |
+| DATA4（pin 20） | PB11 |
+| DATA5（pin 19） | PB12 |
+| DATA6（pin 18） | PB13 |
+| DATA7（pin 17） | PB5 |
+| STP（pin 13） | PC0。R18 10kΩ で `+D3.3V` |
+| DIR（pin 12） | PC2_C |
+| NXT（pin 11） | PC3_C |
+| RESET（pin 9、active high） | PA1。R19 10kΩ で `+D3.3V` |
+| CLKOUT（pin 14） | 下のクロックバッファ |
+
+CPEN、EXTVBUS、ID は未接続。
+
+# クロック
+
+USB3300 の CLKOUT は、24MHz 水晶のとき 60MHz。R20 22Ω で CDCLVC1102（U4）の CLKIN へ入れる。1G（pin 2）は `+D3.3V` で、出力は常時有効。VDD は `+D3.3V`、GND は DGND。
+
+| 出力 | 経由 | 行き先 |
+| --- | --- | --- |
+| Y0（pin 3） | R1 22Ω | H743 PH0（外部クロック入力）。PH1 は未接続 |
+| Y1（pin 8） | R17 22Ω | H745 PA5（ULPI_CK） |
+
+STM32H743 の HSE 外部クロック範囲は 4〜48MHz。PH0 に入っているのは 60MHz。
+
+# 消去・録音バイアス
+
+MCP6022 は 2 個。電源は `+A3.3V` / AGND。U8B が基準バッファ、U8A / U9A / U9B が 3 系統の出力。J9 の並びにすると、ヘッド基板 J4 と次の対応になる。
+
+| J9 | ヘッド基板 J4 | アンプ | DAC |
+| --- | --- | --- | --- |
+| 1 | Pin1 消去 | U8A | H745 PA4（DAC1_OUT1）、C62 0.1µF |
+| 2 | Pin2 録音バイアス | U9A | H743 PA4（DAC1_OUT1）、C63 0.1µF |
+| 4 | Pin4 録音バイアス | U9B | H743 PA5（DAC1_OUT2）、C61 0.1µF |
+| 3 | Pin3 GND | AGND | |
+
+各出力段は同じ形。
+
+1. DAC を 0.1µF で、10kΩ / 10kΩ の中点へ入れる。H745 側が R36 / R37、H743 の PA4 側が R38 / R39、PA5 側が R34 / R35。中点は `+A3.3V` と AGND の分圧。
+2. 中点から 430Ω（R40 / R41 / R42）で非反転入力へ。
+3. 非反転入力と AGND の間に、100µH（L4 / L3 / L5）と 10nF（C65 / C64 / C66）の並列。共振は 1/(2π√(100µH×10nF)) = 159kHz。インダクタは直流で AGND へ短絡するので、非反転入力の直流は 0V。10kΩ 分圧の 1.65V は 430Ω を通ってインダクタに流れる。
+4. 反転入力は出力から 3.3kΩ（R48 / R47 / R46）。グラウンド側は 1kΩ（R45 / R43 / R44）と 0.1µF（C69 / C67 / C68）の直列で AGND。直流ゲインは 1、交流ゲインは 1 + 3.3kΩ/1kΩ = 4.3。U8A の R48 と U9A の R47 は片側が未接続で、この帰還は U9B だけが閉じている。
+5. 出力は 0.1µF（C74 / C72 / C71）で J9 へ。
+
+負電源が無く、非反転入力の直流が AGND（負レール）なので、159kHz のサインは下側がレールに当たる。
+
+## 基準バッファとアッテネータ
+
+U8B は出力（pin 7）と反転入力（pin 6）を短絡したボルテージフォロワ。非反転入力は R32 10kΩ（`+A3.3V`）と R33 10kΩ（AGND）の中点。
+
+SW4（値「アッテネータセレクター」）の pin 7〜12 は AGND。pin 1〜5 が次の抵抗をその中点から AGND へ足す。pin 6 はフォロワ出力を AGND へ短絡する。
+
+| SW4 | 抵抗 |
+| --- | --- |
+| 1 | R23 1kΩ |
+| 2 | R24 6.8kΩ |
+| 3 | R25 33kΩ |
+| 4 | R26 100kΩ |
+| 5 | R27 330kΩ |
+| 6 | フォロワ出力を AGND へ |
+
+フォロワ出力は H745 PA0（ADC）へ行き、BAT54S（D2）で AGND と `+D3.3V` にクランプする。シンボルは 12 ピン、フットプリントは 6 端子の GW12LJP。
+
+J7 は 1 ピン。ピン側を SD24C-01F（D3）で AGND にクランプし、C59 4.7µF と R22 100kΩ で U8B の非反転入力へ入れる。
+
+# コネクタ
+
+| Ref | 用途 |
+| --- | --- |
+| J1 | `+12V` と `+D3.3V` |
+| J2 | ヘッド基板 J3（SAI / I2C / `+12V` / `+D3.3V`）。2 列 23 ピン。フットプリント空 |
+| J3 | H743 UART。2.54mm、4 ピン |
+| J4 | H743 SWD。6 ピン。フットプリント空 |
+| J5 | H745 UART。2.54mm、4 ピン |
+| J6 | H745 SWD。6 ピン。フットプリント空 |
+| J7 | 基準入力。1 ピン |
+| J8 | USB-C。デバイス。フットプリントプロパティは WDFN-10 |
+| J9 | 消去・録音バイアス。ヘッド基板 J4 の相手 |
+
+# 現状の配線
+
+- VSS と VSSA は AGND。VDD のバイパスと VSSSMPS は DGND。AGND と DGND はつながっていない。
+- `+D3.3V` と `+12V` は、このシートに発生源が無い。`+A3.3V` だけが U3 から出る。U3 の入力は `+12V`。
+- H745 の VDD50_USB と VDD33_USB は `+D3.3V`。USB を使うときは USBREGEN を 0 のまま、USB33DEN を立てる。
+- H743 の HSE 入力 PH0 は 60MHz。H743 の外部クロック範囲は 4〜48MHz。
+- USB3300 の RESET は R19 10kΩ で `+D3.3V`。active high なので、PA1 が L を出すまでリセットのまま。
+- 消去 U8A と録音 U9A の帰還 3.3kΩ（R48、R47）は片側が未接続。
+- U8 のフットプリントは DIP-20。U9 のフットプリントは空。MCP6022 は 8 ピン。
+- J8 のフットプリントは USB-C ではなく WDFN-10。VCAP の C3 / C4 / C16 / C17 / C18 のフットプリントはダイオード。C19 は 3.3F で PLCC-44。

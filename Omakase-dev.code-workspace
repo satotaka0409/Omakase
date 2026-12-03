@@ -72,7 +72,8 @@
 			"usernamehw.errorlens",
 			"anysphere.csharp",
 			"ms-dotnettools.vscode-dotnet-runtime",
-			"oaslananka.kicadstudiokit"
+			"oaslananka.kicadstudiokit",
+			"zaaack.markdown-editor"
 		]
 	}
 }
