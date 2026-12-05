@@ -12,8 +12,10 @@ alwaysApply: true
   - `.cursor/rules/Omakase.mdc`
 - アナログ部（電源、再生計装アンプ、TAC5112、録音 MOSFET 出力、消去。IEC イコライザはデジタル）
   - `.cursor/rules/HeadCircuit.mdc`（正本は `circuit/Omakase/HeadCircuit.kicad_sch`）
-- SoC 基板（STM32H743 / H745、USB、消去・録音バイアス）
+- SoC 基板（STM32H743 / H745、W25Q128、USB、消去・録音バイアス。H743 の SAI は J2、H745 の SAI は J5。HSE は USB3300 の 60MHz を 2 分周した 30MHz）
   - `.cursor/rules/SocBoard.mdc`（正本は `circuit/Omakase/SocBoard.kicad_sch`）
+- ライン入出力基板（ライン入力、ライン出力、ヘッドフォン、TAC5112）
+  - `.cursor/rules/LineInOutBoard.mdc`（正本は `circuit/Omakase/LineInOutBoard.kicad_sch`）
 
 ## AIへの依頼テンプレート
 
