@@ -7,6 +7,10 @@
 		{
 			"name": "root",
 			"path": "./"
+		},
+		{
+			"name": "H743 M7",
+			"path": "./firmware/h743/m7"
 		}
 	],
 	"settings": {
@@ -18,6 +22,7 @@
 		"debug.allowBreakpointsEverywhere": true,
 		"files.encoding": "utf8",
 		"files.autoGuessEncoding": false,
+		"files.eol": "\n",
 		"terminal.integrated.defaultProfile.windows": "PowerShell (UTF-8)",
 		"terminal.integrated.profiles.windows": {
 			"PowerShell (UTF-8)": {
@@ -49,8 +54,13 @@
 		},
 		"search.exclude": {
 			"**/bin": true,
-			"**/obj": true
+			"**/obj": true,
+			"**/firmware/**/build": true,
+			"**/firmware/**/build-release": true
 		},
+		"cmake.ignoreCMakeListsMissing": true,
+		"cortex-debug.gdbPath": "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\12.2 mpacbti-rel1\\bin\\arm-none-eabi-gdb.exe",
+		"cortex-debug.openocdPath": "C:\\Users\\satot\\AppData\\Local\\Microsoft\\WinGet\\Packages\\xpack-dev-tools.openocd-xpack_Microsoft.Winget.Source_8wekyb3d8bbwe\\xpack-openocd-0.12.0-7\\bin\\openocd.exe",
 		"prettier.documentSelectors": [
 			"**/*.md",
 			"**/*.mdc",
@@ -73,7 +83,11 @@
 			"anysphere.csharp",
 			"ms-dotnettools.vscode-dotnet-runtime",
 			"oaslananka.kicadstudiokit",
-			"zaaack.markdown-editor"
+			"zaaack.markdown-editor",
+			"llvm-vs-code-extensions.vscode-clangd",
+			"ms-vscode.cmake-tools",
+			"twxs.cmake",
+			"marus25.cortex-debug"
 		]
 	}
 }

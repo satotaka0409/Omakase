@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.elf binary
+*.bin binary
+*.hex binary
+*.map binary
+*.o binary
+*.obj binary
+*.svd text eol=lf

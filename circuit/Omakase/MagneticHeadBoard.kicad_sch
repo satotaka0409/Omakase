@@ -5,7 +5,7 @@
 	(uuid "71885d2f-6132-478e-bec7-4d8c18a5cf57")
 	(paper "A2")
 	(title_block
-		(title "HeadCircuit 磁気ヘッドアンプ　再生・録音・消去")
+		(title "MagneticHeadBoard 磁気ヘッドアンプ　再生・録音・消去")
 		(date "2026-10-11")
 		(rev "0.1")
 		(company "佐藤孝保")
@@ -3666,344 +3666,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Diode:BAT54A"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0.635 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BAT54A"
-				(at -6.35 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 1.905 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds11005.pdf"
-				(at -3.048 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "schottky barrier diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "schottky diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BAT54A_0_1"
-				(polyline
-					(pts
-						(xy -4.445 1.27) (xy -4.445 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 1.27) (xy -4.445 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy -3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy -3.175 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 -1.27) (xy -3.175 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 1.27) (xy -1.905 -1.27) (xy -3.81 0) (xy -1.905 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 0) (xy 1.905 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 1.27) (xy 1.905 -1.27) (xy 3.81 0) (xy 1.905 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 -1.27) (xy 3.175 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 1.27) (xy 4.445 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -1.27) (xy 3.175 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -1.27) (xy 3.81 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.445 1.27) (xy 4.445 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BAT54A_1_1"
-				(pin passive line
-					(at -7.62 0 0)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9588,6 +9250,12 @@
 		(uuid "9fbb1ed2-c743-470e-bcbf-9ba8506ea421")
 	)
 	(junction
+		(at 260.35 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ff7ef1b-fc52-4019-9439-0f910fcf62ee")
+	)
+	(junction
 		(at 90.17 250.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9598,6 +9266,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0f715c2-0a22-4787-801a-f127ebe77375")
+	)
+	(junction
+		(at 260.35 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1003ac6-0193-4515-b6b7-7ba84245ca46")
 	)
 	(junction
 		(at 466.09 255.27)
@@ -11047,6 +10721,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 91.44) (xy 265.43 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "134b6c6e-d917-49a7-9056-7374e270e174")
+	)
+	(wire
+		(pts
 			(xy 53.34 45.72) (xy 53.34 48.26)
 		)
 		(stroke
@@ -11747,6 +11431,16 @@
 	)
 	(wire
 		(pts
+			(xy 524.51 335.28) (xy 525.78 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "232bcb1d-2342-4d76-9512-3ca419f86135")
+	)
+	(wire
+		(pts
 			(xy 241.3 57.15) (xy 241.3 91.44)
 		)
 		(stroke
@@ -12084,6 +11778,16 @@
 			(type default)
 		)
 		(uuid "2958f37c-9a20-4bb3-a80c-5e6a039d859c")
+	)
+	(wire
+		(pts
+			(xy 265.43 132.08) (xy 260.35 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "297e0be2-5fb5-4b15-bd9c-04afb2d8948c")
 	)
 	(wire
 		(pts
@@ -16427,16 +16131,6 @@
 	)
 	(wire
 		(pts
-			(xy 532.13 335.28) (xy 535.94 335.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2bc1cab-ea60-46c3-be9c-39e5cde1a2b3")
-	)
-	(wire
-		(pts
 			(xy 346.71 363.22) (xy 322.58 363.22)
 		)
 		(stroke
@@ -16834,6 +16528,16 @@
 			(type default)
 		)
 		(uuid "b082ee1d-8642-4e36-8bf8-e724f5206a4c")
+	)
+	(wire
+		(pts
+			(xy 260.35 91.44) (xy 265.43 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0bd2621-acff-4f0c-934b-f21ee6ef4af4")
 	)
 	(wire
 		(pts
@@ -18337,6 +18041,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 115.57) (xy 265.43 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3a6ba03-c897-42dc-8c76-0a5a00dfca7f")
+	)
+	(wire
+		(pts
 			(xy 481.33 260.35) (xy 480.06 260.35)
 		)
 		(stroke
@@ -18664,6 +18378,16 @@
 			(type default)
 		)
 		(uuid "df202318-471e-4166-9ee3-d9b66e443e4d")
+	)
+	(wire
+		(pts
+			(xy 533.4 335.28) (xy 535.94 335.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df9061ae-2579-40b4-be48-ffa3fd50b8d5")
 	)
 	(wire
 		(pts
@@ -19866,7 +19590,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_4x5.8"
 			(at 250.19 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -19906,7 +19630,7 @@
 			(uuid "b69cda94-a544-41ee-920f-dcf40e11480a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C48")
 					(unit 1)
@@ -20021,7 +19745,7 @@
 			(uuid "c55e1cff-9036-4ad4-90d9-d58a393efcea")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R48")
 					(unit 1)
@@ -20041,7 +19765,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "009d1775-a574-40c0-bb53-b18a0c43bdde")
-		(property "Reference" "C57"
+		(property "Reference" "C58"
 			(at 363.22 337.1849 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20136,9 +19860,9 @@
 			(uuid "fb916e8b-4d5c-46aa-ab20-29e5ab30dac9")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C57")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -20328,7 +20052,7 @@
 			(uuid "3c3858e7-866f-4d97-8429-12ce4d5db359")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U7")
 					(unit 4)
@@ -20405,172 +20129,9 @@
 			(uuid "d1ee25fd-f7d3-4780-b367-991bffc36fbb")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAT54A")
-		(at 476.25 238.76 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "03477c8f-f27d-4038-8d96-3ef295f3a676")
-		(property "Reference" "D18"
-			(at 478.79 237.4899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAT54A"
-			(at 478.79 240.0299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 479.425 240.665 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds11005.pdf"
-			(at 476.25 235.712 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "schottky barrier diode"
-			(at 476.25 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "onsemi"
-			(at 476.25 235.712 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BAT54ALT1G"
-			(at 476.25 235.712 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C92068"
-			(at 476.25 235.712 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 478.79 237.4899 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "BAT54A"
-			(at 478.79 237.4899 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "spice/headcircuit.lib"
-			(at 478.79 237.4899 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=1 2=2 3=3"
-			(at 478.79 237.4899 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bb945521-775b-47b2-80e2-1b225f8624e6")
-		)
-		(pin "3"
-			(uuid "b4b6a33e-a743-4684-872c-6d0099994346")
-		)
-		(pin "1"
-			(uuid "f0709787-fe5f-4c96-b1be-7a0daac22e57")
-		)
-		(instances
-			(project "HeadCircuit"
-				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -20704,7 +20265,7 @@
 			(uuid "8e32c7dc-2320-43bc-80b7-a01047ddbf17")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D20")
 					(unit 1)
@@ -20819,7 +20380,7 @@
 			(uuid "ade40b3c-234b-4743-a8d2-266ec03773b0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C1")
 					(unit 1)
@@ -20934,7 +20495,7 @@
 			(uuid "9254a570-0537-4eca-867d-d193b69ab505")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R56")
 					(unit 1)
@@ -21011,7 +20572,7 @@
 			(uuid "84f41def-91e2-4b38-9a9e-aa3343543efe")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR01")
 					(unit 1)
@@ -21125,7 +20686,7 @@
 			(uuid "3be3a680-9094-4862-a4e7-9e5856da30cc")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R3")
 					(unit 1)
@@ -21240,7 +20801,7 @@
 			(uuid "9fe78668-8b53-4a7a-978a-2e0260f96cfd")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R50")
 					(unit 1)
@@ -21317,7 +20878,7 @@
 			(uuid "a3cf7815-5f55-49b6-be8b-f4ca029810b5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR011")
 					(unit 1)
@@ -21431,7 +20992,7 @@
 			(uuid "499121a4-76e5-4779-97a4-bf33c088a69d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C13")
 					(unit 1)
@@ -21546,7 +21107,7 @@
 			(uuid "a03800a4-cb55-4a75-9c46-9c221524d4d4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R47")
 					(unit 1)
@@ -21660,7 +21221,7 @@
 			(uuid "5b945d02-44c5-4cf4-835f-9a9147267426")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R39")
 					(unit 1)
@@ -21680,7 +21241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b728634-dfaf-4163-8e41-42d4965392a0")
-		(property "Reference" "C55"
+		(property "Reference" "C56"
 			(at 355.6 160.6549 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21775,9 +21336,9 @@
 			(uuid "4256b8e2-bc6c-4a46-a269-7a34405a5a15")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C55")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -21876,7 +21437,7 @@
 			(uuid "65f1500f-318f-4f6a-ba7c-6747e9f69699")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U5")
 					(unit 3)
@@ -22037,7 +21598,7 @@
 			(uuid "8730c0dd-e966-4e1d-8c6d-fdf95ce0e040")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U10")
 					(unit 1)
@@ -22173,7 +21734,7 @@
 			(uuid "239e9828-e9ef-4973-b0f2-5d8d935c1cf2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D16")
 					(unit 1)
@@ -22250,7 +21811,7 @@
 			(uuid "11f2950a-0241-4b3c-8b5d-bf8600b8eb52")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR03")
 					(unit 1)
@@ -22364,7 +21925,7 @@
 			(uuid "d6f81b68-6730-4f8e-b3e6-a5b0840b4807")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R31")
 					(unit 1)
@@ -22384,7 +21945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1356ee22-47f9-4fbe-9eef-4d9fced8bb0b")
-		(property "Reference" "C78"
+		(property "Reference" "C79"
 			(at 467.36 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22479,9 +22040,9 @@
 			(uuid "c735d190-251f-47cd-8e35-577842d0eda4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C78")
+					(reference "C79")
 					(unit 1)
 				)
 			)
@@ -22593,7 +22154,7 @@
 			(uuid "4bf92df4-bf20-4784-b938-1a8d60951b9c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C26")
 					(unit 1)
@@ -22785,7 +22346,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08f6")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U1")
 					(unit 1)
@@ -22899,7 +22460,7 @@
 			(uuid "2469aa42-88db-4859-ae03-d26463570f61")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C43")
 					(unit 1)
@@ -23014,7 +22575,7 @@
 			(uuid "92f26201-741b-4db9-aee7-2660e35f60a2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C20")
 					(unit 1)
@@ -23112,7 +22673,7 @@
 			(uuid "65f1500f-318f-4f6a-ba7c-6747e9f6969a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U5")
 					(unit 2)
@@ -23226,7 +22787,7 @@
 			(uuid "3ebb888b-38bb-46a0-a875-643663ca9fd3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R70")
 					(unit 1)
@@ -23341,7 +22902,7 @@
 			(uuid "3d3fcc88-03d1-4c97-b177-65f2f994c06b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R44")
 					(unit 1)
@@ -23476,7 +23037,7 @@
 			(uuid "a8f59fba-5317-4711-b1eb-b9ad1248b71c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D2")
 					(unit 1)
@@ -23496,7 +23057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19492947-404d-49bc-9916-a695f1bf5c01")
-		(property "Reference" "C82"
+		(property "Reference" "C83"
 			(at 483.87 254.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23591,9 +23152,9 @@
 			(uuid "2de3f4d5-4a25-4beb-8018-0852a0c94105")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C82")
+					(reference "C83")
 					(unit 1)
 				)
 			)
@@ -23668,7 +23229,7 @@
 			(uuid "331c696d-4a4d-4dca-bbf6-db9712848a69")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR017")
 					(unit 1)
@@ -23782,7 +23343,7 @@
 			(uuid "379b7f31-b2a7-4513-9f19-c41f146e433d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C46")
 					(unit 1)
@@ -23802,7 +23363,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1bc9a063-ae04-4678-a684-1e28918fe4db")
-		(property "Reference" "C67"
+		(property "Reference" "C68"
 			(at 396.24 168.2749 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23897,9 +23458,9 @@
 			(uuid "047309a3-6f13-4865-887a-da13d97a1c8b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C67")
+					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -24012,7 +23573,7 @@
 			(uuid "c4baf834-408a-485a-8042-87e8f8aa2157")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R81")
 					(unit 1)
@@ -24205,7 +23766,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08f7")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U1")
 					(unit 3)
@@ -24320,7 +23881,7 @@
 			(uuid "4404f475-1696-4185-8ddc-d94dc0f42f8c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R9")
 					(unit 1)
@@ -24435,7 +23996,7 @@
 			(uuid "888ca741-326c-4558-87d8-22301a6988d4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R8")
 					(unit 1)
@@ -24596,7 +24157,7 @@
 			(uuid "8b211f15-8b0d-4210-88ad-271116eed423")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "RV2")
 					(unit 1)
@@ -24710,7 +24271,7 @@
 			(uuid "d330343d-b762-4552-b970-3bcfc365b312")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R83")
 					(unit 1)
@@ -24787,7 +24348,7 @@
 			(uuid "f76d847d-35cc-4b2d-9b4f-cd1c6af170e4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR010")
 					(unit 1)
@@ -24864,7 +24425,7 @@
 			(uuid "8741c118-5770-4bdb-bcd3-dca7e4f2c53f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR023")
 					(unit 1)
@@ -24988,7 +24549,7 @@
 			(uuid "bda9296a-9853-4f6e-915a-3fb1971ca398")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "L1")
 					(unit 1)
@@ -25134,7 +24695,7 @@
 			(uuid "70a3404c-f4f2-4032-8013-7db2ba11c03f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "Q4")
 					(unit 1)
@@ -25154,7 +24715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28c72201-6b87-4665-b339-2933326f6e65")
-		(property "Reference" "C51"
+		(property "Reference" "C52"
 			(at 320.04 200.0249 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25249,9 +24810,9 @@
 			(uuid "61b3a93d-6e7d-4299-a7a7-980233867ee1")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C51")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -25362,7 +24923,7 @@
 			(uuid "a54540fe-09d1-4743-9da0-5edac4017795")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R12")
 					(unit 1)
@@ -25477,7 +25038,7 @@
 			(uuid "dfc67689-b896-4cfd-aca4-0cccb73cbec8")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R88")
 					(unit 1)
@@ -25516,7 +25077,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Omakase:PinHeader_2Rows_23_P1.27mm_OddEven"
 			(at 248.92 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -25619,7 +25180,7 @@
 			(uuid "30a98ef3-52a4-4b64-84b8-22a9a571eaa0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "J3")
 					(unit 1)
@@ -25638,7 +25199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bafdde8-295e-45be-aa58-ba9521f1d4ee")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR037"
 			(at 251.46 339.09 0)
 			(hide yes)
 			(show_name no)
@@ -25696,9 +25257,9 @@
 			(uuid "3ae6e76e-6dbe-438b-a25c-2292a34cd5ee")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "#PWR035")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -25810,7 +25371,7 @@
 			(uuid "0e405fee-a376-4e15-b064-d8438c5d3ad7")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C31")
 					(unit 1)
@@ -25924,7 +25485,7 @@
 			(uuid "1d188154-b0d8-4457-8ca7-b83b9cf3a94a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R26")
 					(unit 1)
@@ -26039,7 +25600,7 @@
 			(uuid "dc023891-3a91-451f-9968-0c5f39a86874")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C4")
 					(unit 1)
@@ -26154,7 +25715,7 @@
 			(uuid "36673210-476d-40a8-8703-0db7285e20a1")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R73")
 					(unit 1)
@@ -26174,7 +25735,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f21c651-cd54-4d5c-b0c3-a0accdcbf42d")
-		(property "Reference" "C86"
+		(property "Reference" "C87"
 			(at 526.923 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26267,9 +25828,9 @@
 			(uuid "fba51a03-3d25-4471-a4bc-3598c4477ebc")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C86")
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -26298,7 +25859,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470p"
+		(property "Value" "330p"
 			(at 196.85 282.991 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26353,7 +25914,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN471"
+		(property "MPN" "CC0603JRNPO9BN331"
 			(at 198.12 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -26364,7 +25925,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106211"
+		(property "LCSC" "C62784"
 			(at 198.12 285.75 0)
 			(hide yes)
 			(show_name no)
@@ -26382,7 +25943,7 @@
 			(uuid "32429192-bf86-4f8e-b1d0-2f6d6a30b4e0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C39")
 					(unit 1)
@@ -26402,7 +25963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3003fa48-aa55-4b15-b253-ef7f195c74d5")
-		(property "Reference" "C79"
+		(property "Reference" "C80"
 			(at 467.36 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26497,9 +26058,9 @@
 			(uuid "2fb2ec92-d6a4-4807-89be-d0aa6c77de76")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C79")
+					(reference "C80")
 					(unit 1)
 				)
 			)
@@ -26611,7 +26172,7 @@
 			(uuid "ddf562e0-a425-425a-92ff-8a3a7dc6c7f8")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R55")
 					(unit 1)
@@ -26688,7 +26249,7 @@
 			(uuid "2124972b-e5cb-4cca-9382-1454000e33bf")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR046")
 					(unit 1)
@@ -26765,7 +26326,7 @@
 			(uuid "3bd9e536-78d6-44a3-a720-c74209f427a7")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR051")
 					(unit 1)
@@ -26842,7 +26403,7 @@
 			(uuid "0416ba47-caa7-4843-996c-e5534f8c6213")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR029")
 					(unit 1)
@@ -27004,7 +26565,7 @@
 			(uuid "e1602d64-46d2-401e-b68c-ab4f3b30982a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "RV3")
 					(unit 1)
@@ -27081,7 +26642,7 @@
 			(uuid "db900484-14b0-41df-860e-d8bc850ce018")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR050")
 					(unit 1)
@@ -27195,7 +26756,7 @@
 			(uuid "9a06225d-09d2-41f7-b436-bbfa6e4e8ced")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C11")
 					(unit 1)
@@ -27215,7 +26776,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34b8cf64-20ca-467a-933a-d63a5191df44")
-		(property "Reference" "C52"
+		(property "Reference" "C53"
 			(at 326.39 340.9949 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27310,9 +26871,9 @@
 			(uuid "ceba7ff3-2e69-487b-9e16-34463b7040f1")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C52")
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -27424,7 +26985,7 @@
 			(uuid "ae16cc91-2f57-458b-a48d-26d9780d8588")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C27")
 					(unit 1)
@@ -27538,7 +27099,7 @@
 			(uuid "5955fa5b-8109-4c0c-a6d1-de3c542a755e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C30")
 					(unit 1)
@@ -27567,7 +27128,7 @@
 				)
 			)
 		)
-		(property "Value" "470p"
+		(property "Value" "270p"
 			(at 186.944 306.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27577,7 +27138,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 186.69 308.61 0)
 			(hide yes)
 			(show_name no)
@@ -27610,7 +27171,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 186.69 308.61 0)
 			(hide yes)
 			(show_name no)
@@ -27621,7 +27182,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A475KAQNNNE"
+		(property "MPN" "CC0603JRNPO9BN271"
 			(at 186.69 308.61 0)
 			(hide yes)
 			(show_name no)
@@ -27632,7 +27193,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1779"
+		(property "LCSC" "C107046"
 			(at 186.69 308.61 0)
 			(hide yes)
 			(show_name no)
@@ -27650,7 +27211,7 @@
 			(uuid "db167aa0-0fbe-410a-9cdf-c079230e5c37")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C37")
 					(unit 1)
@@ -27764,7 +27325,7 @@
 			(uuid "a481053d-e953-4be8-9023-3fa0b27a5dbd")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C36")
 					(unit 1)
@@ -27794,7 +27355,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7"
+		(property "Value" "2.2"
 			(at 467.87 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27878,7 +27439,7 @@
 			(uuid "1e6109a6-3bac-490e-b404-a77fd0b18d77")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R75")
 					(unit 1)
@@ -27955,7 +27516,7 @@
 			(uuid "12bb2962-44fb-4740-8262-dbbc3f633a8e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR015")
 					(unit 1)
@@ -27974,7 +27535,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b5fa318-a6b3-4373-9718-a48974bd7f48")
-		(property "Reference" "C89"
+		(property "Reference" "C90"
 			(at 534.67 317.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28067,9 +27628,9 @@
 			(uuid "86ac6580-4298-4b9c-9eaa-f180a3784795")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C89")
+					(reference "C90")
 					(unit 1)
 				)
 			)
@@ -28179,7 +27740,7 @@
 			(uuid "0698a8e7-1118-45ba-97ef-fb1986662b1d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R17")
 					(unit 1)
@@ -28294,7 +27855,7 @@
 			(uuid "e207aee9-5768-4741-bec9-3984fb668a17")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R68")
 					(unit 1)
@@ -28314,7 +27875,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e63b687-0bae-40ba-96fb-10028bc10665")
-		(property "Reference" "C68"
+		(property "Reference" "C69"
 			(at 397.51 325.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28407,9 +27968,9 @@
 			(uuid "5b619696-4e2b-4d7b-860c-54e65e9f3d4b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C68")
+					(reference "C69")
 					(unit 1)
 				)
 			)
@@ -28484,7 +28045,7 @@
 			(uuid "f02d0506-9f42-441e-93d8-c78decee6753")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR020")
 					(unit 1)
@@ -28504,7 +28065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41e95055-5e16-4149-9354-e3b3919608ea")
-		(property "Reference" "C53"
+		(property "Reference" "C54"
 			(at 347.98 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28599,9 +28160,9 @@
 			(uuid "bd91da4d-6e70-470f-81b1-fbe79543211a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C53")
+					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -28719,7 +28280,7 @@
 			(uuid "d556adf6-71e8-4ae5-9dbf-70adc501e71e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D6")
 					(unit 1)
@@ -28796,7 +28357,7 @@
 			(uuid "95b112b2-972b-4ae6-960b-c24a8964389f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR053")
 					(unit 1)
@@ -28815,7 +28376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44f308fc-3b1c-4270-aba5-d858f369407b")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR036"
 			(at 241.3 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -28873,9 +28434,9 @@
 			(uuid "77a3fadb-67db-4722-9ce5-f8df8499112d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "#PWR034")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -28985,7 +28546,7 @@
 			(uuid "d0b8dea4-5ba0-45da-88c7-5538409e9231")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R22")
 					(unit 1)
@@ -29099,7 +28660,7 @@
 			(uuid "0ad81e9e-ca61-43cd-9782-939729ce0c0e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C34")
 					(unit 1)
@@ -29119,7 +28680,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45ca1eff-b44f-46af-95cf-69dc450045bd")
-		(property "Reference" "C58"
+		(property "Reference" "C59"
 			(at 364.49 207.6449 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29214,9 +28775,9 @@
 			(uuid "e3951cf2-8444-4fb6-b9dc-5478325661a4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C58")
+					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -29291,7 +28852,7 @@
 			(uuid "f89b2846-fa09-4673-88d4-3d5d514f1f8e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR06")
 					(unit 1)
@@ -29405,7 +28966,7 @@
 			(uuid "56bc3d25-2dcf-412e-a783-9b2e50b48de4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R6")
 					(unit 1)
@@ -29519,7 +29080,7 @@
 			(uuid "2f71ea28-4c5c-4b6e-b070-a533c53f131b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C42")
 					(unit 1)
@@ -29633,7 +29194,7 @@
 			(uuid "3c6f6689-6a5b-42a0-a4b6-e497d1fccc46")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R69")
 					(unit 1)
@@ -29747,7 +29308,7 @@
 			(uuid "5716c9ef-1179-43b7-9150-9ff12cdfb78c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R58")
 					(unit 1)
@@ -29860,7 +29421,7 @@
 			(uuid "71db17e1-6b08-4050-8cb1-93e6a42a8e01")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C5")
 					(unit 1)
@@ -29975,7 +29536,7 @@
 			(uuid "0673db3b-b595-4379-bc5c-bfb17b38641c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R62")
 					(unit 1)
@@ -30090,7 +29651,7 @@
 			(uuid "72c449fe-c8af-46de-8249-b529fa7f9f73")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R64")
 					(unit 1)
@@ -30120,7 +29681,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7"
+		(property "Value" "2.2"
 			(at 509.78 339.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30204,7 +29765,7 @@
 			(uuid "85e156c8-a601-45a6-b47f-04b59a0fcce4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R93")
 					(unit 1)
@@ -30235,7 +29796,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470p"
+		(property "Value" "330p"
 			(at 204.47 329.981 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30290,7 +29851,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN471"
+		(property "MPN" "CC0603JRNPO9BN331"
 			(at 205.74 332.74 0)
 			(hide yes)
 			(show_name no)
@@ -30301,7 +29862,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106211"
+		(property "LCSC" "C62784"
 			(at 205.74 332.74 0)
 			(hide yes)
 			(show_name no)
@@ -30319,7 +29880,7 @@
 			(uuid "d8688104-6efc-4993-bb0e-eb51c93d503c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C40")
 					(unit 1)
@@ -30396,7 +29957,7 @@
 			(uuid "96ba5949-e371-470d-bfe0-71bc3fb25bcb")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR055")
 					(unit 1)
@@ -30510,7 +30071,7 @@
 			(uuid "6a1874b5-ae37-4b01-8278-7037686fe572")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R40")
 					(unit 1)
@@ -30623,7 +30184,7 @@
 			(uuid "e1f1c4c4-bab4-4b60-be30-3f5bc989d261")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C9")
 					(unit 1)
@@ -30738,7 +30299,7 @@
 			(uuid "9b1f64ff-a68b-4a04-a55f-2c38cba743b3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C17")
 					(unit 1)
@@ -30852,7 +30413,7 @@
 			(uuid "32c6c445-86c9-4968-a112-508c7dbd16b8")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R4")
 					(unit 1)
@@ -30929,7 +30490,7 @@
 			(uuid "0b2cf9d2-16ca-4444-83a7-7ec10d2f811e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR09")
 					(unit 1)
@@ -31006,7 +30567,7 @@
 			(uuid "47c45696-f6c7-4024-989e-12343850c28a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR013")
 					(unit 1)
@@ -31120,7 +30681,7 @@
 			(uuid "86ea0aac-ce8c-41b5-9b8b-6f9a55519f0b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R84")
 					(unit 1)
@@ -31288,7 +30849,7 @@
 			(uuid "b60489d5-655c-462d-84d4-8768381a755e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "Q6")
 					(unit 1)
@@ -31403,7 +30964,7 @@
 			(uuid "0548eb32-0334-4353-bf57-ad32f34d14d4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C7")
 					(unit 1)
@@ -31517,7 +31078,7 @@
 			(uuid "878d03f2-391b-425e-a3d2-692c6fc060db")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R42")
 					(unit 1)
@@ -31631,7 +31192,7 @@
 			(uuid "cbcc84cd-58f3-4efa-92fd-d29ed695745a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R28")
 					(unit 1)
@@ -31755,7 +31316,7 @@
 			(uuid "71f188ab-ec5e-4866-b98e-0697216667b1")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "L3")
 					(unit 1)
@@ -31832,7 +31393,7 @@
 			(uuid "cfae505b-8127-4c0b-82a1-7aa46fa3a9f9")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR045")
 					(unit 1)
@@ -31852,7 +31413,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e99037d-0bde-4266-8b86-8a9dc31a87f4")
-		(property "Reference" "C59"
+		(property "Reference" "C60"
 			(at 373.38 337.1849 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31947,9 +31508,9 @@
 			(uuid "10c9397a-dfc2-45e2-8db6-fc202b7e5802")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C59")
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -32108,7 +31669,7 @@
 			(uuid "07377e9c-0d9a-4d2a-a0fb-18187f988bc2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U12")
 					(unit 1)
@@ -32128,7 +31689,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f70faca-0a3f-4078-8cc2-83f64e4ea6f3")
-		(property "Reference" "C66"
+		(property "Reference" "C67"
 			(at 396.24 113.6649 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32223,9 +31784,9 @@
 			(uuid "650e3a2c-d76e-4bb4-ba20-e30ed09457e3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C66")
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -32338,7 +31899,7 @@
 			(uuid "9960ed41-3091-4bf6-a16d-94d772389b4e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C2")
 					(unit 1)
@@ -32415,7 +31976,7 @@
 			(uuid "0fa30d44-292b-4f87-bd2e-372f7f4626f2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR027")
 					(unit 1)
@@ -32493,7 +32054,7 @@
 			(uuid "b220ce55-59f0-4975-b90b-e1b81482bc4b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR041")
 					(unit 1)
@@ -32608,7 +32169,7 @@
 			(uuid "cebbb872-7564-47d5-ba76-abd2c0827ff6")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R74")
 					(unit 1)
@@ -32685,7 +32246,7 @@
 			(uuid "900b8aca-65fc-4703-976c-5e62f142c1aa")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR028")
 					(unit 1)
@@ -32799,7 +32360,7 @@
 			(uuid "ecdbb69b-0f79-421e-8782-28b8d31f182b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R16")
 					(unit 1)
@@ -32914,7 +32475,7 @@
 			(uuid "70eda4f4-f7f6-48f8-ba8e-344c073922b0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C45")
 					(unit 1)
@@ -33050,7 +32611,7 @@
 			(uuid "6206e0be-d307-49ce-8062-35e64868ea04")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D13")
 					(unit 1)
@@ -33127,7 +32688,7 @@
 			(uuid "4f8bbba8-27aa-4e02-bd48-47ea0a499460")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR044")
 					(unit 1)
@@ -33158,7 +32719,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1500p"
+		(property "Value" "1n"
 			(at 177.8 275.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33213,7 +32774,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN152"
+		(property "MPN" "CC0603JRNPO9BN102"
 			(at 175.26 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -33224,7 +32785,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107039"
+		(property "LCSC" "C106246"
 			(at 175.26 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -33242,7 +32803,7 @@
 			(uuid "737203b2-da3e-469e-920e-68ad59639f2b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C33")
 					(unit 1)
@@ -33262,7 +32823,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69f0db07-6109-4fae-9bb4-e40f3e77be65")
-		(property "Reference" "C60"
+		(property "Reference" "C61"
 			(at 374.65 207.6449 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33357,9 +32918,9 @@
 			(uuid "808747b5-754d-4e97-ad6b-2239647295b4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C60")
+					(reference "C61")
 					(unit 1)
 				)
 			)
@@ -33471,7 +33032,7 @@
 			(uuid "93886435-68f4-4098-9721-cca4b2dc586d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R25")
 					(unit 1)
@@ -33607,7 +33168,7 @@
 			(uuid "33ead682-3fd1-48e3-8a25-b0cf46d02c4c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D15")
 					(unit 1)
@@ -33705,7 +33266,7 @@
 			(uuid "65f1500f-318f-4f6a-ba7c-6747e9f6969b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U5")
 					(unit 1)
@@ -33829,7 +33390,7 @@
 			(uuid "ea533d11-90c0-42f7-94fd-31477502f323")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "L4")
 					(unit 1)
@@ -33993,7 +33554,7 @@
 			(uuid "1311fc84-3a18-4ad7-b3c6-b66e5b1519e0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "J1")
 					(unit 1)
@@ -34108,7 +33669,7 @@
 			(uuid "9f5a16e7-d523-446f-9e37-23ab70649e3b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R52")
 					(unit 1)
@@ -34222,7 +33783,7 @@
 			(uuid "2286fa1f-fcc3-48fd-8945-6f041fca334b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C38")
 					(unit 1)
@@ -34299,7 +33860,7 @@
 			(uuid "1ee65850-88d6-4ee9-819f-7a84c2e38251")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR05")
 					(unit 1)
@@ -34319,7 +33880,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7065ee3a-6e5f-497b-b657-6722be171090")
-		(property "Reference" "C65"
+		(property "Reference" "C66"
 			(at 384.81 337.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34414,9 +33975,9 @@
 			(uuid "9a74d652-229e-48f8-afa2-a7595bfe1765")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C65")
+					(reference "C66")
 					(unit 1)
 				)
 			)
@@ -34498,7 +34059,7 @@
 			(uuid "b2c59994-8c72-4c8f-a0c4-d06b4211d191")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U6")
 					(unit 1)
@@ -34579,7 +34140,7 @@
 			(uuid "a30f8ac4-3406-4eff-9b78-2a01f17661d5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C16")
 					(unit 1)
@@ -34599,7 +34160,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72b02a8e-6657-4793-9491-bba41805f071")
-		(property "Reference" "C74"
+		(property "Reference" "C75"
 			(at 421.64 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34694,9 +34255,9 @@
 			(uuid "9dffb6cd-f811-4d57-a5c2-6415c4ce0ed8")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C74")
+					(reference "C75")
 					(unit 1)
 				)
 			)
@@ -34808,7 +34369,7 @@
 			(uuid "8e7759ed-1776-43d8-8c91-d39d9aba0fe1")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R57")
 					(unit 1)
@@ -34828,7 +34389,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "732081bf-bc1c-4341-b953-0652cf46ea5d")
-		(property "Reference" "C76"
+		(property "Reference" "C77"
 			(at 440.69 219.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34923,9 +34484,9 @@
 			(uuid "906814a0-5ed9-409f-bf5d-d22d873bc23d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C76")
+					(reference "C77")
 					(unit 1)
 				)
 			)
@@ -35084,7 +34645,7 @@
 			(uuid "27a3988b-7d25-4ff3-a56e-1ed0b5c4ca0d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U11")
 					(unit 1)
@@ -35198,7 +34759,7 @@
 			(uuid "ae3e02d1-efe0-4f48-a742-4a93cce0fdca")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R37")
 					(unit 1)
@@ -35312,7 +34873,7 @@
 			(uuid "796b792a-c437-446b-a16d-041e67741f07")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R60")
 					(unit 1)
@@ -35331,7 +34892,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7884a129-117b-48e2-81a3-414b192d541e")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR033"
 			(at 237.49 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -35389,9 +34950,9 @@
 			(uuid "6415fcee-797b-4c3d-88d6-7bff3323e45b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "#PWR037")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -35566,7 +35127,7 @@
 			(uuid "c48f62c3-fac4-4dc1-aa51-942f90f3bdf8")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U13")
 					(unit 3)
@@ -35741,7 +35302,7 @@
 			(uuid "c48f62c3-fac4-4dc1-aa51-942f90f3bdf9")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U13")
 					(unit 1)
@@ -35818,7 +35379,7 @@
 			(uuid "33ddc6d0-9277-4caf-8309-d05751813f4e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR07")
 					(unit 1)
@@ -35895,7 +35456,7 @@
 			(uuid "fad04d52-304d-4e55-8b10-ceaad97bb4c0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR031")
 					(unit 1)
@@ -36089,7 +35650,7 @@
 			(uuid "3c3858e7-866f-4d97-8429-12ce4d5db35a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U7")
 					(unit 5)
@@ -36109,7 +35670,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ba9eea5-5a44-4f60-8a07-2bb53975c386")
-		(property "Reference" "C84"
+		(property "Reference" "C85"
 			(at 490.22 243.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36202,9 +35763,9 @@
 			(uuid "58dd4b72-544f-4f99-8c3d-381b9aca1f88")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C84")
+					(reference "C85")
 					(unit 1)
 				)
 			)
@@ -36316,7 +35877,7 @@
 			(uuid "060fdb54-6cac-4298-a3a2-42f6001d4e31")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R79")
 					(unit 1)
@@ -36393,7 +35954,7 @@
 			(uuid "313fe519-f7de-4a5d-adc7-6801216c242d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR049")
 					(unit 1)
@@ -36470,7 +36031,7 @@
 			(uuid "3415fdda-0d0b-423b-809b-538a477f57fd")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR012")
 					(unit 1)
@@ -36645,7 +36206,7 @@
 			(uuid "c48f62c3-fac4-4dc1-aa51-942f90f3bdfb")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U14")
 					(unit 2)
@@ -36820,7 +36381,7 @@
 			(uuid "c48f62c3-fac4-4dc1-aa51-942f90f3bdfc")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U14")
 					(unit 1)
@@ -36996,10 +36557,130 @@
 			(uuid "c48f62c3-fac4-4dc1-aa51-942f90f3bdfd")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U14")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54S")
+		(at 520.7 308.61 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80257fd6-7286-45ca-bc40-0af8d8f8a971")
+		(property "Reference" "D24"
+			(at 523.24 307.3399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54S"
+			(at 523.24 309.8799 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 523.875 306.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
+			(at 520.7 311.658 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
+			(at 520.7 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 520.7 311.658 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BAT54SLT1G"
+			(at 520.7 311.658 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19726"
+			(at 520.7 311.658 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "6df1808b-1016-4e46-91a7-693955065921")
+		)
+		(pin "1"
+			(uuid "e0e83412-242e-4007-ab8b-ac7134c1d882")
+		)
+		(pin "2"
+			(uuid "cc8d45fa-846d-42a0-9055-956ddaa956e7")
+		)
+		(instances
+			(project "MagneticHeadBoard"
+				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
+					(reference "D24")
+					(unit 1)
 				)
 			)
 		)
@@ -37016,7 +36697,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80b5f12a-fc94-4e1b-97cf-108b47d66862")
-		(property "Reference" "C61"
+		(property "Reference" "C62"
 			(at 374.65 259.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37109,9 +36790,9 @@
 			(uuid "0ee13dca-04bf-4932-b964-9f1876508b15")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C61")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -37271,7 +36952,7 @@
 			(uuid "32262037-6616-4131-b826-b17dab20f6ff")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "RV4")
 					(unit 1)
@@ -37348,7 +37029,7 @@
 			(uuid "1583c00a-6320-4a55-a208-75d5844cd684")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR08")
 					(unit 1)
@@ -37462,7 +37143,7 @@
 			(uuid "087576b2-94cd-4e73-bc68-f52c974a8192")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R29")
 					(unit 1)
@@ -37539,7 +37220,7 @@
 			(uuid "f1bea3a6-ff8f-4947-8fc1-86e55b861a6a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR030")
 					(unit 1)
@@ -37616,7 +37297,7 @@
 			(uuid "d14ba684-9506-4ec2-a6b4-af8fd93fa5e8")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR056")
 					(unit 1)
@@ -37635,7 +37316,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "821d5ac5-ab36-4881-84d5-58541c75066c")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR039"
 			(at 262.89 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -37693,9 +37374,9 @@
 			(uuid "0f119bd7-a967-4535-94f4-35407e2b11f5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "#PWR038")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -37805,7 +37486,7 @@
 			(uuid "6acb0d5d-440d-4f66-93dd-10e056c8a4ec")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R15")
 					(unit 1)
@@ -37998,7 +37679,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08f8")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U1")
 					(unit 4)
@@ -38113,7 +37794,7 @@
 			(uuid "ff53bec3-0f8d-4e9e-96ec-6126a29c6388")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R51")
 					(unit 1)
@@ -38190,7 +37871,7 @@
 			(uuid "8b744deb-faf7-491d-a484-c7b1afc96046")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR052")
 					(unit 1)
@@ -38354,7 +38035,7 @@
 			(uuid "26688387-f168-4769-9361-48b9777fa1af")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "J4")
 					(unit 1)
@@ -38393,7 +38074,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
 			(at 248.92 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -38433,7 +38114,7 @@
 			(uuid "086f6a85-b813-4995-bbb1-e4de5c8805c0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C47")
 					(unit 1)
@@ -38453,7 +38134,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88dc315d-02a1-4742-9929-a951d55dde6d")
-		(property "Reference" "C85"
+		(property "Reference" "C86"
 			(at 525.78 140.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38548,9 +38229,9 @@
 			(uuid "ec806a8a-2cd8-447d-9680-a72fa5ece039")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C85")
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -38662,7 +38343,7 @@
 			(uuid "685e38b6-35ff-4bdf-8ab3-cc9c2d242cc9")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R82")
 					(unit 1)
@@ -38681,7 +38362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b39c9ea-a9d9-4e31-9203-d436746a75b0")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR032"
 			(at 237.49 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -38739,9 +38420,9 @@
 			(uuid "fc8d7caf-1118-4bde-9ec6-9b32e2a4910e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "#PWR036")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -38816,7 +38497,7 @@
 			(uuid "bec514da-c4da-4bc2-bb3b-8f927d5e13a4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR040")
 					(unit 1)
@@ -38930,7 +38611,7 @@
 			(uuid "e6be4aa9-df3f-49ac-a6ae-e1ed2c97d70e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R90")
 					(unit 1)
@@ -38960,7 +38641,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7"
+		(property "Value" "2.2"
 			(at 467.87 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39044,7 +38725,7 @@
 			(uuid "3d6a5e28-ce22-46f1-b217-569f20bc5dd1")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R76")
 					(unit 1)
@@ -39212,9 +38893,129 @@
 			(uuid "db843ec1-c8c7-4da2-bdcb-7fa48b883889")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54S")
+		(at 510.54 135.89 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "909e7e15-7c67-4e89-901c-d91b8dabc66e")
+		(property "Reference" "D23"
+			(at 513.08 134.6199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54S"
+			(at 513.08 137.1599 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 513.715 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
+			(at 510.54 138.938 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
+			(at 510.54 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 510.54 138.938 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BAT54SLT1G"
+			(at 510.54 138.938 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19726"
+			(at 510.54 138.938 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "febdba41-302b-4c3a-9718-89d6869f29d6")
+		)
+		(pin "1"
+			(uuid "28cbe0f9-540f-433e-8e53-3e5fb59d1c95")
+		)
+		(pin "2"
+			(uuid "f87588e0-b1e0-45aa-ade2-a2f0cb807ff7")
+		)
+		(instances
+			(project "MagneticHeadBoard"
+				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -39348,7 +39149,7 @@
 			(uuid "7a609513-b8a9-489b-aae6-2cb48b9f1ade")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D22")
 					(unit 1)
@@ -39367,7 +39168,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91ce3f73-9297-4247-9f74-ec36451a5e38")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR035"
 			(at 237.49 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -39425,9 +39226,9 @@
 			(uuid "f97aab48-be94-40ee-bfd2-7f85a7a76e6c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "#PWR033")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -39539,7 +39340,7 @@
 			(uuid "53d68b21-a16e-4b3e-b9f0-109b8937247b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R72")
 					(unit 1)
@@ -39616,7 +39417,7 @@
 			(uuid "452f2480-54f3-401c-920f-1306ed2b26b0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR021")
 					(unit 1)
@@ -39730,7 +39531,7 @@
 			(uuid "ac70b065-b332-4d12-b234-fd74da4dee0b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R53")
 					(unit 1)
@@ -39843,7 +39644,7 @@
 			(uuid "9fe028d7-55c3-48ef-98be-22605e807329")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R94")
 					(unit 1)
@@ -40004,7 +39805,7 @@
 			(uuid "26d8e2a3-7069-41b4-ad6e-00556958622c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U9")
 					(unit 1)
@@ -40141,7 +39942,7 @@
 			(uuid "24e56854-ca55-4c02-91f1-0ea6ca1621fa")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D19")
 					(unit 1)
@@ -40256,7 +40057,7 @@
 			(uuid "53430aca-7085-4998-9fc3-b3f534111d63")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R46")
 					(unit 1)
@@ -40276,7 +40077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99ffb4e4-2277-4725-a5de-bd91a93598bb")
-		(property "Reference" "C81"
+		(property "Reference" "C82"
 			(at 483.87 349.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40371,9 +40172,9 @@
 			(uuid "aaefcbaa-b535-4eb9-b8f0-4a32f595b311")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C81")
+					(reference "C82")
 					(unit 1)
 				)
 			)
@@ -40485,7 +40286,7 @@
 			(uuid "4850a536-c9a5-469f-9226-d297b8ee0b58")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R11")
 					(unit 1)
@@ -40600,7 +40401,7 @@
 			(uuid "d4bdb60b-0534-4ff6-b593-8997519807aa")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C29")
 					(unit 1)
@@ -40774,7 +40575,7 @@
 			(uuid "c48f62c3-fac4-4dc1-aa51-942f90f3bdfe")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U13")
 					(unit 2)
@@ -40888,7 +40689,7 @@
 			(uuid "40dfe1a7-bf3d-4ab9-9f45-5efd49cc5c13")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C41")
 					(unit 1)
@@ -41012,7 +40813,7 @@
 			(uuid "7e8672fc-e7c3-4f7b-950c-2605bb1d3f43")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "L5")
 					(unit 1)
@@ -41196,7 +40997,7 @@
 			(uuid "765a8f7b-7c74-44af-9ece-517e950b03f6")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U8")
 					(unit 1)
@@ -41311,7 +41112,7 @@
 			(uuid "9746db4a-c6ae-4959-8251-37ccbed268e5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R67")
 					(unit 1)
@@ -41506,7 +41307,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08f9")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U1")
 					(unit 5)
@@ -41620,7 +41421,7 @@
 			(uuid "710cec88-6fd1-413b-94aa-bbc8cd66952e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R77")
 					(unit 1)
@@ -41734,7 +41535,7 @@
 			(uuid "5f7a6bae-3bb2-4a41-b890-298d489cdf1f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R80")
 					(unit 1)
@@ -41869,7 +41670,7 @@
 			(uuid "76f38507-eb7b-4030-8baf-1f9a32d7d017")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D8")
 					(unit 1)
@@ -41889,7 +41690,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a65b07d0-7f99-4ce4-b2f2-2f51dc3934af")
-		(property "Reference" "C80"
+		(property "Reference" "C81"
 			(at 483.87 290.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41984,9 +41785,9 @@
 			(uuid "d6a98c20-a514-4430-b958-bac00bf8bfe7")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C80")
+					(reference "C81")
 					(unit 1)
 				)
 			)
@@ -42004,7 +41805,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6632002-1f79-4622-bc37-6540100e55b3")
-		(property "Reference" "C77"
+		(property "Reference" "C78"
 			(at 440.69 270.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42099,9 +41900,9 @@
 			(uuid "799f1d9b-03f9-42a6-81b5-956b954f5bdf")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C77")
+					(reference "C78")
 					(unit 1)
 				)
 			)
@@ -42180,7 +41981,7 @@
 			(uuid "d91b4ec0-79f5-428f-b316-11174a2b9151")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C19")
 					(unit 1)
@@ -42315,7 +42116,7 @@
 			(uuid "c5f311b2-b71f-4341-8178-725bd0d2ccef")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D3")
 					(unit 1)
@@ -42430,7 +42231,7 @@
 			(uuid "84f7d2c5-88da-4421-bed4-a30802a24d2b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C22")
 					(unit 1)
@@ -42598,7 +42399,7 @@
 			(uuid "91f48007-0061-42cd-abb5-15ac80af4406")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "Q5")
 					(unit 1)
@@ -42713,7 +42514,7 @@
 			(uuid "b30fbba2-1d64-45bb-9290-16f7a88d4406")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R49")
 					(unit 1)
@@ -42733,7 +42534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9ab016b-23f5-407f-bf87-2b06904373e2")
-		(property "Reference" "C71"
+		(property "Reference" "C72"
 			(at 414.02 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42828,9 +42629,9 @@
 			(uuid "d3ae246c-7ad0-4ec2-acd8-c99c144942b1")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C71")
+					(reference "C72")
 					(unit 1)
 				)
 			)
@@ -42974,172 +42775,9 @@
 			(uuid "decabefd-a23b-4a9b-8ccb-28679ec0b4f4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "Q3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAT54A")
-		(at 520.7 308.61 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ab02e494-80aa-492f-aaab-4deedf762697")
-		(property "Reference" "D24"
-			(at 523.24 307.3399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAT54A"
-			(at 523.24 309.8799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 523.875 310.515 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds11005.pdf"
-			(at 520.7 305.562 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "schottky barrier diode"
-			(at 520.7 308.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "onsemi"
-			(at 520.7 305.562 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BAT54ALT1G"
-			(at 520.7 305.562 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C92068"
-			(at 520.7 305.562 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 523.24 307.3399 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "BAT54A"
-			(at 523.24 307.3399 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "spice/headcircuit.lib"
-			(at 523.24 307.3399 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=1 2=2 3=3"
-			(at 523.24 307.3399 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6ee9afbb-7c55-4646-941b-2e7641f03bb8")
-		)
-		(pin "3"
-			(uuid "4215d863-f88a-4393-84b3-c2b9d8e6c18e")
-		)
-		(pin "1"
-			(uuid "ef2450b7-d1b3-44e4-bf04-4a4f908c9476")
-		)
-		(instances
-			(project "HeadCircuit"
-				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -43252,7 +42890,7 @@
 			(uuid "90f4fbc4-de0d-4d37-b6ce-41f7e4231b0e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C24")
 					(unit 1)
@@ -43445,7 +43083,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08fa")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U1")
 					(unit 2)
@@ -43580,9 +43218,129 @@
 			(uuid "000d7fa8-0c4c-4a8e-894b-0c625a046f32")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54S")
+		(at 476.25 238.76 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "acf53b69-6aec-4012-9f3b-4553cbec8431")
+		(property "Reference" "D18"
+			(at 478.79 237.4899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54S"
+			(at 478.79 240.0299 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 479.425 236.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
+			(at 476.25 241.808 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
+			(at 476.25 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 476.25 241.808 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BAT54SLT1G"
+			(at 476.25 241.808 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19726"
+			(at 476.25 241.808 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "1bc530c4-8e42-4c34-b2e1-034838a4ae6a")
+		)
+		(pin "1"
+			(uuid "ec6842de-14df-4ed3-b216-181747425583")
+		)
+		(pin "2"
+			(uuid "5ba6ec49-ab0b-47b4-9d56-a5e3259a2f00")
+		)
+		(instances
+			(project "MagneticHeadBoard"
+				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -43694,7 +43452,7 @@
 			(uuid "c69a78b6-6a5c-4606-9f64-1da96e0f2107")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R35")
 					(unit 1)
@@ -43771,7 +43529,7 @@
 			(uuid "e0eda2e6-778c-44eb-9fe8-76ad9e02708e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR024")
 					(unit 1)
@@ -43884,7 +43642,7 @@
 			(uuid "70ca1964-9e45-440d-b97c-c9480b3430e3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R13")
 					(unit 1)
@@ -43998,7 +43756,7 @@
 			(uuid "6b166b45-9b2a-4385-a3aa-2d5fedce0eb5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R78")
 					(unit 1)
@@ -44112,7 +43870,7 @@
 			(uuid "5e032d72-cfd3-44f0-aa31-63d972277c78")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R38")
 					(unit 1)
@@ -44132,7 +43890,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b060cbd4-3b59-4743-b371-40f52be3766e")
-		(property "Reference" "C73"
+		(property "Reference" "C74"
 			(at 420.37 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44227,9 +43985,9 @@
 			(uuid "eb107330-8c5a-4000-bec9-1f9c18e92d98")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C73")
+					(reference "C74")
 					(unit 1)
 				)
 			)
@@ -44342,7 +44100,7 @@
 			(uuid "76e98be4-1937-4134-92d5-40139b611600")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R10")
 					(unit 1)
@@ -44419,7 +44177,7 @@
 			(uuid "f19d0de0-cd5f-4c7f-abd9-666beddbed4e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR04")
 					(unit 1)
@@ -44438,7 +44196,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3fcfc94-58a8-4df8-b12f-387af2c76b6e")
-		(property "Reference" "C70"
+		(property "Reference" "C71"
 			(at 408.94 168.2749 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44533,172 +44291,9 @@
 			(uuid "48107d50-c64c-432e-930b-3696f2d3a441")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAT54A")
-		(at 510.54 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b41b2304-84b4-4a18-aef2-fc526040b7ac")
-		(property "Reference" "D23"
-			(at 513.08 134.6199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAT54A"
-			(at 513.08 137.1599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 513.715 137.795 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds11005.pdf"
-			(at 510.54 132.842 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "schottky barrier diode"
-			(at 510.54 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "onsemi"
-			(at 510.54 132.842 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BAT54ALT1G"
-			(at 510.54 132.842 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C92068"
-			(at 510.54 132.842 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 513.08 134.6199 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "BAT54A"
-			(at 513.08 134.6199 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "spice/headcircuit.lib"
-			(at 513.08 134.6199 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=1 2=2 3=3"
-			(at 513.08 134.6199 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f1495b5d-ec2d-4523-9c4d-24194f269a8f")
-		)
-		(pin "3"
-			(uuid "0fde4875-2208-45fe-92fe-b123ca72b148")
-		)
-		(pin "1"
-			(uuid "396ee603-0a1a-47cb-a1e2-254e5c59517d")
-		)
-		(instances
-			(project "HeadCircuit"
-				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "D23")
+					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -44864,7 +44459,7 @@
 			(uuid "3ec341f2-f949-426d-8f7e-0a14dfa13cf7")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "Q2")
 					(unit 1)
@@ -44984,7 +44579,7 @@
 			(uuid "99f868b5-63d3-4484-a631-5914bd69ba15")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D5")
 					(unit 1)
@@ -45004,7 +44599,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6595e56-f796-411d-af87-a5b3ee1561cf")
-		(property "Reference" "C69"
+		(property "Reference" "C70"
 			(at 408.94 113.6649 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45099,9 +44694,9 @@
 			(uuid "6c629704-60b8-44c8-bc45-b93e91f53c1a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C69")
+					(reference "C70")
 					(unit 1)
 				)
 			)
@@ -45213,7 +44808,7 @@
 			(uuid "0b2ba907-70a4-4666-821b-a142fb2399f3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R36")
 					(unit 1)
@@ -45233,7 +44828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6b40f48-7f21-4bc4-b0a6-31ba3ceec529")
-		(property "Reference" "C62"
+		(property "Reference" "C63"
 			(at 378.46 337.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45328,9 +44923,9 @@
 			(uuid "fb0053da-fb8c-4ed7-a1d4-2f705180652f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C62")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -45444,7 +45039,7 @@
 			(uuid "d350a853-f951-42e4-a6ea-4e85921bfab6")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C44")
 					(unit 1)
@@ -45580,7 +45175,7 @@
 			(uuid "f11ace3f-a12a-47e6-8c70-840681702901")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D21")
 					(unit 1)
@@ -45693,7 +45288,7 @@
 			(uuid "ebf6533b-db73-42e2-ae1e-71ec9fa8ceb2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R89")
 					(unit 1)
@@ -45854,7 +45449,7 @@
 			(uuid "d8231a3f-151d-420b-8107-927e6145ed61")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "RV1")
 					(unit 1)
@@ -45989,7 +45584,7 @@
 			(uuid "1f506a65-906f-4374-a726-50e6147a2c80")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D9")
 					(unit 1)
@@ -46066,7 +45661,7 @@
 			(uuid "6ac5817d-f478-480e-ab41-712584c4a8a3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR026")
 					(unit 1)
@@ -46086,7 +45681,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb9c92c0-4abc-46bc-ac76-693a8eadb4c7")
-		(property "Reference" "C54"
+		(property "Reference" "C55"
 			(at 351.79 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46181,9 +45776,9 @@
 			(uuid "fa2f400d-1909-4839-83eb-060efa2aa961")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C54")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -46295,7 +45890,7 @@
 			(uuid "6018bb58-1a1f-47ba-98eb-201175d435c2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R43")
 					(unit 1)
@@ -46407,7 +46002,7 @@
 			(uuid "04b37045-5e39-490b-bba1-07b250809404")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R19")
 					(unit 1)
@@ -46426,7 +46021,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc7267b7-113c-4859-9683-31652fc17bec")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR038"
 			(at 261.62 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -46484,9 +46079,9 @@
 			(uuid "f2cd804e-0cd5-425e-896e-a74166809c7b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "#PWR039")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -46608,7 +46203,7 @@
 			(uuid "763aa101-e832-411f-b6f8-6657056c13d2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "L6")
 					(unit 1)
@@ -46723,7 +46318,7 @@
 			(uuid "6c757e79-4e85-41ce-83a0-122d7e3cdc8a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R54")
 					(unit 1)
@@ -46743,7 +46338,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "beebaa6e-ab01-47ab-877c-097f35549503")
-		(property "Reference" "C72"
+		(property "Reference" "C73"
 			(at 415.29 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46838,9 +46433,9 @@
 			(uuid "8af0b501-a0be-40d5-9eb5-8784e3c96b22")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C72")
+					(reference "C73")
 					(unit 1)
 				)
 			)
@@ -46953,7 +46548,7 @@
 			(uuid "c3d99053-19c1-4d3c-abf8-71bae47537f5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C3")
 					(unit 1)
@@ -47065,7 +46660,7 @@
 			(uuid "5d84cff5-2059-4e16-a1e1-40a2267c5430")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R23")
 					(unit 1)
@@ -47204,7 +46799,7 @@
 			(uuid "19bcc9b2-23fb-4c4d-b651-20bb2edcd43b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U4")
 					(unit 1)
@@ -47328,7 +46923,7 @@
 			(uuid "56a47e27-139d-44e4-99e5-ab4499b432cf")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "L2")
 					(unit 1)
@@ -47443,7 +47038,7 @@
 			(uuid "e77d85e4-fc5f-41f4-88ba-c77562a0248f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R66")
 					(unit 1)
@@ -47578,7 +47173,7 @@
 			(uuid "646b5f39-6ba1-4667-be67-df94e95cb034")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D1")
 					(unit 1)
@@ -47659,7 +47254,7 @@
 			(uuid "0647e809-2572-4649-82d3-a1756f59f1e9")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C15")
 					(unit 1)
@@ -47736,7 +47331,7 @@
 			(uuid "3cc321c4-cfbe-431c-956a-c5767f671278")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR054")
 					(unit 1)
@@ -47850,7 +47445,7 @@
 			(uuid "a05fa9c9-737f-4522-a700-69d6f797d04f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R41")
 					(unit 1)
@@ -47927,7 +47522,7 @@
 			(uuid "94bc0bad-7255-4bca-b1d2-f99b4f445b54")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR022")
 					(unit 1)
@@ -48041,7 +47636,7 @@
 			(uuid "0979e3fb-2e85-42cd-a725-f1f33b23fd6b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R2")
 					(unit 1)
@@ -48177,7 +47772,7 @@
 			(uuid "0bf5443f-a9e1-4fa2-95c7-f9fd67c40197")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D14")
 					(unit 1)
@@ -48289,7 +47884,7 @@
 			(uuid "2f43b827-c0ab-48a7-b9c0-bdc9dbb0a725")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R18")
 					(unit 1)
@@ -48409,9 +48004,123 @@
 			(uuid "cae0005c-29c1-4d22-a2f8-af9b4ed17901")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 265.43 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cecf4211-d085-4d94-9f62-701e84b47bcd")
+		(property "Reference" "C49"
+			(at 265.684 109.474 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 265.684 111.252 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 265.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 265.43 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 265.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 265.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
+			(at 265.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7b8017aa-cfd5-463e-8c38-643f002e1a3f")
+		)
+		(pin "1"
+			(uuid "e7434ab3-aacb-469d-a021-a38e9c63e3c3")
+		)
+		(instances
+			(project "MagneticHeadBoard"
+				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -48486,7 +48195,7 @@
 			(uuid "ce1ded64-a4d8-415a-9c97-a96567d4790f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR018")
 					(unit 1)
@@ -48563,7 +48272,7 @@
 			(uuid "824def7a-1ff9-49a5-ba30-b7105db896c5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR014")
 					(unit 1)
@@ -48592,7 +48301,7 @@
 				)
 			)
 		)
-		(property "Value" "470p"
+		(property "Value" "270p"
 			(at 186.182 257.556 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48602,7 +48311,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 185.42 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -48635,7 +48344,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 185.42 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -48646,7 +48355,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A475KAQNNNE"
+		(property "MPN" "CC0603JRNPO9BN271"
 			(at 185.42 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -48657,7 +48366,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1779"
+		(property "LCSC" "C107046"
 			(at 185.42 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -48675,7 +48384,7 @@
 			(uuid "97359c0c-c870-4523-b9ae-c06793fb5182")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C35")
 					(unit 1)
@@ -48789,7 +48498,7 @@
 			(uuid "9eabf0fd-e1a3-47f5-b8f2-140148e3faa9")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R30")
 					(unit 1)
@@ -48903,7 +48612,7 @@
 			(uuid "7b7dcd85-7600-4777-ac33-3a7089696336")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R5")
 					(unit 1)
@@ -48980,7 +48689,7 @@
 			(uuid "d039d7d1-db79-411e-bf08-b361b457b44a")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR057")
 					(unit 1)
@@ -49092,7 +48801,7 @@
 			(uuid "7014e078-c6d4-45a3-9f19-0fa3381453ac")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R24")
 					(unit 1)
@@ -49169,7 +48878,7 @@
 			(uuid "ed800607-aa3d-4187-bb55-d8051093e7fc")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR02")
 					(unit 1)
@@ -49179,7 +48888,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 528.32 335.28 90)
+		(at 529.59 335.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -49189,8 +48898,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d21f019a-1987-4292-9fd5-1d5a18428271")
-		(property "Reference" "C87"
-			(at 527.05 329.57 90)
+		(property "Reference" "C88"
+			(at 528.32 329.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49201,7 +48910,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 527.05 331.47 90)
+			(at 528.32 331.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49212,7 +48921,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 532.13 334.31 0)
+			(at 533.4 334.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49223,7 +48932,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 528.32 335.28 0)
+			(at 529.59 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49234,7 +48943,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 528.32 335.28 0)
+			(at 529.59 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49245,7 +48954,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 528.32 335.28 0)
+			(at 529.59 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49256,7 +48965,7 @@
 			)
 		)
 		(property "MPN" "CL31A106KBHNNNE"
-			(at 528.32 335.28 0)
+			(at 529.59 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49267,7 +48976,7 @@
 			)
 		)
 		(property "LCSC" "C13585"
-			(at 528.32 335.28 0)
+			(at 529.59 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49284,9 +48993,9 @@
 			(uuid "4445c70d-f6d3-4054-b4e9-45b30e42b790")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C87")
+					(reference "C88")
 					(unit 1)
 				)
 			)
@@ -49421,7 +49130,7 @@
 			(uuid "d69ea2c9-60cb-4c19-b00a-3b0df8040a81")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D12")
 					(unit 1)
@@ -49536,7 +49245,7 @@
 			(uuid "bfc43593-cd97-4e70-b15a-ea563794a828")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C25")
 					(unit 1)
@@ -49650,7 +49359,7 @@
 			(uuid "1dbe6eab-0575-4673-a3d7-4af571b714f5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R85")
 					(unit 1)
@@ -49842,7 +49551,7 @@
 			(uuid "3c3858e7-866f-4d97-8429-12ce4d5db35b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U7")
 					(unit 2)
@@ -49872,7 +49581,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7"
+		(property "Value" "2.2"
 			(at 509.78 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49956,7 +49665,7 @@
 			(uuid "7f00a113-691d-4601-aa7d-d94a078e44d9")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R92")
 					(unit 1)
@@ -50037,7 +49746,7 @@
 			(uuid "6b30c7fc-5c53-4534-b75b-f11591b176df")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C18")
 					(unit 1)
@@ -50151,7 +49860,7 @@
 			(uuid "3ce79168-4f88-4427-892a-2d006629fcf4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R27")
 					(unit 1)
@@ -50171,7 +49880,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d555efc4-4300-4b9c-af4c-b9ea46ad7c13")
-		(property "Reference" "C88"
+		(property "Reference" "C89"
 			(at 534.543 306.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50264,9 +49973,9 @@
 			(uuid "c1e8e222-aba2-4e61-b449-fe00a0e93447")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C88")
+					(reference "C89")
 					(unit 1)
 				)
 			)
@@ -50430,7 +50139,7 @@
 			(uuid "0dc674a8-efe8-4e6f-8127-5d575d901e66")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "J6")
 					(unit 1)
@@ -50507,7 +50216,7 @@
 			(uuid "069e6a0a-3d8a-4cad-9195-e3ee7f8ed78f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR043")
 					(unit 1)
@@ -50643,7 +50352,7 @@
 			(uuid "7fe61771-2681-4ac4-8987-25763f105d89")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D17")
 					(unit 1)
@@ -50663,7 +50372,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d812bb66-ca8c-463b-bae4-0b36c345226e")
-		(property "Reference" "C83"
+		(property "Reference" "C84"
 			(at 490.093 233.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50756,9 +50465,9 @@
 			(uuid "d394d5fb-e09b-46f3-ba1b-947f8b780406")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C83")
+					(reference "C84")
 					(unit 1)
 				)
 			)
@@ -50833,7 +50542,7 @@
 			(uuid "e1f9fd1a-3738-4994-baab-21bb61fac6c0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR042")
 					(unit 1)
@@ -50853,7 +50562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db5bb0db-4944-41c4-a94b-f755bc662837")
-		(property "Reference" "C50"
+		(property "Reference" "C51"
 			(at 317.5 341.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50948,9 +50657,9 @@
 			(uuid "99e56d2b-2bc5-4971-9f25-67d16a95f193")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C50")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -51062,7 +50771,7 @@
 			(uuid "06d06396-0f24-4598-b581-81f74cce7a9e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C10")
 					(unit 1)
@@ -51176,7 +50885,7 @@
 			(uuid "22039baa-b099-4cb3-b1e1-f337857671ce")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R86")
 					(unit 1)
@@ -51196,7 +50905,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd44b8f6-4047-4ef5-8612-77fa72d8e433")
-		(property "Reference" "C75"
+		(property "Reference" "C76"
 			(at 436.88 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51289,9 +50998,9 @@
 			(uuid "950c92af-2f5d-418f-89a9-c2acd5d16ca4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C75")
+					(reference "C76")
 					(unit 1)
 				)
 			)
@@ -51309,7 +51018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd5fce15-b94d-4ab2-962f-898bc053fea2")
-		(property "Reference" "C49"
+		(property "Reference" "C50"
 			(at 312.42 200.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51404,9 +51113,9 @@
 			(uuid "bea7092b-ba6b-4140-a697-093304654765")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C49")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -51518,7 +51227,7 @@
 			(uuid "46644068-f02e-419b-aa89-0e190231c784")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R34")
 					(unit 1)
@@ -51633,7 +51342,7 @@
 			(uuid "399e551b-0a59-4916-b69b-c9aacafb5a0c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R87")
 					(unit 1)
@@ -51747,7 +51456,7 @@
 			(uuid "57e741ea-06e5-4eb1-b3f9-e35405f2d788")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R33")
 					(unit 1)
@@ -51861,7 +51570,7 @@
 			(uuid "18f91ebc-01a1-42d5-9a94-de46be3c7ab3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C12")
 					(unit 1)
@@ -51881,7 +51590,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2e31fa0-d4c7-4610-9abf-64417a2c2585")
-		(property "Reference" "C63"
+		(property "Reference" "C64"
 			(at 379.73 208.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51976,9 +51685,9 @@
 			(uuid "24a3428f-e5af-4e56-9547-3654579ee19c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C63")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -52053,7 +51762,7 @@
 			(uuid "f3be7edd-b460-4081-901c-1e0fe5ed6a44")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR048")
 					(unit 1)
@@ -52168,7 +51877,7 @@
 			(uuid "91354fe1-22c0-43d5-bf56-e22fb0744900")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R63")
 					(unit 1)
@@ -52281,7 +51990,7 @@
 			(uuid "be6408c2-843e-4f23-ab6e-6dc63a22047f")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R65")
 					(unit 1)
@@ -52320,7 +52029,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Omakase:PinHeader_2Rows_09_P1.27mm_OddEven"
 			(at 45.72 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -52381,7 +52090,7 @@
 			(uuid "b30d4758-bd1d-4a8a-ab6a-c899f4a9b914")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "J2")
 					(unit 1)
@@ -52496,7 +52205,7 @@
 			(uuid "e9939ecf-d53e-40f2-bdcc-43279bf89d4e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R61")
 					(unit 1)
@@ -52609,7 +52318,7 @@
 			(uuid "010f51df-8d11-4559-b24f-657244ffeba4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C6")
 					(unit 1)
@@ -52721,7 +52430,7 @@
 			(uuid "14b34413-6ed1-4533-8f1c-7cf4e93a2b62")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R20")
 					(unit 1)
@@ -52880,7 +52589,7 @@
 			(uuid "464bfd6f-e036-4974-8a54-be0c8f8fddb0")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "J5")
 					(unit 1)
@@ -52911,7 +52620,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1500p"
+		(property "Value" "1n"
 			(at 176.53 323.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52966,7 +52675,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN152"
+		(property "MPN" "CC0603JRNPO9BN102"
 			(at 173.99 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -52977,7 +52686,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107039"
+		(property "LCSC" "C106246"
 			(at 173.99 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -52995,7 +52704,7 @@
 			(uuid "ebf15202-d895-4489-93f7-cd12e7bac107")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C32")
 					(unit 1)
@@ -53109,7 +52818,7 @@
 			(uuid "3016b134-a4c7-4fa8-9658-075d83172a0b")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R59")
 					(unit 1)
@@ -53224,7 +52933,7 @@
 			(uuid "f4ee430b-5de0-486b-a773-20b3e10d9191")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R7")
 					(unit 1)
@@ -53338,7 +53047,7 @@
 			(uuid "e6f0c8f6-b550-44a3-9e7d-c12509f3313d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R1")
 					(unit 1)
@@ -53358,7 +53067,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec8960b5-c54f-4eda-9e32-644c9630c0d2")
-		(property "Reference" "C64"
+		(property "Reference" "C65"
 			(at 384.81 208.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53453,9 +53162,9 @@
 			(uuid "767eaff8-447f-40e6-b19e-48eb265de8ce")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C64")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -53568,7 +53277,7 @@
 			(uuid "d767e27c-a08b-4f8f-94fa-9eef8ce75cf3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C28")
 					(unit 1)
@@ -53645,7 +53354,7 @@
 			(uuid "aec9e390-f60f-46e9-af52-76f83e82f139")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR047")
 					(unit 1)
@@ -53791,7 +53500,7 @@
 			(uuid "6a562e3c-eceb-4e60-9a1b-8eaaa373d656")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U3")
 					(unit 1)
@@ -53906,7 +53615,7 @@
 			(uuid "7182de69-ee68-48eb-b038-fe0bc3e22a2c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C21")
 					(unit 1)
@@ -54099,7 +53808,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08f3")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U2")
 					(unit 3)
@@ -54292,7 +54001,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08f4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U2")
 					(unit 4)
@@ -54486,7 +54195,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08f5")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U2")
 					(unit 5)
@@ -54678,7 +54387,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08fb")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U2")
 					(unit 1)
@@ -54791,7 +54500,7 @@
 			(uuid "9066936e-ddcc-46a3-a88a-9bcfd8b2f2f4")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C8")
 					(unit 1)
@@ -54984,7 +54693,7 @@
 			(uuid "dee8786f-71fc-4e51-8e47-fc748deb08fc")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U2")
 					(unit 2)
@@ -55119,7 +54828,7 @@
 			(uuid "f39a668f-666c-4ce9-9a98-50027e2e6903")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D11")
 					(unit 1)
@@ -55234,7 +54943,7 @@
 			(uuid "ff81c00a-b6f8-47fc-8247-a1a4fea817ae")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C23")
 					(unit 1)
@@ -55348,7 +55057,7 @@
 			(uuid "85ca4fcd-ef27-46a3-a283-cbbc228f2531")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R32")
 					(unit 1)
@@ -55462,7 +55171,7 @@
 			(uuid "5667abe9-e3b1-431c-943a-3d5c6892c61e")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R45")
 					(unit 1)
@@ -55482,7 +55191,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f58dc66b-9709-4e1a-9a2f-b92404bc6b6d")
-		(property "Reference" "C56"
+		(property "Reference" "C57"
 			(at 359.41 98.4249 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55577,9 +55286,9 @@
 			(uuid "0adddd72-d1be-49e3-add6-b3158cfe6f16")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "C56")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -55691,7 +55400,7 @@
 			(uuid "72d37cc9-53ec-47a4-9b9c-94ba6d5bc2a7")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R71")
 					(unit 1)
@@ -55805,7 +55514,7 @@
 			(uuid "fed81737-5272-45ad-83f1-c74a2ca0b791")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R91")
 					(unit 1)
@@ -55925,7 +55634,7 @@
 			(uuid "c30b27f9-adc3-4c78-8fdd-d52c2119b7f6")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "D7")
 					(unit 1)
@@ -56037,7 +55746,7 @@
 			(uuid "5398f58a-96d5-4815-bdf3-f61641f878f2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R21")
 					(unit 1)
@@ -56114,7 +55823,7 @@
 			(uuid "5eea642f-8c33-4bdd-861a-9b11ca8c1990")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR025")
 					(unit 1)
@@ -56306,7 +56015,7 @@
 			(uuid "3c3858e7-866f-4d97-8429-12ce4d5db35c")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U7")
 					(unit 1)
@@ -56498,7 +56207,7 @@
 			(uuid "3c3858e7-866f-4d97-8429-12ce4d5db35d")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "U7")
 					(unit 3)
@@ -56517,7 +56226,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd8c6e83-7d9c-46ec-bef0-2befb6033562")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR034"
 			(at 237.49 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -56575,9 +56284,9 @@
 			(uuid "da5ecb9f-1773-483e-9989-396956281f75")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
-					(reference "#PWR032")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -56652,7 +56361,7 @@
 			(uuid "32d13dcb-0bfb-4953-a773-ec459caa5cc2")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "#PWR016")
 					(unit 1)
@@ -56764,7 +56473,7 @@
 			(uuid "f9fae5d9-b8c3-4ab6-825e-47500984f958")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "R14")
 					(unit 1)
@@ -56878,7 +56587,7 @@
 			(uuid "8af4ed94-238f-4f4f-a46d-d425f0218649")
 		)
 		(instances
-			(project "HeadCircuit"
+			(project "MagneticHeadBoard"
 				(path "/71885d2f-6132-478e-bec7-4d8c18a5cf57"
 					(reference "C14")
 					(unit 1)

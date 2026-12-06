@@ -9,3 +9,7 @@ _autosave-*
 # Plot / Gerber / Manufacturing outputs (if you prefer to generate them on build)
 gerber/
 outputs/
+
+# H743 firmware
+firmware/h743/m7/build/
+firmware/h743/m7/build-release/

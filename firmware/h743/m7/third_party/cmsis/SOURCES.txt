@@ -1,0 +1,17 @@
+CMSIS Core
+  upstream: https://github.com/ARM-software/CMSIS_5
+  commit:   55b19837f5703e418ca37894d5745b1dc05e4c91
+  path:     CMSIS/Core/Include
+  license:  LICENSE.CMSIS_5.txt (Apache-2.0)
+
+CMSIS device STM32H7
+  upstream: https://github.com/STMicroelectronics/cmsis_device_h7
+  commit:   693f8f0a37e7396b234e177f7570b818de0f45bd
+  files:    Include/stm32h743xx.h, stm32h7xx.h, system_stm32h7xx.h
+            Source/Templates/gcc/startup_stm32h743xx.s
+  license:  LICENSE.cmsis_device_h7.md
+
+SVD
+  upstream: https://github.com/modm-io/cmsis-svd-stm32
+  file:     stm32h7/STM32H743.svd
+  license:  Apache-2.0 (CMSIS-SVD data, same pack terms as the ST device pack)

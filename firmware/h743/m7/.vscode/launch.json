@@ -1,0 +1,55 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "H743 ST-Link V2",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/h743_m7.elf",
+            "gdbPath": "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\12.2 mpacbti-rel1\\bin\\arm-none-eabi-gdb.exe",
+            "serverpath": "C:\\Users\\satot\\AppData\\Local\\Microsoft\\WinGet\\Packages\\xpack-dev-tools.openocd-xpack_Microsoft.Winget.Source_8wekyb3d8bbwe\\xpack-openocd-0.12.0-7\\bin\\openocd.exe",
+            "device": "STM32H743VITx",
+            "svdFile": "${workspaceFolder}/third_party/cmsis/STM32H743.svd",
+            "configFiles": [
+                "${workspaceFolder}/openocd/stm32h743_stlink_v2.cfg"
+            ],
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": "vscode",
+            "preLaunchTask": "Build"
+        },
+        {
+            "name": "H743 ST-Link V2 (SWO)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/h743_m7.elf",
+            "gdbPath": "C:\\Program Files (x86)\\Arm GNU Toolchain arm-none-eabi\\12.2 mpacbti-rel1\\bin\\arm-none-eabi-gdb.exe",
+            "serverpath": "C:\\Users\\satot\\AppData\\Local\\Microsoft\\WinGet\\Packages\\xpack-dev-tools.openocd-xpack_Microsoft.Winget.Source_8wekyb3d8bbwe\\xpack-openocd-0.12.0-7\\bin\\openocd.exe",
+            "device": "STM32H743VITx",
+            "svdFile": "${workspaceFolder}/third_party/cmsis/STM32H743.svd",
+            "configFiles": [
+                "${workspaceFolder}/openocd/stm32h743_stlink_v2.cfg"
+            ],
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": "vscode",
+            "preLaunchTask": "Build",
+            "swoConfig": {
+                "enabled": true,
+                "cpuFrequency": 64000000,
+                "swoFrequency": 2000000,
+                "source": "probe",
+                "decoders": [
+                    {
+                        "type": "console",
+                        "label": "SWO",
+                        "port": 0,
+                        "encoding": "ascii"
+                    }
+                ]
+            }
+        }
+    ]
+}

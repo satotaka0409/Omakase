@@ -66,7 +66,7 @@ J1 は 2 連 RCA。pin 3（シールド）は AGND。各ホットは PESD12VL1BA
 | IN2 ホット | J1 pin 2、D2 | R1 | R14 10kΩ → U4 pin 8（VIN+）。C7 47pF と D4 |
 | IN2 コールド | AGND | R2 | R13 10kΩ → U4 pin 1（VIN−） |
 
-47pF は 100Ω のアンプ側から AGND。コールドに同じコンデンサは無い。
+47pF は 100Ω のアンプ側から AGND。コールドに同じコンデンサは無い。C6 / C7 は C0G（NP0、0±30ppm/°C）。MPN は Yageo `CC0603JRNPO9BN470`（47pF、50V、±5%、0603）。
 
 D3 / D4（BAT54S）は 100Ω のアンプ側。COM が信号、K がアナログ +12V、A がアナログ −12V。
 
@@ -91,7 +91,7 @@ VOCM（U3 pin 2 と U4 pin 2）は U5A の出力。U5A は pin 1 と pin 2 を�
 - DREG（pin 1）は C26 1µF で DGND。
 - VREF（pin 24）は U5 pin 3。C23 1µF は pin 2 が AGND、pin 1 は未接続。
 - ADC の各ピンは BAT54S（D8〜D11）。COM が入力、K が AVDD、A が AGND。
-- DAC 出力は OPA1644（U8）の差動受けへ。OUT1 のレグ間が C33 1500pF、OUT2 が C34 1500pF。
+- DAC 出力は OPA1644（U8）の差動受けへ。OUT1 のレグ間が C33 1nF、OUT2 が C34 1nF。どちらも C0G（NP0）。
 - データシート上のアナログ入力の推奨範囲は VSS 基準で 0〜5.6V。絶対最大は −0.3〜5.656V（SLASF24A）。VREF 初期値 2.75V のとき差動フルスケールは 2VRMS。
 
 U5 の pin 5 と pin 6 は AGND、pin 7 は未接続。
@@ -102,9 +102,11 @@ J4 は 2 連 RCA。pin 3（シールド）は AGND。各ホットは PESD12VL1BA
 
 DAC から U8 の差動受けまで、OUT1 / OUT2 は同じ形。
 
-1. `OUTxP` / `OUTxM` を 10kΩ で受ける。OUT1 が R35 / R36、OUT2 が R37 / R38。レグ間は 1500pF（OUT1 が C33、OUT2 が C34）。P 側だけ 7.5kΩ で AGND（OUT1 が R39、OUT2 が R40）。
-2. そのノードから 820Ω で OPA1644 へ。OUT1 は R41 が U8A の＋（pin 3）、R42 が −（pin 2）。OUT2 は R43 が U8B の＋（pin 5）、R44 が −（pin 6）。＋側に 470pF で AGND（C35 / C36）。−ピンと出力の間に 470pF（C37 / C38）。
+1. `OUTxP` / `OUTxM` を 10kΩ で受ける。OUT1 が R35 / R36、OUT2 が R37 / R38。レグ間は 1nF（OUT1 が C33、OUT2 が C34）。P 側だけ 7.5kΩ で AGND（OUT1 が R39、OUT2 が R40）。
+2. そのノードから 820Ω で OPA1644 へ。OUT1 は R41 が U8A の＋（pin 3）、R42 が −（pin 2）。OUT2 は R43 が U8B の＋（pin 5）、R44 が −（pin 6）。＋側に 270pF で AGND（C35 / C36）。−ピンと出力の間に 330pF（C37 / C38）。
 3. 出力（U8 pin 1 / pin 7）から 7.5kΩ（R45 / R46）が、820Ω の DAC 側へ戻る。同じ出力が RV1 / RV2 の上端。下端は AGND。
+
+C33 / C34 / C35 / C36 は信号経路なので C0G（NP0、0±30ppm/°C）にする。X7R は使わない。C33 / C34 の MPN は Yageo `CC0603JRNPO9BN102`（1nF、50V、±5%、0603）。C35 / C36 は `CC0603JRNPO9BN271`（270pF、50V、±5%、0603）。
 
 RV1 のワイパーは U8C の＋（pin 10）と U9 pin 3。RV2 のワイパーは U8D の＋（pin 12）と U9 pin 5。U8C / U8D は非反転で、帰還 10kΩ（R49 / R50）、AGND 側 3.3kΩ（R47 / R48）。ゲインは 1 + 10kΩ/3.3kΩ ≈ 4.0。出力から 100Ω（pin 1 側が R51、pin 2 側が R52）を通って J4 へ出る。
 
@@ -150,4 +152,3 @@ NE5532 を ±12V で使うと、飽和した出力はレールの内側、約 11
 - C24 の pin 2、C29 の pin 2、C27 の pin 2 は互いにつながっていて、AGND にも DGND にも落ちていない。C25 の pin 2 は未接続。D7 のアノードは C27 の pin 1 だけで、U6 の OUT には届いていない。AVDD を AGND に落としているのは C30 と C32 の 0.1µF。
 - C18 0.1µF は pin 2 が AGND、pin 1 は未接続。
 - 抵抗の Value と MPN が一致しない箇所がある。Uni-Royal の `0603WAF4701T5E` は 4.7kΩ、`0603WAF7501T5E` は 7.5kΩ、`0603WAF1203T5E` は 120kΩ。値 4.7kΩ の R25 / R26、値 10kΩ の R27 / R28 / R29、値 22Ω の R30 / R31 / R33 / R34、値 100kΩ の R53 / R54 が 1203。R32 の MPN は空。値 3.3kΩ の R47 / R48 / R55 / R61 が 4701。値 2.2kΩ の R57 / R58 / R59 / R60 / R67 / R70 が 7501。値 2.2Ω の R65 / R66 / R74 / R75 が 4701、R68 / R69 が 7501。値 100kΩ の R77 / R78 が 7501。
-- コンデンサでは、値 0.1µF の C28 / C30 / C32 の MPN `CL21B105KBFNNNE` が 1µF。

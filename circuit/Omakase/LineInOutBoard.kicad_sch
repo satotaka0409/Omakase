@@ -7632,6 +7632,12 @@
 		(uuid "480307e3-222e-4f78-8154-2d8499b49e2f")
 	)
 	(junction
+		(at 194.31 234.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4828c352-08b0-401d-bd66-73193e3587c6")
+	)
+	(junction
 		(at 57.15 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9965,7 +9971,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 234.95) (xy 251.46 234.95)
+			(xy 182.88 234.95) (xy 194.31 234.95)
 		)
 		(stroke
 			(width 0)
@@ -14625,6 +14631,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 234.95) (xy 251.46 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd8b8566-9631-4dd1-b3bf-64720f8a89f6")
+	)
+	(wire
+		(pts
 			(xy 71.12 107.95) (xy 71.12 110.49)
 		)
 		(stroke
@@ -15536,7 +15552,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470p"
+		(property "Value" "270p"
 			(at 327.66 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15591,7 +15607,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN471"
+		(property "MPN" "CC0603JRNPO9BN271"
 			(at 328.93 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -15602,7 +15618,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106211"
+		(property "LCSC" "C107046"
 			(at 328.93 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -16607,7 +16623,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 74.93 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16618,7 +16634,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 74.93 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 74.93 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 74.93 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 74.93 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16965,7 +17014,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 74.93 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -16976,7 +17025,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 74.93 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 74.93 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 74.93 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 74.93 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -17044,7 +17126,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 118.11 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -17055,7 +17137,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 118.11 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 118.11 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 118.11 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 118.11 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -17123,7 +17238,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -17134,7 +17249,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 127 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2202T5E"
+			(at 127 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C31850"
+			(at 127 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 127 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -17308,7 +17456,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1500p"
+		(property "Value" "1n"
 			(at 321.31 187.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17363,7 +17511,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN152"
+		(property "MPN" "CC0603JRNPO9BN102"
 			(at 318.77 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -17374,7 +17522,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107039"
+		(property "LCSC" "C106246"
 			(at 318.77 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -17973,7 +18121,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 328.93 191.008 90)
 			(hide yes)
 			(show_name no)
@@ -17984,7 +18132,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 328.93 191.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF8200T5E"
+			(at 328.93 191.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23253"
+			(at 328.93 191.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 328.93 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -18602,7 +18783,40 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 97.79 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 97.79 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN470"
+			(at 97.79 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C105622"
 			(at 97.79 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19123,7 +19337,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 153.67 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -19134,7 +19348,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 153.67 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 153.67 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 153.67 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 153.67 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -19347,7 +19594,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470p"
+		(property "Value" "270p"
 			(at 329.946 217.932 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19402,7 +19649,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN471"
+		(property "MPN" "CC0603JRNPO9BN271"
 			(at 331.47 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -19413,7 +19660,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106211"
+		(property "LCSC" "C107046"
 			(at 331.47 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -20229,7 +20476,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 101.6 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -20240,7 +20487,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 101.6 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4700T5E"
+			(at 101.6 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 101.6 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 101.6 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -20287,10 +20567,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3ba61f62-abd2-46d9-848a-b0e6f3660f05")
 		(property "Reference" "C37"
-			(at 340.36 193.68 90)
+			(at 342.646 193.802 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20300,8 +20579,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470p"
-			(at 340.36 195.58 90)
+		(property "Value" "330p"
+			(at 343.916 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20537,7 +20816,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 128.27 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -20548,7 +20827,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 128.27 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2202T5E"
+			(at 128.27 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C31850"
+			(at 128.27 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 128.27 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -21118,7 +21430,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 308.61 232.918 90)
 			(hide yes)
 			(show_name no)
@@ -21129,7 +21441,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 308.61 232.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 308.61 232.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 308.61 232.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 308.61 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -21456,7 +21801,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B105KBFNNNE"
+		(property "MPN" "CL21B104KBFNNNE"
 			(at 237.49 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21467,7 +21812,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C28323"
+		(property "LCSC" "C136621"
 			(at 237.49 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21715,7 +22060,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 114.3 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -21726,7 +22071,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 114.3 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2202T5E"
+			(at 114.3 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C31850"
+			(at 114.3 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 114.3 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -22328,7 +22706,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.02 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -22339,7 +22717,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 160.02 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 160.02 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 160.02 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 160.02 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -22715,7 +23126,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 350.52 250.698 90)
 			(hide yes)
 			(show_name no)
@@ -22726,7 +23137,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 350.52 250.698 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF7501T5E"
+			(at 350.52 250.698 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23234"
+			(at 350.52 250.698 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 350.52 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -23564,7 +24008,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1500p"
+		(property "Value" "1n"
 			(at 321.31 234.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23619,7 +24063,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN152"
+		(property "MPN" "CC0603JRNPO9BN102"
 			(at 318.77 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -23630,7 +24074,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107039"
+		(property "LCSC" "C106246"
 			(at 318.77 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -24017,7 +24461,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.85 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -24028,7 +24472,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 69.85 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 69.85 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 69.85 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 69.85 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -24098,7 +24575,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 114.3 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24109,7 +24586,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 114.3 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4700T5E"
+			(at 114.3 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 114.3 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 114.3 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24177,7 +24687,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 105.41 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -24188,7 +24698,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 105.41 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 105.41 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 105.41 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 105.41 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -24267,7 +24810,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 148.59 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 148.59 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 148.59 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 148.59 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -24731,7 +25307,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 148.59 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 148.59 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 148.59 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 148.59 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -24810,7 +25419,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 134.62 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 134.62 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 134.62 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 134.62 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -25186,7 +25828,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 115.57 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25197,7 +25839,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 115.57 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2202T5E"
+			(at 115.57 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C31850"
+			(at 115.57 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 115.57 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25727,7 +26402,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 134.62 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 134.62 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 134.62 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 134.62 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -25841,7 +26549,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B105KBFNNNE"
+		(property "MPN" "CL21B104KBFNNNE"
 			(at 246.38 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -25852,7 +26560,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C28323"
+		(property "LCSC" "C136621"
 			(at 246.38 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26782,7 +27490,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 308.61 237.998 90)
 			(hide yes)
 			(show_name no)
@@ -26793,7 +27501,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 308.61 237.998 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 308.61 237.998 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 308.61 237.998 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 308.61 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -28930,7 +29671,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 117.9859 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -28941,7 +29682,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 117.9859 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 117.9859 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 117.9859 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 117.9859 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -30480,7 +31254,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.85 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -30491,7 +31265,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 69.85 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 69.85 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 69.85 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 69.85 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -30559,7 +31366,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.02 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -30570,7 +31377,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 160.02 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 160.02 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 160.02 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 160.02 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -30856,7 +31696,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 341.63 206.248 90)
 			(hide yes)
 			(show_name no)
@@ -30867,7 +31707,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 341.63 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF7501T5E"
+			(at 341.63 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23234"
+			(at 341.63 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 341.63 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -31089,7 +31962,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 328.93 237.998 90)
 			(hide yes)
 			(show_name no)
@@ -31100,7 +31973,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 328.93 237.998 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF8200T5E"
+			(at 328.93 237.998 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23253"
+			(at 328.93 237.998 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 328.93 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -32767,7 +33673,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 308.61 191.008 90)
 			(hide yes)
 			(show_name no)
@@ -32778,7 +33684,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 308.61 191.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 308.61 191.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 308.61 191.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 308.61 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -33499,10 +34438,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d550189b-6e3c-4bf4-af1d-eba05f7a2a80")
 		(property "Reference" "C38"
-			(at 349.25 239.4 90)
+			(at 351.79 239.522 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33512,8 +34450,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470p"
-			(at 349.25 241.3 90)
+		(property "Value" "330p"
+			(at 353.06 241.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34186,7 +35124,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B105KBFNNNE"
+		(property "MPN" "CL21B104KBFNNNE"
 			(at 289.56 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -34197,7 +35135,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C28323"
+		(property "LCSC" "C136621"
 			(at 289.56 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -34923,7 +35861,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 308.61 185.928 90)
 			(hide yes)
 			(show_name no)
@@ -34934,7 +35872,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 308.61 185.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 308.61 185.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 308.61 185.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 308.61 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -35195,7 +36166,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 105.41 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -35206,7 +36177,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 105.41 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 105.41 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 105.41 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 105.41 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -35388,7 +36392,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 153.67 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -35399,7 +36403,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 153.67 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 153.67 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 153.67 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 153.67 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -35956,7 +36993,40 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 99.06 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 99.06 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN470"
+			(at 99.06 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C105622"
 			(at 99.06 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -36150,7 +37220,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 328.93 185.928 90)
 			(hide yes)
 			(show_name no)
@@ -36161,7 +37231,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 328.93 185.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF8200T5E"
+			(at 328.93 185.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23253"
+			(at 328.93 185.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 328.93 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -36462,7 +37565,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 328.93 232.918 90)
 			(hide yes)
 			(show_name no)
@@ -36473,7 +37576,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 328.93 232.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF8200T5E"
+			(at 328.93 232.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23253"
+			(at 328.93 232.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf"
 			(at 328.93 231.14 0)
 			(hide yes)
 			(show_name no)

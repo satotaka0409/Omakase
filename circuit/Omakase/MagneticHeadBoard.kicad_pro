@@ -256,7 +256,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "HeadCircuit.kicad_pro",
+    "filename": "MagneticHeadBoard.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -498,12 +498,12 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "HeadCircuit.kicad_sch",
+        "filename": "MagneticHeadBoard.kicad_sch",
         "name": "ルート",
         "uuid": "71885d2f-6132-478e-bec7-4d8c18a5cf57"
       }
     ],
-    "used_designators": "CR5,U1-21,R1-86,J1-9,QR3-6,C1-88,D1-24,#PWR1-50,L1-25,Q1-10,V1,V18N1,RV1-4",
+    "used_designators": "CR5,U1-21,R1-94,J1-9,QR3-6,C1-90,D1-24,#PWR1-57,L1-25,Q1-10,V1,V18N1,RV1-4",
     "variants": []
   },
   "sheets": [
