@@ -2,6 +2,8 @@
 _autosave-*
 *.kicad_sch-bak
 *.kicad_pcb-bak
+*.lck
+.history
 
 # Local project settings (user-specific UI states etc.)
 *.kicad_prl

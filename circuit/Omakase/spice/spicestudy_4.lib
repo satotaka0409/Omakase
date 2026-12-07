@@ -1,0 +1,65 @@
+* SpiceStudy_4 — models so the sheet runs in KiCad ngspice.
+*
+* hc_lt3045 / hc_lt3094 are behavioral, not the Analog Devices transistor models.
+*   SET current is the datasheet 100 uA.
+*   OUT tracks SET (positive: Vout = Iset*Rset, negative: Vout = -Iset*Rset).
+*   No current limit, dropout, noise, or PSRR.
+*
+* hc_opa1637 follows the KiCad symbol pin order, which is not the VSSOP pin order.
+*   1 VIN-  2 VOCM  3 V+  4 VOUT+  5 VOUT-  6 V-  7 Enable  8 VIN+
+*   Open-loop gain is high and has one pole, so external feedback can set the gain.
+*   Output common mode follows VOCM. Enable is tied up inside the model; the sheet
+*   also pulls it to V+ with R3.
+*
+* MPZ1608 is the DC resistance of MPZ1608S601ATA00 (0.15 ohm).
+*   The 600 ohm peak at 100 MHz is not modeled.
+
+* The sheet ground is AGND. ngspice's node 0 is the name GND, so this source
+* holds AGND at 0 V. KiCad does not export a bare device line from schematic text.
+
+Vagnd AGND 0 DC 0
+
+.subckt hc_lt3045 INA INB EN PG ILIM PGFB SET GNDA OUTS OUT GNDB
+Rina INA INB 0.01
+Rgnd GNDA GNDB 0.01
+Iset INA SET 100u
+Eout NBUF GNDA SET GNDA 1
+Rout NBUF OUT 0.2
+Routs OUT OUTS 0.01
+Ren EN INA 100Meg
+Rpg PG GNDA 100Meg
+Rilim ILIM GNDA 100Meg
+Rpgfb PGFB GNDA 100Meg
+.ends hc_lt3045
+
+.subckt hc_lt3094 INA INB EN PG PGFB ILIM VIOC SET GNDA OUTS OUTA OUTB INC
+Rina INA INB 0.01
+Rinc INA INC 0.01
+Iset SET INA 100u
+Eout NBUF GNDA SET GNDA 1
+Rout NBUF OUTA 0.2
+Routb OUTA OUTB 0.01
+Routs OUTA OUTS 0.01
+Ren EN INA 100Meg
+Rpg PG INA 100Meg
+Rpgfb PGFB INA 100Meg
+Rilim ILIM GNDA 100Meg
+Rvioc VIOC INA 100Meg
+.ends hc_lt3094
+
+.subckt hc_opa1637 INM VOCM VP OUTP OUTM VM EN INP
+Gdif 0 ND INP INM 1
+Rdif ND 0 100k
+Cdif ND 0 15.9n
+Ecm MID 0 VOCM 0 1
+Bop OUTP MID V = min(max(v(ND), v(VM)-v(MID)+0.2), v(VP)-v(MID)-0.2)
+Bom OUTM MID V = min(max(-v(ND), v(VM)-v(MID)+0.2), v(VP)-v(MID)-0.2)
+Rp VP VM 1Meg
+Ren EN VP 1Meg
+.ends hc_opa1637
+
+.subckt MPZ1608 A B
+RDCR A B 0.15
+.ends MPZ1608
+
+.model 1N4002 D(IS=7n RS=0.04 N=1.5 CJO=25p M=0.33 TT=5u BV=100 IBV=5u)
