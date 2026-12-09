@@ -195,3 +195,16 @@ TAC5112 OUTx± ──► U7 OPA1644 差動受け ──► RV3/RV4 ──► U7 
 - J3 の偶数ピンは DGND。相手の SoC 基板 J2 では同じピンが AGND。
 - 抵抗の Value と MPN が一致しない箇所がある。`0603WAF330JT5E` は 33Ω、`0603WAF1001T5E` は 1kΩ、`0603WAF1203T5E` は 120kΩ、`0603WAF1004T5E` は 1MΩ、`0603WAF470KT5E` は 47Ω、`0603WAF220KT5E` は 22Ω。値 68Ω の R5 / R6 が 330J。値 10kΩ の R12 / R13 / R14 / R15 と、値 47kΩ の R17 / R18 / R19 / R20 が 1001。値 4.7kΩ の R31 / R32 と、値 10kΩ の R35 / R38 / R40 が 1203。値 22Ω の R39 / R41 / R42 / R43 / R45 が 1004。値 4.7Ω の R75 / R76 / R92 / R93 が 470K。値 2.2Ω の R90 / R91 が 220K。RV1 / RV2 の値は 100Ω、MPN `3296W-1-500LF` は 500Ω。
 - コンデンサでは、値 10µF の C5 / C6 / C8 / C9 の MPN `CL21A475KAQNNNE` が 4.7µF。値 0.1µF の C10 / C11 / C12 / C14 / C42 の MPN `CL21B105KBFNNNE` が 1µF。
+
+
+
+品番	構成	特徴
+PBSS4160DPN / PBSS4240DPN (Nexperia)	NPN+PNP のコンプリメンタリ BJT	60V / 40V、約 1〜2A 級、SOT-457 (6 ピン)、低 VCEsat。BD139/BD140 の小型版にあたる
+PBSS4350SPN (Nexperia)	NPN+PNP のコンプリメンタリ BJT	50V、約 3A、SOT-1205 (6 ピン)、放熱パッドあり
+
+
+FDC6321C (SuperSOT-6、25V、ロジックレベル駆動)
+FDG6320C (SC70-6、25V)
+NTZD3155C (SOT-563、20V)
+DMC2xxx 系 (Diodes 社)
+SSM6L 系 (東芝)
